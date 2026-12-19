@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25404580.svg)](https://doi.org/10.5281/zenodo.25404580)
+
 # Refolding vs sequence recovery in inverse-folded peptide designs
 
 Data and code for:
