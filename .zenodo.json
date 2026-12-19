@@ -1,0 +1,46 @@
+{
+  "title": "Refolding vs sequence recovery in inverse-folded peptide designs: data and code",
+  "description": "<p>Data and code supporting: Elumalai E. and Gupta K. K., &quot;Sequence Recovery and Best-of-N Confidence Certify Peptide Designs That Do Not Reproduce the Target Pose: A Controlled Refolding Study at Two Influenza Protein-Protein Interfaces&quot;.</p><p>Contains ProteinMPNN and SolubleMPNN designed sequences with per-design metrics, fpocket characterisation of six candidate influenza sites, Boltz-2 refolding inputs and per-sample confidence and RMSD values, and the analysis and plotting code.</p>",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Elumalai, Elakkiya",
+      "affiliation": "National Centre for Cell Science, Pune, India"
+    },
+    {
+      "name": "Gupta, Krishna Kant",
+      "affiliation": "Rajiv Gandhi Institute of Information Technology and Biotechnology, Bharati Vidyapeeth (Deemed to be University), Pune, India",
+      "orcid": "0000-0002-4703-6452"
+    }
+  ],
+  "keywords": [
+    "protein design",
+    "inverse folding",
+    "ProteinMPNN",
+    "SolubleMPNN",
+    "Boltz-2",
+    "protein structure prediction",
+    "peptide binder",
+    "protein-protein interface",
+    "influenza virus"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.2210/pdb6SYI/pdb",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2210/pdb5VLI/pdb",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2210/pdb3CM8/pdb",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

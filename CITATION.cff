@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: >-
+  Refolding vs sequence recovery in inverse-folded peptide designs
+message: >-
+  If you use this software or dataset, please cite both the repository and the
+  associated paper.
+type: software
+authors:
+  - given-names: Elakkiya
+    family-names: Elumalai
+    affiliation: National Centre for Cell Science, Pune, India
+  - given-names: Krishna Kant
+    family-names: Gupta
+    orcid: https://orcid.org/0000-0002-4703-6452
+    affiliation: >-
+      Rajiv Gandhi Institute of Information Technology and Biotechnology,
+      Bharati Vidyapeeth (Deemed to be University), Pune, India
+    email: krishnakant.gupta@bharatividyapeeth.edu
+repository-code: https://github.com/krishnakantgupta-ai/refolding-vs-recovery
+license: MIT
+keywords:
+  - protein design
+  - inverse folding
+  - ProteinMPNN
+  - protein structure prediction
+  - peptide binder
+  - influenza
+preferred-citation:
+  type: article
+  title: >-
+    Sequence Recovery and Best-of-N Confidence Certify Peptide Designs That Do
+    Not Reproduce the Target Pose: A Controlled Refolding Study at Two
+    Influenza Protein-Protein Interfaces
+  authors:
+    - given-names: Elakkiya
+      family-names: Elumalai
+    - given-names: Krishna Kant
+      family-names: Gupta
+      orcid: https://orcid.org/0000-0002-4703-6452
+  year: 2026
+  journal: "Journal of Chemical Information and Modeling"
