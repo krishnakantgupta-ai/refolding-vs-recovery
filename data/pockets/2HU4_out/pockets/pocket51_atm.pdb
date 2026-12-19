@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    51:
+HEADER 0  - Pocket Score                      : 0.0283
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9081
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6783
+HEADER 5  - Mean B-factor of pocket residues  : 0.2747
+HEADER 6  - Hydrophobicity Score              : -14.5714
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 298.8383
+HEADER 10 - Pocket volume (convex hull)       : 25.5302
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1111
+ATOM  18312    O ARG G 152     -29.687-123.513  54.604  0.00  0.00           O 0
+ATOM  18318  NH1 ARG G 152     -29.962-127.804  50.039  0.50  6.56           N 0
+ATOM  18666  OD2 ASP G 198     -30.736-129.815  52.051  0.00  0.00           O 0
+ATOM  18313   CB ARG G 152     -31.780-124.386  52.433  0.00  0.00           C 0
+ATOM  18671   CB ASN G 199     -34.794-135.693  54.247  0.00  0.00           C 0
+ATOM  18667    N ASN G 199     -34.910-133.279  53.723  0.79  2.19           N 0
+ATOM  18674  ND2 ASN G 199     -33.588-135.806  56.357  0.00  0.00           N 0
+ATOM  18663   CB ASP G 198     -32.622-131.196  52.420  0.00  0.00           C 0
+ATOM  18661    C ASP G 198     -34.755-132.423  52.710  0.00  0.00           C 0
+ATOM  18659    N ASP G 198     -33.986-130.757  54.408  0.00  0.00           N 0
+ATOM  18664   CG ASP G 198     -31.941-129.852  52.365  0.00  0.00           C 0
+ATOM  14715  NE1 TRP E 456     -33.314-128.723  59.668  0.00  0.00           N 0
+ATOM  18656   CB PRO G 197     -34.855-131.413  57.447  0.00  0.00           C 0
+ATOM  18653   CA PRO G 197     -34.932-130.173  56.566  0.00  0.00           C 0
+ATOM  14718  CZ2 TRP E 456     -33.212-126.650  58.253  0.00  0.00           C 0
+ATOM  18665  OD1 ASP G 198     -32.617-128.835  52.630  0.00  0.00           O 0
+ATOM  18833    O ASN G 220     -35.661-136.001  50.482  0.21  6.43           O 0
+ATOM  18662    O ASP G 198     -35.172-132.648  51.574  0.56  1.07           O 0
+ATOM  18844  OD1 ASN G 221     -33.236-133.697  47.221  0.00  0.00           O 0
+TER
+END

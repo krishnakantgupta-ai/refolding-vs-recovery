@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    27:
+HEADER 0  - Pocket Score                      : 0.1019
+HEADER 1  - Drug Score                        : 0.0058
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.6028
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4220
+HEADER 5  - Mean B-factor of pocket residues  : 0.1251
+HEADER 6  - Hydrophobicity Score              : 35.7778
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8889
+HEADER 9  - Pocket volume (Monte Carlo)       : 105.1835
+HEADER 10 - Pocket volume (convex hull)       : 1.7657
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.5200
+ATOM   7593    N ARG C 300     -38.493  36.697 100.551  0.68  1.09           N 0
+ATOM   7740   CB ILE C 317     -38.661  33.821  96.628  0.00  0.00           C 0
+ATOM   7743  CD1 ILE C 317     -36.263  34.530  96.131  0.00  0.00           C 0
+ATOM   7778    N GLY C 323     -36.566  32.851 103.277  0.72  3.28           N 0
+ATOM   7742  CG2 ILE C 317     -38.251  32.377  96.459  0.00  0.00           C 0
+ATOM   7589   CB ASN C 299     -40.961  34.914 101.344  0.00  0.00           C 0
+ATOM   7768   CA PHE C 322     -38.261  31.218 103.886  0.00  0.00           C 0
+ATOM   7763    O VAL C 321     -36.928  29.760 101.867  0.53  2.14           O 0
+ATOM   7739    O ILE C 317     -41.245  33.247  98.125  0.00  0.00           O 0
+ATOM   8041  CG2 ILE C 362     -32.862  30.949 100.443  0.00  0.00           C 0
+ATOM   8040  CG1 ILE C 362     -33.773  30.101  98.228  0.00  0.00           C 0
+ATOM   7965   OG SER C 353     -32.611  33.849  97.324  0.74  2.14           O 0
+ATOM   7779   CA GLY C 323     -35.226  33.414 103.258  0.00  0.00           C 0
+ATOM   7598   CG ARG C 300     -35.561  37.469 100.797  0.00  0.00           C 0
+ATOM   7599   CD ARG C 300     -34.076  37.468 100.434  0.00  0.00           C 0
+ATOM   7597   CB ARG C 300     -36.446  37.640  99.579  0.00  0.00           C 0
+ATOM   7753    O SER C 319     -41.166  29.805 100.543  0.71  3.21           O 0
+ATOM   8042  CD1 ILE C 362     -35.026  29.518  98.800  0.00  0.00           C 0
+TER
+END

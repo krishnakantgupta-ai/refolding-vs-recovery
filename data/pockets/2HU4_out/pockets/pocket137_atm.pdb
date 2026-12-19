@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   137:
+HEADER 0  - Pocket Score                      : -0.1040
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.9269
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5163
+HEADER 5  - Mean B-factor of pocket residues  : 0.4260
+HEADER 6  - Hydrophobicity Score              : 8.2857
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 284.1384
+HEADER 10 - Pocket volume (convex hull)       : 9.0698
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   7711  NE2 GLN C 313     -41.874  39.171  84.595  0.55  6.56           N 0
+ATOM   7488  OE1 GLU C 286     -36.063  41.361  81.007  0.77  6.43           O 0
+ATOM   7489  OE2 GLU C 286     -35.277  39.844  79.617  0.00  0.00           O 0
+ATOM   7710  OE1 GLN C 313     -42.972  40.078  82.846  0.00  0.00           O 0
+ATOM   7694    O TYR C 312     -42.706  44.753  85.048  0.32  8.57           O 0
+ATOM   7684    C GLU C 311     -39.793  46.647  83.049  0.00  0.00           C 0
+ATOM   7686   CB GLU C 311     -40.438  47.262  80.684  0.00  0.00           C 0
+ATOM   7691    N TYR C 312     -40.663  46.484  84.037  0.52  2.19           N 0
+ATOM   7709   CD GLN C 313     -42.502  40.177  83.987  0.00  0.00           C 0
+ATOM   7637   OG SER C 304     -38.193  40.386  86.570  0.71  6.43           O 0
+ATOM   7685    O GLU C 311     -38.797  45.924  82.907  0.73  3.21           O 0
+ATOM   7653   CB ASN C 306     -36.381  45.172  79.769  0.00  0.00           C 0
+ATOM   7689  OE1 GLU C 311     -39.880  46.787  77.948  0.77  7.50           O 0
+ATOM   7708   CG GLN C 313     -42.618  41.482  84.763  0.00  0.00           C 0
+ATOM   7693    C TYR C 312     -41.565  44.598  85.487  0.00  0.00           C 0
+ATOM   7635    O SER C 304     -38.230  43.534  86.317  0.62  1.07           O 0
+ATOM   7639   CA PHE C 305     -36.534  44.583  84.480  0.00  0.00           C 0
+ATOM   7692   CA TYR C 312     -40.413  45.511  85.088  0.00  0.00           C 0
+TER
+END

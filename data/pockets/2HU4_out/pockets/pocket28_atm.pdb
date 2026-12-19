@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    28:
+HEADER 0  - Pocket Score                      : 0.0992
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.5175
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3494
+HEADER 5  - Mean B-factor of pocket residues  : 0.2249
+HEADER 6  - Hydrophobicity Score              : 21.2727
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.4545
+HEADER 9  - Pocket volume (Monte Carlo)       : 89.2813
+HEADER 10 - Pocket volume (convex hull)       : 0.8015
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2500
+ATOM  12003    O ASP E 103     -36.023-111.061  63.573  0.54  3.21           O 0
+ATOM  18023   CZ PHE G 115     -35.482-107.690  58.284  0.00  0.00           C 0
+ATOM  12490    N ALA E 166     -38.425-107.561  63.997  0.65  5.47           N 0
+ATOM  12048  CD1 ILE E 108     -33.755-108.974  61.604  0.00  0.00           C 0
+ATOM  18376   CE MET G 159     -39.520-108.784  58.298  0.00  0.00           C 0
+ATOM  12480    O GLY E 164     -39.944-110.880  62.406  0.65  1.07           O 0
+ATOM  12014  OD1 ASN E 104     -34.478-114.442  61.035  0.00  0.00           O 0
+ATOM  18359  OG1 THR G 157     -37.329-113.574  57.340  0.46  2.14           O 0
+ATOM  11994    O LYS E 102     -38.686-114.103  62.145  0.44  1.07           O 0
+ATOM  18022  CE2 PHE G 115     -34.271-108.369  58.186  0.00  0.00           C 0
+ATOM  18189  OG1 THR G 135     -34.926-112.838  56.135  0.43  1.07           O 0
+ATOM  18375   SD MET G 159     -38.458-109.927  57.454  0.00  0.00           S 0
+ATOM  18201   CA GLY G 137     -32.080-112.953  58.861  0.00  0.00           C 0
+TER
+END

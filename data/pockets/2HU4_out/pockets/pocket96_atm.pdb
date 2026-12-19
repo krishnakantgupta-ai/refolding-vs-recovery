@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    96:
+HEADER 0  - Pocket Score                      : -0.0341
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8183
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6514
+HEADER 5  - Mean B-factor of pocket residues  : 0.2340
+HEADER 6  - Hydrophobicity Score              : -10.7143
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 184.3586
+HEADER 10 - Pocket volume (convex hull)       : 4.9374
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   6615    N ARG C 172      -8.883  52.487  99.353  0.67  1.09           N 0
+ATOM    637  OE2 GLU A 165      -6.051  55.999  99.091  0.54  5.36           O 0
+ATOM   6619   CB ARG C 172      -9.306  53.150  97.045  0.00  0.00           C 0
+ATOM   6616   CA ARG C 172      -9.101  53.618  98.480  0.00  0.00           C 0
+ATOM   6293  NH1 ARG C 130      -9.715  49.519  96.263  0.53  3.28           N 0
+ATOM   6624  NH1 ARG C 172      -8.614  51.271  92.648  0.23  7.66           N 0
+ATOM   6622   NE ARG C 172      -9.289  52.856  94.160  0.54  4.37           N 0
+ATOM   6604    O ASN C 170      -6.426  49.371 100.314  0.00  0.00           O 0
+ATOM   6294  NH2 ARG C 130      -8.920  48.018  94.718  0.41  9.84           N 0
+ATOM   6543   CD PRO C 162      -7.208  46.011  97.954  0.00  0.00           C 0
+ATOM   6591    C TYR C 169A     -3.157  51.109 103.254  0.00  0.00           C 0
+ATOM   6609    N SER C 171      -6.705  51.037 101.785  0.62  1.09           N 0
+ATOM    636  OE1 GLU A 165      -4.503  56.483 100.572  0.56  7.50           O 0
+ATOM   6592    O TYR C 169A     -2.200  50.938 102.507  0.41  7.50           O 0
+ATOM   6602   CA ASN C 170      -4.615  49.774 101.827  0.00  0.00           C 0
+ATOM   6611    C SER C 171      -8.164  52.601 100.458  0.00  0.00           C 0
+ATOM   6612    O SER C 171      -7.618  53.649 100.793  0.00  0.00           O 0
+ATOM   6603    C ASN C 170      -5.999  50.050 101.243  0.00  0.00           C 0
+TER
+END

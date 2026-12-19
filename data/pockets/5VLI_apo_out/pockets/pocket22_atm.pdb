@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    22:
+HEADER 0  - Pocket Score                      : -0.0322
+HEADER 1  - Drug Score                        : 0.0059
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.9259
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5599
+HEADER 5  - Mean B-factor of pocket residues  : 0.0602
+HEADER 6  - Hydrophobicity Score              : 21.8333
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 196.6323
+HEADER 10 - Pocket volume (convex hull)       : 7.0632
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 15.0000
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.6667
+ATOM   3402   NE ARG B 606       3.179  -2.336  90.516  0.41  6.56           N 0
+ATOM   2940   NZ LYS B 551       8.293  -2.505  89.613  0.67  3.28           N 0
+ATOM   3433   CB PHE B 610       8.403  -2.472  95.466  0.00  0.00           C 0
+ATOM   3405  NH2 ARG B 606       2.163  -3.496  92.224  0.00  0.00           N 0
+ATOM   2939   CE LYS B 551       9.030  -3.825  89.303  0.00  0.00           C 0
+ATOM   3376  OE1 GLU B 603       6.867  -2.634  87.400  0.84  2.14           O 0
+ATOM   2907    C GLY B 547      12.162  -8.293  91.532  0.00  0.00           C 0
+ATOM   2908    O GLY B 547      11.625  -8.285  90.406  0.27  6.43           O 0
+ATOM   3438  CE2 PHE B 610      10.855  -5.475  95.696  0.00  0.00           C 0
+ATOM   3398    O ARG B 606       7.083  -0.205  93.435  0.53  3.21           O 0
+ATOM   3439   CZ PHE B 610      10.031  -6.447  96.190  0.00  0.00           C 0
+ATOM   3437  CE1 PHE B 610       8.730  -6.143  96.508  0.00  0.00           C 0
+ATOM   3436  CD2 PHE B 610      10.329  -4.153  95.504  0.00  0.00           C 0
+ATOM   3399   CB ARG B 606       5.405  -0.282  90.584  0.00  0.00           C 0
+ATOM   3435  CD1 PHE B 610       8.250  -4.854  96.304  0.00  0.00           C 0
+ATOM   2916  CD1 ILE B 548      12.351  -3.871  92.339  0.00  0.00           C 0
+ATOM   3434   CG PHE B 610       9.023  -3.857  95.814  0.00  0.00           C 0
+ATOM   2906   CA GLY B 547      11.788  -9.345  92.579  0.00  0.00           C 0
+TER
+END

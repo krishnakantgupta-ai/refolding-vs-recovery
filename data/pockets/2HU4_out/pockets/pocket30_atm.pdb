@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    30:
+HEADER 0  - Pocket Score                      : 0.0921
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.5163
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4115
+HEADER 5  - Mean B-factor of pocket residues  : 0.1837
+HEADER 6  - Hydrophobicity Score              : 10.7143
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 79.1460
+HEADER 10 - Pocket volume (convex hull)       : 0.5248
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1111
+ATOM   7015   CG ARG C 224     -33.087  53.300 102.308  0.00  0.00           C 0
+ATOM   7414   CG GLU C 276     -34.951  48.994 102.440  0.00  0.00           C 0
+ATOM   7021    N THR C 225     -30.182  52.798  99.702  0.00  0.00           N 0
+ATOM   7024    O THR C 225     -29.274  50.128 100.008  0.38  2.14           O 0
+ATOM   7147  OG1 THR C 242     -36.206  50.981  98.999  0.60  2.14           O 0
+ATOM   7022   CA THR C 225     -29.986  51.927  98.551  0.00  0.00           C 0
+ATOM   7013    O ARG C 224     -31.995  53.810  98.798  0.00  0.00           O 0
+ATOM   7012    C ARG C 224     -31.178  53.690  99.722  0.00  0.00           C 0
+ATOM   7418    N GLU C 277     -32.312  47.065 100.452  0.79  3.28           N 0
+ATOM   7130    O VAL C 240     -31.558  51.136  95.314  0.82  4.29           O 0
+ATOM   7023    C THR C 225     -29.404  50.535  98.848  0.00  0.00           C 0
+ATOM   7132  CG1 VAL C 240     -34.732  49.470  94.245  0.00  0.00           C 0
+ATOM   7427    N CYS C 278     -31.487  45.648  98.048  0.62  1.09           N 0
+ATOM   7432   SG CYS C 278     -34.086  45.653  95.954  0.00  0.00           S 0
+ATOM   7410   CA GLU C 276     -34.689  47.288 100.586  0.00  0.00           C 0
+TER
+END

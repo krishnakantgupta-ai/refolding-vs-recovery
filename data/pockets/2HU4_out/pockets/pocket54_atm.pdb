@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    54:
+HEADER 0  - Pocket Score                      : 0.0253
+HEADER 1  - Drug Score                        : 0.0022
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.8880
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5989
+HEADER 5  - Mean B-factor of pocket residues  : 0.5665
+HEADER 6  - Hydrophobicity Score              : -16.4444
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.2222
+HEADER 9  - Pocket volume (Monte Carlo)       : 243.0468
+HEADER 10 - Pocket volume (convex hull)       : 7.4912
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.4400
+ATOM  12919  ND2 ASN E 221     -41.286-112.354  99.298  0.56  9.84           N 0
+ATOM  13093   CD PRO E 245     -43.380-115.828  99.574  0.00  0.00           C 0
+ATOM  12896    O ARG E 219     -45.496-109.262 100.796  0.28  7.50           O 0
+ATOM  13084   CA GLY E 244     -44.500-113.652  98.043  0.00  0.00           C 0
+ATOM  13115    O GLN E 249     -44.652-118.791 100.040  0.83  5.36           O 0
+ATOM  12900   NE ARG E 219     -50.071-112.696 102.105  0.56  2.19           N 0
+ATOM  13122   CA ALA E 250     -46.492-117.858  98.205  0.00  0.00           C 0
+ATOM  13123    C ALA E 250     -48.003-117.687  98.051  0.00  0.00           C 0
+ATOM  13124    O ALA E 250     -48.765-118.633  98.270  0.74  5.36           O 0
+ATOM  13114    C GLN E 249     -45.327-119.613  99.424  0.00  0.00           C 0
+ATOM  13116   CB GLN E 249     -45.894-121.439 100.989  0.00  0.00           C 0
+ATOM  13264  OE2 GLU E 267     -53.657-115.979  99.559  0.38  9.64           O 0
+ATOM  13130   CB SER E 251     -50.246-114.909  98.243  0.00  0.00           C 0
+ATOM  12903  NH2 ARG E 219     -51.578-113.494 103.661  0.47  9.84           N 0
+ATOM  12899   CD ARG E 219     -48.898-111.929 101.698  0.00  0.00           C 0
+ATOM  12898   CG ARG E 219     -48.752-111.849 100.190  0.00  0.00           C 0
+ATOM  13078    O ASP E 243     -47.079-113.929  97.250  0.00  0.00           O 0
+ATOM  12897   CB ARG E 219     -47.607-110.925  99.832  0.00  0.00           C 0
+ATOM  12916   CB ASN E 221     -42.819-110.557  98.745  0.00  0.00           C 0
+ATOM  13126    N SER E 251     -48.437-116.482  97.696  0.76  1.09           N 0
+TER
+END

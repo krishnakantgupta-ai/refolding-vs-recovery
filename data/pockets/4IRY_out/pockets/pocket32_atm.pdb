@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    32:
+HEADER 0  - Pocket Score                      : -0.0295
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    29
+HEADER 3  - Mean alpha-sphere radius          : 3.7326
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5119
+HEADER 5  - Mean B-factor of pocket residues  : 0.4987
+HEADER 6  - Hydrophobicity Score              : -4.3333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 230.4585
+HEADER 10 - Pocket volume (convex hull)       : 6.6022
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.2069
+ATOM   3941   CZ ARG A  99     -39.718   3.129  34.371  0.00  0.00           C 0
+ATOM   3940   NE ARG A  99     -39.866   2.286  35.392  0.00  0.00           N 0
+ATOM   3954    O ASP A 101     -42.864   5.554  41.191  0.00  0.00           O 0
+ATOM   3943  NH2 ARG A  99     -40.739   3.418  33.583  0.00  0.00           N 0
+ATOM   3952   CA ASP A 101     -42.467   3.460  42.258  0.00  0.00           C 0
+ATOM   3936    O ARG A  99     -40.517   0.065  39.613  0.00  0.00           O 0
+ATOM   3953    C ASP A 101     -42.048   4.776  41.635  0.00  0.00           C 0
+ATOM   3960   CA GLY A 102     -40.305   6.311  41.035  0.00  0.00           C 0
+ATOM   3959    N GLY A 102     -40.764   5.020  41.519  0.84  1.09           N 0
+ATOM   3938   CG ARG A  99     -39.229   1.591  37.719  0.00  0.00           C 0
+ATOM   3939   CD ARG A  99     -38.786   1.910  36.300  0.00  0.00           C 0
+ATOM   6030  OE2 GLU A 375     -35.648   6.911  36.192  0.76  5.36           O 0
+ATOM   3937   CB ARG A  99     -38.006   1.364  38.593  0.00  0.00           C 0
+ATOM   3980  NE1 TRP A 104     -34.703   3.735  37.456  0.76  1.09           N 0
+ATOM   3942  NH1 ARG A  99     -38.548   3.694  34.138  0.60  3.28           N 0
+ATOM   3961    C GLY A 102     -38.926   6.638  41.549  0.00  0.00           C 0
+ATOM   3962    O GLY A 102     -38.428   7.744  41.399  0.62  7.50           O 0
+ATOM   3978  CD1 TRP A 104     -34.294   3.887  38.748  0.00  0.00           C 0
+ATOM   3963    N LYS A 103     -38.333   5.639  42.181  0.00  0.00           N 0
+ATOM   3966    O LYS A 103     -37.504   3.311  42.005  0.00  0.00           O 0
+ATOM   3965    C LYS A 103     -36.604   4.131  42.157  0.00  0.00           C 0
+TER
+END

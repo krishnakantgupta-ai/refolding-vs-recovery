@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : 0.0219
+HEADER 1  - Drug Score                        : 0.0012
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 3.9664
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5965
+HEADER 5  - Mean B-factor of pocket residues  : 0.0901
+HEADER 6  - Hydrophobicity Score              : 9.0000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.1250
+HEADER 9  - Pocket volume (Monte Carlo)       : 303.8376
+HEADER 10 - Pocket volume (convex hull)       : 11.2264
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.2692
+ATOM   2207   CB THR A 280      28.258  -5.157  64.152  0.00  0.00           C 0
+ATOM   2198    O ASN A 279      31.379  -6.627  65.087  0.47  4.29           O 0
+ATOM    310  ND2 ASN A  43      31.706  -0.569  65.327  0.46  9.84           N 0
+ATOM   2208  OG1 THR A 280      27.359  -4.713  65.171  0.58  1.07           O 0
+ATOM    307   CB ASN A  43      31.605   1.444  66.777  0.00  0.00           C 0
+ATOM    303    N ASN A  43      29.535   2.766  67.010  0.75  1.09           N 0
+ATOM   2276    O ASN A 290      27.146  -2.752  72.474  0.28  6.43           O 0
+ATOM    295    C HIS A  42      28.895   3.664  67.779  0.00  0.00           C 0
+ATOM   2273    N ASN A 290      26.773  -2.332  69.479  0.00  0.00           N 0
+ATOM   2263    O ALA A 288      27.764   0.514  66.516  0.64  1.07           O 0
+ATOM    294   CA HIS A  42      27.423   3.400  68.097  0.00  0.00           C 0
+ATOM    285    CASER A  41      26.334   3.899  70.242  0.00  0.00           C 0
+ATOM    293    N HIS A  42      27.107   4.284  69.227  0.00  0.00           N 0
+ATOM    289   CBASER A  41      27.185   4.362  72.537  0.00  0.00           C 0
+ATOM   2277   CB ASN A 290      28.656  -3.750  70.251  0.00  0.00           C 0
+ATOM   2280  ND2 ASN A 290      30.332  -4.849  71.663  0.00  0.00           N 0
+ATOM   2264   CB ALA A 288      28.412  -1.491  64.024  0.00  0.00           C 0
+ATOM   2267    C ILE A 289      26.147  -2.408  68.303  0.00  0.00           C 0
+ATOM    287    OASER A  41      25.719   2.833  70.252  0.78  6.43           O 0
+ATOM    304   CA ASN A  43      30.987   2.860  66.866  0.00  0.00           C 0
+ATOM    296    O HIS A  42      29.481   4.630  68.302  0.32  2.14           O 0
+TER
+END

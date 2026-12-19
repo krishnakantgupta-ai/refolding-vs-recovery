@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     1:
+HEADER 0  - Pocket Score                      : 0.1320
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.1486
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7256
+HEADER 5  - Mean B-factor of pocket residues  : 0.2430
+HEADER 6  - Hydrophobicity Score              : 25.6667
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 2.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 281.7032
+HEADER 10 - Pocket volume (convex hull)       : 10.5290
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM    668   CB ALA D  13     -15.652   9.720  -0.668  0.00  0.00           C 0
+ATOM    474   CB ALA C  13     -18.976  15.839  -1.371  0.00  0.00           C 0
+ATOM     86   CB ALA A  13      -9.623  12.962  -1.890  0.00  0.00           C 0
+ATOM    280   CB ALA B  13     -13.449  18.986  -3.176  0.00  0.00           C 0
+ATOM    641   CB ALA D   9     -10.781   9.761  -5.136  0.00  0.00           C 0
+ATOM    647   OG SER D  10     -15.416   9.334  -5.363  0.00  0.00           O 0
+ATOM    640    O ALA D   9     -12.362   9.124  -2.552  0.00  0.00           O 0
+ATOM     58    O ALA A   9      -9.191  15.717  -4.691  0.74  1.07           O 0
+ATOM     59   CB ALA A   9     -11.370  17.342  -6.547  0.00  0.00           C 0
+ATOM    259   OG SER B  10     -14.641  16.770  -8.223  0.00  0.00           O 0
+ATOM    255   CA SER B  10     -15.074  18.710  -6.838  0.00  0.00           C 0
+ATOM    252    O ALA B   9     -16.701  18.641  -4.580  0.00  0.00           O 0
+ATOM    251    C ALA B   9     -17.205  18.584  -5.709  0.00  0.00           C 0
+ATOM    253   CB ALA B   9     -19.111  17.052  -5.748  0.00  0.00           C 0
+ATOM     65   OG SER A  10     -10.936  12.521  -7.724  0.39  1.07           O 0
+ATOM    453   OG SER C  10     -19.548  13.320  -6.507  0.00  0.00           O 0
+ATOM    449   CA SER C  10     -20.703  13.329  -4.447  0.00  0.00           C 0
+ATOM    446    O ALA C   9     -19.634  12.341  -2.121  0.00  0.00           O 0
+ATOM     57    C ALA A   9      -9.523  15.818  -5.865  0.00  0.00           C 0
+ATOM     60    N SER A  10      -9.598  14.773  -6.695  0.00  0.00           N 0
+ATOM     61   CA SER A  10      -9.304  13.440  -6.255  0.00  0.00           C 0
+ATOM    447   CB ALA C   9     -18.213   9.784  -3.287  0.00  0.00           C 0
+ATOM    445    C ALA C   9     -19.881  11.565  -3.044  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : 0.0705
+HEADER 1  - Drug Score                        : 0.0312
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.6902
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4369
+HEADER 5  - Mean B-factor of pocket residues  : 0.2289
+HEADER 6  - Hydrophobicity Score              : 65.2857
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 99.1647
+HEADER 10 - Pocket volume (convex hull)       : 0.5781
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 1.0000
+ATOM   3281  CD2 LEU B  99     -58.088  39.263  40.135  0.00  0.00           C 0
+ATOM   2264   CZ PHE A 294     -54.399  42.037  35.429  0.00  0.00           C 0
+ATOM   2912  CG1 VAL B  55     -53.740  38.906  40.210  0.00  0.00           C 0
+ATOM   2946   SD MET B  59     -54.774  38.024  33.946  0.00  0.00           S 0
+ATOM   3246    C ASN B  95     -61.040  42.319  36.644  0.00  0.00           C 0
+ATOM   3252    N ALA B  96     -60.006  42.856  36.012  0.00  0.00           N 0
+ATOM   3248   CB ASN B  95     -61.740  40.550  35.090  0.00  0.00           C 0
+ATOM   3223  CZ3 TRP B  92     -58.192  38.163  32.444  0.00  0.00           C 0
+ATOM   3221  CE3 TRP B  92     -58.364  39.398  31.884  0.00  0.00           C 0
+ATOM   3256   CB ALA B  96     -57.861  43.835  35.545  0.00  0.00           C 0
+ATOM   2910    O VAL B  55     -53.122  36.785  37.984  0.55  3.21           O 0
+ATOM   2945   CG MET B  59     -53.162  38.155  34.710  0.00  0.00           C 0
+ATOM   3253   CA ALA B  96     -58.801  43.374  36.625  0.00  0.00           C 0
+TER
+END

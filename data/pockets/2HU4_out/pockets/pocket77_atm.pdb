@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    77:
+HEADER 0  - Pocket Score                      : -0.0144
+HEADER 1  - Drug Score                        : 0.0011
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9637
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6255
+HEADER 5  - Mean B-factor of pocket residues  : 0.3002
+HEADER 6  - Hydrophobicity Score              : 58.8889
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 253.4719
+HEADER 10 - Pocket volume (convex hull)       : 6.9799
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.4444
+ATOM   2290    O THR A 384     -19.947  96.641  93.991  0.32  5.36           O 0
+ATOM   2288   CA THR A 384     -19.236  94.565  93.055  0.00  0.00           C 0
+ATOM   2293  CG2 THR A 384     -18.421  94.402  90.671  0.00  0.00           C 0
+ATOM   1939   SG CYS A 336     -16.821  97.838  95.644  0.00  0.00           S 0
+ATOM   2276    O TRP A 383     -17.254  92.963  94.155  0.00  0.00           O 0
+ATOM   2279  CD1 TRP A 383     -16.274  91.473  91.506  0.00  0.00           C 0
+ATOM   2281  NE1 TRP A 383     -14.929  91.314  91.280  0.90  6.56           N 0
+ATOM   1696  CZ2 TRP A 302     -11.510  93.269  91.557  0.00  0.00           C 0
+ATOM   1823   SG CYS A 318     -16.936  95.803  95.605  0.00  0.00           S 0
+ATOM   1938   CB CYS A 336     -15.238  98.297  96.419  0.00  0.00           C 0
+ATOM   1801    O TYR A 316     -13.847  93.961  96.313  0.00  0.00           O 0
+ATOM   1937    O CYS A 336     -12.533  97.430  97.370  0.55  5.36           O 0
+ATOM   1795   CA GLY A 315      -9.700  94.768  94.336  0.00  0.00           C 0
+ATOM   1789    O ILE A 314      -8.746  95.477  91.866  0.00  0.00           O 0
+ATOM   1460   OH TYR A 273      -7.703  97.458  95.170  0.61  4.29           O 0
+ATOM   1798    N TYR A 316     -11.203  94.313  96.160  0.00  0.00           N 0
+ATOM   1693  NE1 TRP A 302     -12.027  92.371  93.839  0.00  0.00           N 0
+TER
+END

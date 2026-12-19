@@ -1,0 +1,83 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : -0.0195
+HEADER 1  - Drug Score                        : 0.6211
+HEADER 2  - Number of alpha spheres           :    84
+HEADER 3  - Mean alpha-sphere radius          : 4.0448
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5749
+HEADER 5  - Mean B-factor of pocket residues  : 0.2747
+HEADER 6  - Hydrophobicity Score              : 55.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.6364
+HEADER 9  - Pocket volume (Monte Carlo)       : 987.3819
+HEADER 10 - Pocket volume (convex hull)       : 336.5358
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 40.6316
+HEADER 13 - Number of apolar alpha sphere     :    57
+HEADER 14 - Proportion of apolar alpha sphere : 0.6786
+ATOM    550    O LEU C  22     -27.156  25.560  10.582  0.41  4.29           O 0
+ATOM    549    C LEU C  22     -26.437  25.048   9.693  0.00  0.00           C 0
+ATOM    555    N ASP C  23     -25.341  24.362   9.939  0.00  0.00           N 0
+ATOM    551   CB LEU C  22     -27.771  24.025   7.907  0.00  0.00           C 0
+ATOM    526   CA TRP C  20     -22.576  22.324   7.593  0.00  0.00           C 0
+ATOM    498  CD2 HIS C  16     -20.592  17.371   6.089  0.00  0.00           C 0
+ATOM    521   CB LEU C  19     -25.458  18.956   7.117  0.00  0.00           C 0
+ATOM    525    N TRP C  20     -23.538  21.500   6.877  0.00  0.00           N 0
+ATOM    500  NE2 HIS C  16     -19.489  17.174   6.889  0.64  7.66           N 0
+ATOM    730  CZ2 TRP D  20     -21.913  12.967  12.001  0.00  0.00           C 0
+ATOM    520    O LEU C  19     -25.205  21.986   8.308  0.53  2.14           O 0
+ATOM    556   CA ASP C  23     -24.894  24.218  11.264  0.00  0.00           C 0
+ATOM    518   CA LEU C  19     -25.723  20.387   6.646  0.00  0.00           C 0
+ATOM    554  CD2 LEU C  22     -29.831  23.270   6.748  0.00  0.00           C 0
+ATOM    727  NE1 TRP D  20     -19.451  12.565  11.621  0.38  2.19           N 0
+ATOM    767  NH2 ARG D  24     -18.873  14.776  13.718  0.80  4.37           N 0
+ATOM    559   CB ASP C  23     -23.655  23.311  11.309  0.00  0.00           C 0
+ATOM    561  OD1 ASP C  23     -23.774  22.669  13.651  0.00  0.00           O 0
+ATOM    531  CD1 TRP C  20     -19.298  22.428   8.515  0.00  0.00           C 0
+ATOM    560   CG ASP C  23     -23.107  23.190  12.699  0.00  0.00           C 0
+ATOM    562  OD2 ASP C  23     -22.003  23.678  12.862  0.00  0.00           O 0
+ATOM    499  CE1 HIS C  16     -18.517  16.639   6.160  0.00  0.00           C 0
+ATOM    725  CD1 TRP D  20     -18.724  11.608  10.934  0.00  0.00           C 0
+ATOM    519    C LEU C  19     -24.787  21.356   7.351  0.00  0.00           C 0
+ATOM    523  CD1 LEU C  19     -26.718  16.883   7.729  0.00  0.00           C 0
+ATOM    524  CD2 LEU C  19     -27.494  18.237   5.743  0.00  0.00           C 0
+ATOM    732  CH2 TRP D  20     -23.153  12.452  11.685  0.00  0.00           C 0
+ATOM    731  CZ3 TRP D  20     -23.288  11.300  10.875  0.00  0.00           C 0
+ATOM    728  CE2 TRP D  20     -20.789  12.293  11.486  0.00  0.00           C 0
+ATOM    486    O LEU C  15     -25.115  18.018   3.468  0.00  0.00           O 0
+ATOM    485    C LEU C  15     -24.498  17.611   2.485  0.00  0.00           C 0
+ATOM    491    N HIS C  16     -23.190  17.388   2.498  0.00  0.00           N 0
+ATOM    487   CB LEU C  15     -25.752  15.850   1.283  0.00  0.00           C 0
+ATOM    465    O ILE C  12     -22.172  14.921   1.406  0.00  0.00           O 0
+ATOM    463   CA ILE C  12     -22.691  12.991   0.087  0.00  0.00           C 0
+ATOM    489  CD1 LEU C  15     -26.890  13.801   0.445  0.00  0.00           C 0
+ATOM    529   CB TRP C  20     -21.254  22.164   6.890  0.00  0.00           C 0
+ATOM    492   CA HIS C  16     -22.394  17.647   3.667  0.00  0.00           C 0
+ATOM    522   CG LEU C  19     -26.264  17.761   6.559  0.00  0.00           C 0
+ATOM    726  CD2 TRP D  20     -20.902  11.132  10.675  0.00  0.00           C 0
+ATOM    729  CE3 TRP D  20     -22.176  10.636  10.371  0.00  0.00           C 0
+ATOM    692  CD2 HIS D  16     -14.540  10.914   6.853  0.00  0.00           C 0
+ATOM    690   CG HIS D  16     -14.237  10.025   5.834  0.00  0.00           C 0
+ATOM    689   CB HIS D  16     -15.129   9.226   4.963  0.00  0.00           C 0
+ATOM    497  ND1 HIS C  16     -18.960  16.497   4.920  0.00  0.00           N 0
+ATOM    667    O ALA D  13     -16.866   8.717   2.231  0.60  2.14           O 0
+ATOM    471   CA ALA C  13     -20.140  15.809  -0.321  0.00  0.00           C 0
+ATOM    474   CB ALA C  13     -18.976  15.839  -1.371  0.00  0.00           C 0
+ATOM    446    O ALA C   9     -19.634  12.341  -2.121  0.00  0.00           O 0
+ATOM    470    N ALA C  13     -20.967  14.600  -0.493  0.00  0.00           N 0
+ATOM    668   CB ALA D  13     -15.652   9.720  -0.668  0.00  0.00           C 0
+ATOM    468  CG2 ILE C  12     -21.492  11.840   1.905  0.00  0.00           C 0
+ATOM    467  CG1 ILE C  12     -22.645  10.554   0.144  0.00  0.00           C 0
+ATOM    724   CG TRP D  20     -19.571  10.718  10.343  0.00  0.00           C 0
+ATOM    723   CB TRP D  20     -19.208   9.519   9.633  0.00  0.00           C 0
+ATOM    695    N LEU D  17     -17.832   8.493   5.391  0.71  1.09           N 0
+ATOM    699   CB LEU D  17     -20.089   8.812   4.599  0.00  0.00           C 0
+ATOM    701  CD1 LEU D  17     -22.136  10.122   4.898  0.00  0.00           C 0
+ATOM    496   CG HIS C  16     -20.268  16.944   4.842  0.00  0.00           C 0
+ATOM    495   CB HIS C  16     -21.061  16.916   3.568  0.00  0.00           C 0
+ATOM    702  CD2 LEU D  17     -22.324   8.026   3.781  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    48:
+HEADER 0  - Pocket Score                      : -0.0734
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9879
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6476
+HEADER 5  - Mean B-factor of pocket residues  : 0.3225
+HEADER 6  - Hydrophobicity Score              : 2.5000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 233.7538
+HEADER 10 - Pocket volume (convex hull)       : 9.8078
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0476
+ATOM    103  OD2 ASP B  34      30.017  38.600  32.887  0.57  2.14           O 0
+ATOM    102  OD1 ASP B  34      29.357  36.548  33.366  0.00  0.00           O 0
+ATOM    127   NE ARG B  38      28.779  40.793  36.933  0.68  7.66           N 0
+ATOM    101   CG ASP B  34      29.131  37.770  33.209  0.00  0.00           C 0
+ATOM    130  NH2 ARG B  38      29.299  40.810  34.680  0.00  0.00           N 0
+ATOM   2139   CG ASP B 290      34.913  37.714  32.704  0.00  0.00           C 0
+ATOM   2140  OD1 ASP B 290      33.885  38.145  32.149  0.61  3.21           O 0
+ATOM   2141  OD2 ASP B 290      35.814  38.455  33.149  0.00  0.00           O 0
+ATOM   2121    O GLY B 288      35.965  33.450  36.352  0.51  6.43           O 0
+ATOM   2103    O VAL B 285      32.223  34.022  39.352  0.00  0.00           O 0
+ATOM   2120    C GLY B 288      35.182  32.856  37.089  0.00  0.00           C 0
+ATOM   2119   CA GLY B 288      35.490  32.766  38.566  0.00  0.00           C 0
+ATOM   2106  CG2 VAL B 285      28.782  34.877  39.228  0.00  0.00           C 0
+ATOM    125   CG ARG B  38      27.340  39.453  38.419  0.00  0.00           C 0
+ATOM   2104   CB VAL B 285      29.313  34.502  37.878  0.00  0.00           C 0
+ATOM   2125    O TYR B 289      32.519  34.424  35.336  0.75  4.29           O 0
+ATOM   2138   CB ASP B 290      35.072  36.223  32.830  0.00  0.00           C 0
+ATOM   2135   CA ASP B 290      33.746  35.513  33.092  0.00  0.00           C 0
+TER
+END

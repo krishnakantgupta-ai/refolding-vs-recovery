@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    28:
+HEADER 0  - Pocket Score                      : -0.0181
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.7063
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3993
+HEADER 5  - Mean B-factor of pocket residues  : 0.1464
+HEADER 6  - Hydrophobicity Score              : 17.1429
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 169.5516
+HEADER 10 - Pocket volume (convex hull)       : 3.6836
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM   1243   CB ARG B 174      -1.098  36.313  27.040  0.00  0.00           C 0
+ATOM   1391  NH2 ARG B 195      -5.418  31.877  26.737  0.30  7.66           N 0
+ATOM   1361   CG GLU B 192      -3.233  32.106  24.026  0.00  0.00           C 0
+ATOM   1364  OE2 GLU B 192      -0.832  32.194  24.096  0.79  3.21           O 0
+ATOM   1227    O LEU B 172       1.546  32.187  29.547  0.00  0.00           O 0
+ATOM   1214    O SER B 170       0.014  28.129  29.103  0.37  4.29           O 0
+ATOM   1215   CB SER B 170       0.364  25.603  27.408  0.00  0.00           C 0
+ATOM   1212   CA SER B 170       1.116  26.929  27.375  0.00  0.00           C 0
+ATOM   1354   SD MET B 191      -5.018  25.942  26.318  0.00  0.00           S 0
+ATOM   1332  CG2 THR B 188       0.697  28.592  24.229  0.00  0.00           C 0
+ATOM   1329    O THR B 188      -2.239  28.895  22.603  0.58  1.07           O 0
+ATOM   1390  NH1 ARG B 195      -5.914  29.904  27.816  0.00  0.00           N 0
+ATOM   1353   CG MET B 191      -5.677  26.887  24.964  0.00  0.00           C 0
+TER
+END

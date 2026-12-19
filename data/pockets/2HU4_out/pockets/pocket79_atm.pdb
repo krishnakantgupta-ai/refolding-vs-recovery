@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    79:
+HEADER 0  - Pocket Score                      : -0.0179
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8958
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5298
+HEADER 5  - Mean B-factor of pocket residues  : 0.4144
+HEADER 6  - Hydrophobicity Score              : 8.2857
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 206.7463
+HEADER 10 - Pocket volume (convex hull)       : 5.9281
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   1782   CG GLN A 313      -7.513  94.345  86.102  0.00  0.00           C 0
+ATOM   1768    O TYR A 312      -4.181  94.601  86.358  0.54  7.50           O 0
+ATOM   1760   CB GLU A 311      -1.605  92.305  81.940  0.00  0.00           C 0
+ATOM   1784  OE1 GLN A 313      -9.095  94.683  84.321  0.00  0.00           O 0
+ATOM   1562  OE1 GLU A 286      -7.568  88.113  82.216  0.70  7.50           O 0
+ATOM   1783   CD GLN A 313      -8.892  94.240  85.454  0.00  0.00           C 0
+ATOM   1785  NE2 GLN A 313      -9.846  93.650  86.171  0.85  3.28           N 0
+ATOM   1759    O GLU A 311      -2.943  90.736  84.161  0.75  4.29           O 0
+ATOM   1727   CB ASN A 306      -3.582  88.396  81.008  0.00  0.00           C 0
+ATOM   1711   OG SER A 304      -8.466  90.068  87.767  0.68  5.36           O 0
+ATOM   1765    N TYR A 312      -2.352  92.567  85.338  0.67  1.09           N 0
+ATOM   1758    C GLU A 311      -2.211  91.719  84.323  0.00  0.00           C 0
+ATOM   1709    O SER A 304      -5.351  90.124  87.607  0.58  1.07           O 0
+ATOM   1767    C TYR A 312      -4.286  93.458  86.796  0.00  0.00           C 0
+ATOM   1713   CA PHE A 305      -4.327  88.442  85.709  0.00  0.00           C 0
+TER
+END

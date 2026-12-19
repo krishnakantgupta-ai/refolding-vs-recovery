@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    38:
+HEADER 0  - Pocket Score                      : -0.0423
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8083
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4272
+HEADER 5  - Mean B-factor of pocket residues  : 0.3214
+HEADER 6  - Hydrophobicity Score              : 12.2000
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 5.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 250.4818
+HEADER 10 - Pocket volume (convex hull)       : 16.3958
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1875
+ATOM    470   OH TYR B  78      11.326  42.379  30.234  0.57  2.14           O 0
+ATOM    903  CG2 THR B 130      14.751  44.640  29.174  0.00  0.00           C 0
+ATOM    891  OD2 ASP B 128      14.428  48.410  33.629  0.00  0.00           O 0
+ATOM    398  CD1 PHE B  71      12.240  45.261  35.974  0.00  0.00           C 0
+ATOM    841  NH2 ARG B 121      13.575  49.476  36.904  0.63  9.84           N 0
+ATOM    440  NH1 ARG B  75       6.809  46.728  32.590  0.00  0.00           N 0
+ATOM    441  NH2 ARG B  75       7.998  44.910  31.830  0.65  6.56           N 0
+ATOM    458   NZ LYS B  77       9.074  43.176  27.999  0.67  8.75           N 0
+ATOM    419  OE2 GLU B  73       7.280  48.998  38.328  0.32  9.64           O 0
+ATOM    417   CD GLU B  73       6.268  48.423  37.876  0.00  0.00           C 0
+ATOM    418  OE1 GLU B  73       5.600  48.867  36.920  0.25  9.64           O 0
+ATOM    395    O PHE B  71       7.828  44.340  35.267  0.00  0.00           O 0
+ATOM    888   CB ASP B 128      16.075  47.027  32.689  0.00  0.00           C 0
+ATOM    793   CD ARG B 117      11.346  46.850  39.778  0.00  0.00           C 0
+ATOM    393   CA PHE B  71       9.586  43.804  36.861  0.00  0.00           C 0
+ATOM    919  CD1 LEU B 133      12.769  41.838  33.668  0.00  0.00           C 0
+TER
+END

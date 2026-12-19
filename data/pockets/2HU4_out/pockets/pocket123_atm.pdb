@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   123:
+HEADER 0  - Pocket Score                      : -0.0732
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.9524
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6242
+HEADER 5  - Mean B-factor of pocket residues  : 0.4234
+HEADER 6  - Hydrophobicity Score              : -0.6000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 328.1319
+HEADER 10 - Pocket volume (convex hull)       : 16.4767
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1053
+ATOM  23595    O GLY H 455     -42.648 -95.715  94.922  0.71  6.43           O 0
+ATOM  23120  OD2 ASP H 396     -40.503 -90.889  98.064  0.00  0.00           O 0
+ATOM  23593   CA GLY H 455     -43.932 -93.700  95.051  0.00  0.00           C 0
+ATOM  23592    N GLY H 455     -44.968 -94.635  95.426  0.73  3.28           N 0
+ATOM  23594    C GLY H 455     -42.739 -94.524  94.599  0.00  0.00           C 0
+ATOM  23586   CA VAL H 454     -46.800 -96.167  94.965  0.00  0.00           C 0
+ATOM  23109   CG GLN H 395     -46.689 -90.943  94.630  0.00  0.00           C 0
+ATOM  23583  OG1 THR H 453     -50.419 -93.897  94.302  0.78  4.29           O 0
+ATOM  23093  CG1 VAL H 392     -50.315 -88.515  99.376  0.00  0.00           C 0
+ATOM  23108   CB GLN H 395     -46.849 -89.604  95.359  0.00  0.00           C 0
+ATOM  23576  OD1 ASP H 452     -53.217 -95.644  97.464  0.00  0.00           O 0
+ATOM  20827    O ASN H  95     -53.759 -90.021  96.165  0.35  7.50           O 0
+ATOM  23112  NE2 GLN H 395     -48.793 -90.311  93.603  0.66  1.09           N 0
+ATOM  20833   CA GLY H  96     -52.582 -90.774  93.756  0.00  0.00           C 0
+ATOM  23110   CD GLN H 395     -47.843 -91.230  93.671  0.00  0.00           C 0
+ATOM  23581    O THR H 453     -49.350 -97.003  95.745  0.00  0.00           O 0
+ATOM  23577  OD2 ASP H 452     -51.818 -97.300  97.904  0.38  5.36           O 0
+ATOM  23098    O LYS H 394     -45.944 -89.195  99.114  0.00  0.00           O 0
+ATOM  23105   CA GLN H 395     -45.723 -89.264  96.342  0.00  0.00           C 0
+ATOM  23113    N ASP H 396     -43.413 -89.817  95.797  0.66  1.09           N 0
+TER
+END

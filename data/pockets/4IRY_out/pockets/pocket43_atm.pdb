@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    43:
+HEADER 0  - Pocket Score                      : -0.0504
+HEADER 1  - Drug Score                        : 0.0012
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.8376
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4106
+HEADER 5  - Mean B-factor of pocket residues  : 0.1978
+HEADER 6  - Hydrophobicity Score              : 10.9000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 326.5312
+HEADER 10 - Pocket volume (convex hull)       : 26.9105
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3200
+ATOM   1958  CD1 LEU B 264      -2.679  15.506  16.531  0.00  0.00           C 0
+ATOM   1143  OD2 ASP B 160      -8.512  15.857  18.379  0.55  3.21           O 0
+ATOM   6453    O SER A 482      -7.813  14.760  13.138  0.62  1.07           O 0
+ATOM   6465   CA GLU A 484      -8.640  11.209  16.137  0.00  0.00           C 0
+ATOM   6459    O ASN A 483      -8.076  11.756  13.427  0.00  0.00           O 0
+ATOM   1935   CG ARG B 261      -6.839  18.160  14.797  0.00  0.00           C 0
+ATOM   6445    O MET A 481      -6.027  12.916  10.552  0.00  0.00           O 0
+ATOM   1933    O ARG B 261      -2.616  17.634  13.037  0.00  0.00           O 0
+ATOM   1934   CB ARG B 261      -5.788  17.927  13.759  0.00  0.00           C 0
+ATOM   1967  CD1 ILE B 265      -1.304  13.419  10.252  0.00  0.00           C 0
+ATOM   1956   CB LEU B 264      -0.804  15.949  14.993  0.00  0.00           C 0
+ATOM   1157   CD ARG B 162      -2.729  11.711  18.517  0.00  0.00           C 0
+ATOM   1965  CG1 ILE B 265       0.026  13.753  10.863  0.00  0.00           C 0
+ATOM   1955    O LEU B 264       2.253  15.489  13.911  0.53  5.36           O 0
+ATOM   6449   CE MET A 481      -2.922  10.859   7.491  0.00  0.00           C 0
+ATOM   5778  NH1 ARG A 342      -6.520   8.987  11.564  0.26  2.19           N 0
+ATOM   1160  NH1 ARG B 162      -4.081   9.784  16.935  0.69  4.37           N 0
+ATOM   1158   NE ARG B 162      -4.067  11.156  18.782  0.60  1.09           N 0
+ATOM   1155   CB ARG B 162      -3.430  13.446  20.259  0.00  0.00           C 0
+ATOM   6468   CB GLU A 484      -9.101  11.559  17.551  0.00  0.00           C 0
+ATOM   1159   CZ ARG B 162      -4.682  10.254  18.022  0.00  0.00           C 0
+TER
+END

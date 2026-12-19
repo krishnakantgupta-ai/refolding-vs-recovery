@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    37:
+HEADER 0  - Pocket Score                      : -0.0868
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.0263
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5588
+HEADER 5  - Mean B-factor of pocket residues  : 0.3948
+HEADER 6  - Hydrophobicity Score              : 12.1250
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 5.1250
+HEADER 9  - Pocket volume (Monte Carlo)       : 207.2149
+HEADER 10 - Pocket volume (convex hull)       : 6.9250
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1875
+ATOM   1408  CE1 HIS A 184     -56.392  43.979 -17.201  0.00  0.00           C 0
+ATOM   1409  NE2 HIS A 184     -55.823  44.412 -16.090  0.00  0.00           N 0
+ATOM   1661  OE2 GLU A 216     -61.869  43.953 -16.399  0.00  0.00           O 0
+ATOM   1777  ND2 ASN A 231     -56.160  44.377 -13.083  0.43  9.84           N 0
+ATOM   1639    N THR A 214     -57.627  39.086 -19.256  0.69  2.19           N 0
+ATOM   1642    O THR A 214     -58.071  41.674 -19.347  0.58  2.14           O 0
+ATOM   1644  OG1 THR A 214     -59.957  39.688 -20.839  0.53  8.57           O 0
+ATOM   1620    O ARG A 212     -58.280  35.605 -16.386  0.00  0.00           O 0
+ATOM   1629   CA PHE A 213     -56.686  37.611 -17.571  0.00  0.00           C 0
+ATOM   1635  CD2 PHE A 213     -55.665  38.125 -14.388  0.00  0.00           C 0
+ATOM   1613   NE ARG A 211     -58.117  36.392 -11.407  0.36  2.19           N 0
+ATOM   1616  NH2 ARG A 211     -58.928  38.420 -10.682  0.00  0.00           N 0
+ATOM   1801   OH TYR A 233     -55.828  41.023 -12.264  0.52  7.50           O 0
+ATOM   1632   CB PHE A 213     -55.537  38.336 -16.884  0.00  0.00           C 0
+TER
+END

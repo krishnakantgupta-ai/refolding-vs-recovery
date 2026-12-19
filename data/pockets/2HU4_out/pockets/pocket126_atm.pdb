@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   126:
+HEADER 0  - Pocket Score                      : -0.0833
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8456
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5507
+HEADER 5  - Mean B-factor of pocket residues  : 0.4441
+HEADER 6  - Hydrophobicity Score              : -1.6000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 187.2504
+HEADER 10 - Pocket volume (convex hull)       : 0.9648
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1250
+ATOM  14778   CB LEU E 464     -22.299-114.332  71.730  0.00  0.00           C 0
+ATOM  14561    N SER E 435     -20.489-115.240  77.850  0.70  3.28           N 0
+ATOM  14566   OG SER E 435     -17.777-114.935  77.168  0.00  0.00           O 0
+ATOM  14788   CD PRO E 465     -17.956-113.586  71.880  0.00  0.00           C 0
+ATOM  14564    O SER E 435     -19.102-112.421  76.745  0.18  1.07           O 0
+ATOM  14777    O LEU E 464     -19.509-115.334  70.352  0.61  2.14           O 0
+ATOM  14776    C LEU E 464     -20.016-114.285  70.731  0.00  0.00           C 0
+ATOM  14556   CB GLU E 433     -23.141-116.342  76.254  0.00  0.00           C 0
+ATOM  14560  OE2 GLU E 433     -24.340-117.733  73.361  0.27  5.36           O 0
+ATOM  14782    N PRO E 465     -19.304-113.325  71.342  0.00  0.00           N 0
+ATOM  14546    O LYS E 432     -22.640-119.119  78.669  0.00  0.00           O 0
+ATOM  14553   CA GLU E 433     -22.484-116.604  77.615  0.00  0.00           C 0
+ATOM  14557   CG GLU E 433     -23.829-117.587  75.682  0.00  0.00           C 0
+TER
+END

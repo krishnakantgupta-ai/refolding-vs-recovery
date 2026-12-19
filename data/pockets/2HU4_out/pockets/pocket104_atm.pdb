@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   104:
+HEADER 0  - Pocket Score                      : -0.0450
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0233
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6151
+HEADER 5  - Mean B-factor of pocket residues  : 0.4573
+HEADER 6  - Hydrophobicity Score              : 58.8889
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 245.2720
+HEADER 10 - Pocket volume (convex hull)       : 2.0652
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.4000
+ATOM  22434  NE1 TRP H 302     -53.751 -68.116  92.413  0.00  0.00           N 0
+ATOM  22437  CZ2 TRP H 302     -55.971 -66.970  92.093  0.00  0.00           C 0
+ATOM  23017    O TRP H 383     -54.609 -70.361  97.282  0.00  0.00           O 0
+ATOM  22542    O TYR H 316     -51.674 -67.598  95.280  0.41  2.14           O 0
+ATOM  22564   SG CYS H 318     -53.136 -67.991  98.786  0.00  0.00           S 0
+ATOM  23034  CG2 THR H 384     -57.901 -69.703  98.586  0.00  0.00           C 0
+ATOM  22680   SG CYS H 336     -52.996 -66.084  99.505  0.00  0.00           S 0
+ATOM  22679   CB CYS H 336     -52.211 -65.038  98.252  0.00  0.00           C 0
+ATOM  23022  NE1 TRP H 383     -56.549 -70.357  93.956  0.89  3.28           N 0
+ATOM  23020  CD1 TRP H 383     -56.582 -70.983  95.183  0.00  0.00           C 0
+ATOM  22536   CA GLY H 315     -53.150 -64.569  91.997  0.00  0.00           C 0
+ATOM  22530    O ILE H 314     -55.548 -63.405  91.207  0.00  0.00           O 0
+ATOM  22539    N TYR H 316     -51.501 -65.830  93.264  0.35  1.09           N 0
+ATOM  22678    O CYS H 336     -50.648 -64.269  95.821  0.68  6.43           O 0
+ATOM  22201   OH TYR H 273     -52.156 -61.079  92.186  0.00  0.00           O 0
+TER
+END

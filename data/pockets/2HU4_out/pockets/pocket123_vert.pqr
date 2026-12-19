@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket   123:
+HEADER 0  - Pocket Score                      : -0.0732
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of V. Vertices             :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.9524
+HEADER 4  - Mean alpha-sphere SA              : 0.6242
+HEADER 5  - Mean B-factor                     : 0.4234
+HEADER 6  - Hydrophobicity Score              : -0.6000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Volume Score                      : 3.2000
+HEADER 9  - Real volume (approximation)       : 328.1319
+HEADER 10 - Charge Score                      :    -1
+HEADER 11 - Local hydrophobic density Score   : 1.0000
+HEADER 12 - Number of apolar alpha sphere     :     2
+HEADER 13 - Proportion of apolar alpha sphere : 0.1053
+ATOM      1    O STP   123     -42.657 -94.573  99.183    0.00     4.41
+ATOM      2    O STP   123     -42.101 -94.153  98.158    0.00     3.64
+ATOM      3    O STP   123     -48.002 -93.391  96.932    0.00     3.61
+ATOM      4    C STP   123     -49.154 -92.018  97.676    0.00     4.06
+ATOM      5    O STP   123     -50.940 -92.308  98.020    0.00     4.08
+ATOM      6    O STP   123     -49.642 -91.473  97.107    0.00     3.79
+ATOM      7    O STP   123     -50.492 -91.202  96.520    0.00     3.49
+ATOM      8    O STP   123     -50.325 -91.214  96.847    0.00     3.70
+ATOM      9    O STP   123     -49.398 -91.624  96.898    0.00     3.60
+ATOM     10    O STP   123     -49.386 -91.636  96.866    0.00     3.57
+ATOM     11    O STP   123     -48.256 -93.447  98.128    0.00     4.42
+ATOM     12    O STP   123     -49.453 -93.640  98.600    0.00     4.41
+ATOM     13    O STP   123     -46.265 -92.401  97.773    0.00     3.49
+ATOM     14    O STP   123     -48.283 -93.202  98.420    0.00     4.69
+ATOM     15    O STP   123     -48.767 -92.572  98.255    0.00     4.48
+ATOM     16    O STP   123     -45.219 -92.267  97.853    0.00     3.40
+ATOM     17    O STP   123     -44.017 -93.024  99.286    0.00     4.29
+ATOM     18    C STP   123     -48.718 -92.198  98.101    0.00     4.21
+ATOM     19    O STP   123     -43.942 -92.322  98.546    0.00     3.76
+TER
+END

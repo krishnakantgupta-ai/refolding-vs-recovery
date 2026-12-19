@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    99:
+HEADER 0  - Pocket Score                      : -0.0363
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8866
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5222
+HEADER 5  - Mean B-factor of pocket residues  : 0.6124
+HEADER 6  - Hydrophobicity Score              : 7.2857
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 2.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 204.0401
+HEADER 10 - Pocket volume (convex hull)       : 5.6518
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.6250
+ATOM  15978   CB ASN F 234     -61.615 -78.313  35.324  0.00  0.00           C 0
+ATOM  15980  OD1 ASN F 234     -63.715 -79.510  35.585  0.25  7.50           O 0
+ATOM  14844   CB ALA F  86     -62.820 -76.637  41.101  0.00  0.00           C 0
+ATOM  14855  OD1 ASN F  88     -64.837 -72.570  39.764  0.00  0.00           O 0
+ATOM  15979   CG ASN F 234     -62.942 -78.926  34.815  0.00  0.00           C 0
+ATOM  14853   CB ASN F  88     -62.829 -71.973  38.553  0.00  0.00           C 0
+ATOM  15981  ND2 ASN F 234     -63.211 -78.762  33.505  0.66  6.56           N 0
+ATOM  14854   CG ASN F  88     -63.604 -72.402  39.807  0.00  0.00           C 0
+ATOM  16554  NE2 GLN F 308     -59.657 -74.534  32.615  0.57  7.66           N 0
+ATOM  16553  OE1 GLN F 308     -60.181 -76.678  32.144  0.58  3.21           O 0
+ATOM  14841   CA ALA F  86     -61.484 -77.198  40.665  0.00  0.00           C 0
+ATOM  14845    N GLY F  87     -59.965 -75.615  39.613  0.78  1.09           N 0
+ATOM  14849    N ASN F  88     -60.720 -72.985  39.322  0.74  1.09           N 0
+ATOM  15972  CG1 VAL F 233     -58.627 -75.670  35.963  0.00  0.00           C 0
+ATOM  16367   CA GLY F 285     -58.550 -71.657  35.434  0.00  0.00           C 0
+ATOM  14850   CA ASN F  88     -61.317 -71.763  38.806  0.00  0.00           C 0
+TER
+END

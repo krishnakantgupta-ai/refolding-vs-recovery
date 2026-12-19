@@ -1,0 +1,7 @@
+pdb,site,preparation,pocket,volume_A3,volume_published,druggability,druggability_published,hydrophobicity,hydrophobicity_published
+5VLI,HA receptor-binding site,chain C (mini-protein) removed,18,439.9,443,0.8,0.8,35.8,35.8
+6SYI,PA-PB1 groove,chain B (PB1-11 peptide) removed,2,1256.3,1247,0.28,0.07,19.6,19.7
+2HU4,NA catalytic site,as downloaded; G39 stripped by fpocket,1,1126.4,1143,0.75,0.51,2.8,2.8
+3C9J,M2 pore,as downloaded; ligand 308 stripped by fpocket,1,281.7,282,0.0,0.0,25.7,25.7
+3R2X,HA stalk,as downloaded; largest pocket,3,837.1,774,0.02,0.03,2.9,
+4IRY,Nucleoprotein,as downloaded; largest pocket,69,1405.2,1408,0.0,0.01,10.0,

@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    85:
+HEADER 0  - Pocket Score                      : -0.0272
+HEADER 1  - Drug Score                        : 0.0026
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.9244
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6111
+HEADER 5  - Mean B-factor of pocket residues  : 0.3570
+HEADER 6  - Hydrophobicity Score              : 5.4444
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 346.9070
+HEADER 10 - Pocket volume (convex hull)       : 29.3168
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 5.5000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.4000
+ATOM  14581  CD1 ILE E 437     -22.371-104.119  77.960  0.00  0.00           C 0
+ATOM  12319   CB LYS E 143     -22.457 -98.261  76.795  0.00  0.00           C 0
+ATOM  14813  CG2 ILE E 468     -18.761-104.667  75.166  0.00  0.00           C 0
+ATOM  12316   CA LYS E 143     -23.363 -99.420  76.364  0.00  0.00           C 0
+ATOM  12320   CG LYS E 143     -23.012 -96.881  76.613  0.00  0.00           C 0
+ATOM  23694  OG1 THR H 467     -19.911 -93.162  72.031  0.45  7.50           O 0
+ATOM  12321   CD LYS E 143     -22.006 -95.927  77.229  0.00  0.00           C 0
+ATOM  12315    N LYS E 143     -23.724 -99.322  74.953  0.00  0.00           N 0
+ATOM  20945    O SER H 110     -25.150 -94.194  70.879  0.31  2.14           O 0
+ATOM  20953   CG LYS H 111     -26.839 -98.086  68.413  0.00  0.00           C 0
+ATOM  12302    O ASN E 141     -23.644-101.204  70.568  0.39  9.64           O 0
+ATOM  20952   CB LYS H 111     -26.911 -97.278  69.717  0.00  0.00           C 0
+ATOM  20949   CA LYS H 111     -26.971 -95.766  69.484  0.00  0.00           C 0
+ATOM  14809    C ILE E 468     -20.427-103.804  73.200  0.00  0.00           C 0
+ATOM  12318    O LYS E 143     -24.375-100.265  78.338  0.42  1.07           O 0
+ATOM  12346  OD1 ASN E 146     -21.864-102.039  81.696  0.79  6.43           O 0
+ATOM  12313  OD1 ASP E 142     -25.306 -97.114  72.860  0.37  1.07           O 0
+ATOM  12308   CA ASP E 142     -24.787-100.189  72.922  0.00  0.00           C 0
+ATOM  20947   OG SER H 110     -25.050 -94.817  73.962  0.60  1.07           O 0
+ATOM  14810    O ILE E 468     -21.635-103.638  73.498  0.96  1.07           O 0
+TER
+END

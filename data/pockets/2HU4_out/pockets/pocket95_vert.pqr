@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    95:
+HEADER 0  - Pocket Score                      : -0.0336
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of V. Vertices             :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.8811
+HEADER 4  - Mean alpha-sphere SA              : 0.5374
+HEADER 5  - Mean B-factor                     : 0.4709
+HEADER 6  - Hydrophobicity Score              : -10.8000
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Volume Score                      : 3.9000
+HEADER 9  - Real volume (approximation)       : 270.6856
+HEADER 10 - Charge Score                      :     3
+HEADER 11 - Local hydrophobic density Score   : 0.0000
+HEADER 12 - Number of apolar alpha sphere     :     1
+HEADER 13 - Proportion of apolar alpha sphere : 0.0417
+ATOM      1    O STP    95      10.783  66.819 120.600    0.00     3.73
+ATOM      2    O STP    95      10.773  66.848 120.608    0.00     3.75
+ATOM      3    O STP    95      10.766  66.843 120.605    0.00     3.75
+ATOM      4    O STP    95      10.073  67.534 120.336    0.00     4.21
+ATOM      5    O STP    95       8.356  72.805 120.424    0.00     4.28
+ATOM      6    O STP    95       7.927  71.790 119.797    0.00     3.84
+ATOM      7    O STP    95       8.112  69.523 119.165    0.00     4.25
+ATOM      8    O STP    95       8.522  69.346 119.326    0.00     4.38
+ATOM      9    O STP    95       6.281  69.638 118.252    0.00     3.49
+ATOM     10    O STP    95       6.490  69.637 118.203    0.00     3.64
+ATOM     11    O STP    95       8.607  67.058 120.951    0.00     3.71
+ATOM     12    O STP    95       9.307  67.632 120.317    0.00     4.33
+ATOM     13    O STP    95       9.257  67.715 120.330    0.00     4.37
+ATOM     14    O STP    95       9.240  67.720 120.314    0.00     4.36
+ATOM     15    C STP    95       6.799  69.790 117.937    0.00     3.83
+ATOM     16    O STP    95       7.251  69.780 118.369    0.00     3.96
+ATOM     17    O STP    95       7.002  69.807 118.207    0.00     3.90
+ATOM     18    O STP    95       7.489  71.024 119.066    0.00     3.63
+ATOM     19    O STP    95       7.350  70.843 118.892    0.00     3.60
+ATOM     20    O STP    95       7.865  72.457 119.441    0.00     3.50
+ATOM     21    O STP    95       8.034  69.286 118.052    0.00     3.81
+ATOM     22    O STP    95       7.361  69.519 117.558    0.00     3.74
+ATOM     23    O STP    95       6.928  69.546 117.205    0.00     3.68
+ATOM     24    O STP    95       6.644  69.715 115.853    0.00     3.41
+TER
+END

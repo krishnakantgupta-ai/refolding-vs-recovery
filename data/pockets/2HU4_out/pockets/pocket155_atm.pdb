@@ -1,0 +1,63 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   155:
+HEADER 0  - Pocket Score                      : -0.1477
+HEADER 1  - Drug Score                        : 0.0016
+HEADER 2  - Number of alpha spheres           :    62
+HEADER 3  - Mean alpha-sphere radius          : 4.0066
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4689
+HEADER 5  - Mean B-factor of pocket residues  : 0.3069
+HEADER 6  - Hydrophobicity Score              : 29.6250
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 4.6875
+HEADER 9  - Pocket volume (Monte Carlo)       : 690.2432
+HEADER 10 - Pocket volume (convex hull)       : 169.5226
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 7.4000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.1613
+ATOM   6620   CG ARG C 172      -9.691  54.272  96.108  0.00  0.00           C 0
+ATOM    350  OE1 GLU A 128      -3.862  59.506  92.512  0.47  7.50           O 0
+ATOM   6622   NE ARG C 172      -9.289  52.856  94.160  0.54  4.37           N 0
+ATOM   6621   CD ARG C 172     -10.265  53.712  94.826  0.00  0.00           C 0
+ATOM    637  OE2 GLU A 165      -6.051  55.999  99.091  0.54  5.36           O 0
+ATOM    616   CG PRO A 162      -4.534  58.006  97.875  0.00  0.00           C 0
+ATOM   6619   CB ARG C 172      -9.306  53.150  97.045  0.00  0.00           C 0
+ATOM    132   OH TYR A 100     -12.618  63.581  92.812  0.58  3.21           O 0
+ATOM   6891    O GLY C 209     -14.068  61.397  91.827  0.70  2.14           O 0
+ATOM   6867   NZ LYS C 206     -16.226  61.204  96.054  0.76  2.19           N 0
+ATOM    131   CZ TYR A 100     -13.391  64.160  93.805  0.00  0.00           C 0
+ATOM    624  CG2 VAL A 163      -9.257  62.351  96.250  0.00  0.00           C 0
+ATOM   6889   CA GLY C 209     -13.858  59.166  91.019  0.00  0.00           C 0
+ATOM   6629    O PHE C 173     -11.958  56.858  97.159  0.66  6.43           O 0
+ATOM   6645  OE2 GLU C 174     -14.359  54.427  94.889  0.30  6.43           O 0
+ATOM    347   CB GLU A 128      -5.507  60.745  90.379  0.00  0.00           C 0
+ATOM    615   CB PRO A 162      -5.324  58.876  96.966  0.00  0.00           C 0
+ATOM    352    N CYS A 129      -6.915  63.028  91.713  0.52  2.19           N 0
+ATOM    355    O CYS A 129      -6.320  62.651  94.413  0.00  0.00           O 0
+ATOM    356   CB CYS A 129      -8.309  64.547  93.094  0.00  0.00           C 0
+ATOM   6633  CD2 PHE C 173     -12.954  59.466  99.359  0.00  0.00           C 0
+ATOM    124    O TYR A 100     -15.587  62.787  98.130  0.00  0.00           O 0
+ATOM    621    O VAL A 163      -9.288  60.246  98.784  0.49  2.14           O 0
+ATOM    130  CE2 TYR A 100     -12.774  64.867  94.817  0.00  0.00           C 0
+ATOM   6623   CZ ARG C 172      -9.585  52.002  93.189  0.00  0.00           C 0
+ATOM   6886  OD1 ASN C 208     -11.332  56.691  87.132  0.00  0.00           O 0
+ATOM   6624  NH1 ARG C 172      -8.614  51.271  92.648  0.23  7.66           N 0
+ATOM   6625  NH2 ARG C 172     -10.847  51.870  92.770  0.62  7.66           N 0
+ATOM   6747  CD1 TRP C 189     -13.326  50.869  89.650  0.00  0.00           C 0
+ATOM   6882    C ASN C 208     -13.521  58.205  88.833  0.00  0.00           C 0
+ATOM   6881   CA ASN C 208     -13.973  57.189  87.795  0.00  0.00           C 0
+ATOM   6745   CB TRP C 189     -15.347  52.382  89.631  0.00  0.00           C 0
+ATOM   2534  CD1 LEU A 412D     -9.537  63.540  86.367  0.00  0.00           C 0
+ATOM   6898  CG2 ILE C 210     -13.432  63.033  88.626  0.00  0.00           C 0
+ATOM    338    O LEU A 127      -7.474  60.529  87.476  0.58  6.43           O 0
+ATOM    344   CA GLU A 128      -6.380  61.798  89.683  0.00  0.00           C 0
+ATOM   6888    N GLY C 209     -14.225  58.248  89.959  0.35  5.47           N 0
+ATOM    357   SG CYS A 129      -9.358  65.356  91.843  0.00  0.00           S 0
+ATOM   6883    O ASN C 208     -12.571  58.951  88.614  0.48  8.57           O 0
+ATOM   6626    N PHE C 173     -10.314  55.653  99.048  0.46  1.09           N 0
+ATOM   6640    O GLU C 174     -15.750  58.293  96.586  0.49  3.21           O 0
+TER
+END

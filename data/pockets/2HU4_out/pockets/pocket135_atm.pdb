@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   135:
+HEADER 0  - Pocket Score                      : -0.1005
+HEADER 1  - Drug Score                        : 0.0026
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8023
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5654
+HEADER 5  - Mean B-factor of pocket residues  : 0.2640
+HEADER 6  - Hydrophobicity Score              : 22.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 236.2481
+HEADER 10 - Pocket volume (convex hull)       : 8.8789
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.6471
+ATOM  14708   CA TRP E 456     -36.185-129.350  62.879  0.00  0.00           C 0
+ATOM  14231  OD2 ASP E 396     -35.785-133.736  66.411  0.59  8.57           O 0
+ATOM  14706    O GLY E 455     -37.765-131.276  61.708  0.00  0.00           O 0
+ATOM  14713  CD1 TRP E 456     -34.205-129.207  60.594  0.00  0.00           C 0
+ATOM  14709    C TRP E 456     -35.611-128.457  63.952  0.00  0.00           C 0
+ATOM  14725   CB SER E 457     -32.634-127.125  64.853  0.00  0.00           C 0
+ATOM  14710    O TRP E 456     -36.017-128.542  65.112  0.81  1.07           O 0
+ATOM  14721    N SER E 457     -34.671-127.595  63.578  0.00  0.00           N 0
+ATOM  14251   CB ALA E 399     -30.454-128.694  67.897  0.00  0.00           C 0
+ATOM  14228   CB ASP E 396     -36.832-131.652  66.804  0.00  0.00           C 0
+ATOM  14252    N ILE E 400     -30.522-129.433  70.999  0.87  1.09           N 0
+ATOM  14257  CG1 ILE E 400     -30.227-131.852  72.186  0.00  0.00           C 0
+ATOM  13998   CE LYS E 366     -33.842-132.119  70.967  0.00  0.00           C 0
+ATOM  14248   CA ALA E 399     -31.551-128.592  68.946  0.00  0.00           C 0
+ATOM  14247    N ALA E 399     -32.523-127.567  68.554  0.00  0.00           N 0
+ATOM  14229   CG ASP E 396     -36.467-133.062  67.208  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,33 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    48:
+HEADER 0  - Pocket Score                      : 0.0399
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.5718
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4181
+HEADER 5  - Mean B-factor of pocket residues  : 0.1107
+HEADER 6  - Hydrophobicity Score              : 13.3000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 69.9951
+HEADER 10 - Pocket volume (convex hull)       : 0.4364
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   2446    O GLY A 405     -10.981  77.489 107.940  0.00  0.00           O 0
+ATOM   2204  CE1 PHE A 374     -15.043  77.881 104.961  0.00  0.00           C 0
+ATOM   2008  CG1 VAL A 349     -10.460  82.428 107.973  0.00  0.00           C 0
+ATOM   2464   OG SER A 407     -12.123  78.213 103.400  0.74  1.07           O 0
+ATOM   2138  CG2 THR A 365     -14.575  80.529 109.635  0.00  0.00           C 0
+ATOM   2122   CA ARG A 364     -16.833  81.281 105.394  0.00  0.00           C 0
+ATOM   2132    N THR A 365     -16.680  80.939 107.779  0.00  0.00           N 0
+ATOM   1855    O GLY A 323     -14.267  84.940 105.198  0.53  2.14           O 0
+ATOM   2120    O GLY A 363     -15.858  81.798 102.912  0.50  2.14           O 0
+ATOM   1676  NH1 ARG A 300     -11.014  83.818 104.766  0.39  2.19           N 0
+ATOM   2013    O LYS A 350      -9.403  80.265 104.805  0.63  1.07           O 0
+TER
+END

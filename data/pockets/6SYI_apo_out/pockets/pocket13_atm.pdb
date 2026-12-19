@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : -0.0019
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.1324
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6187
+HEADER 5  - Mean B-factor of pocket residues  : 0.2202
+HEADER 6  - Hydrophobicity Score              : 35.1667
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 243.7335
+HEADER 10 - Pocket volume (convex hull)       : 4.1778
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.5333
+ATOM   3318    O LEU A 715      -7.215  21.490  43.256  0.00  0.00           O 0
+ATOM     73  OG1 THR A 264      -7.823  18.755  49.966  0.00  0.00           O 0
+ATOM   3319   CB LEU A 715      -9.309  19.593  43.598  0.00  0.00           C 0
+ATOM     74  CG2 THR A 264      -7.603  17.601  47.894  0.00  0.00           C 0
+ATOM   2975  CD1 LEU A 672     -13.444  17.564  48.355  0.00  0.00           C 0
+ATOM   2973   CB LEU A 672     -14.584  19.471  47.200  0.00  0.00           C 0
+ATOM   2976  CD2 LEU A 672     -14.404  19.442  49.693  0.00  0.00           C 0
+ATOM   3321  CD1 LEU A 715     -10.511  17.715  44.813  0.00  0.00           C 0
+ATOM   3322  CD2 LEU A 715     -11.777  19.747  44.149  0.00  0.00           C 0
+ATOM   3316   CA LEU A 715      -9.366  20.719  42.555  0.00  0.00           C 0
+ATOM   2972    O LEU A 672     -15.112  22.670  46.606  0.45  3.21           O 0
+ATOM   3326    O LYS A 716      -7.292  24.576  42.338  0.00  0.00           O 0
+ATOM   3313    O ALA A 714     -11.636  21.570  41.040  0.00  0.00           O 0
+ATOM   2978   CA ARG A 673     -15.453  22.372  43.797  0.00  0.00           C 0
+ATOM   2980    O ARG A 673     -15.923  24.733  43.852  0.46  9.64           O 0
+TER
+END

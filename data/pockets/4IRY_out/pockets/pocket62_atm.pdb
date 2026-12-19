@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    62:
+HEADER 0  - Pocket Score                      : -0.1276
+HEADER 1  - Drug Score                        : 0.0045
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 4.0862
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5644
+HEADER 5  - Mean B-factor of pocket residues  : 0.2330
+HEADER 6  - Hydrophobicity Score              : 39.4444
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 378.2179
+HEADER 10 - Pocket volume (convex hull)       : 24.4581
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 16.8889
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.6923
+ATOM   2024   CG LYS B 273      15.116  30.305  22.989  0.00  0.00           C 0
+ATOM   2009    N HIS B 272      13.207  27.040  20.484  0.46  3.28           N 0
+ATOM   2008   CB ALA B 271      11.942  29.546  19.059  0.00  0.00           C 0
+ATOM   2012    O HIS B 272      15.880  26.462  21.707  0.36  9.64           O 0
+ATOM   2218  CG2 VAL B 299      22.158  29.013  18.976  0.00  0.00           C 0
+ATOM   2204    N LEU B 298      23.191  30.026  23.250  0.45  3.28           N 0
+ATOM   2203   OG SER B 297      24.996  30.222  20.886  0.61  5.36           O 0
+ATOM     36  CG2 ILE B  25      25.061  35.988  19.562  0.00  0.00           C 0
+ATOM     66  CG2 VAL B  29      23.432  36.092  23.557  0.00  0.00           C 0
+ATOM   2026   CE LYS B 273      14.776  32.441  21.799  0.00  0.00           C 0
+ATOM   2932    O ARG B 389      19.018  24.217  18.142  0.70  3.21           O 0
+ATOM   2207    O LEU B 298      21.488  26.937  22.980  0.49  6.43           O 0
+ATOM   2213   CA VAL B 299      22.888  27.208  20.535  0.00  0.00           C 0
+ATOM   2208   CB LEU B 298      20.919  29.578  24.149  0.00  0.00           C 0
+ATOM   2209   CG LEU B 298      20.755  30.967  24.780  0.00  0.00           C 0
+ATOM   2206    C LEU B 298      22.194  27.922  22.791  0.00  0.00           C 0
+ATOM   2020   CA LYS B 273      15.970  28.120  23.905  0.00  0.00           C 0
+ATOM   2025   CD LYS B 273      15.444  31.765  22.961  0.00  0.00           C 0
+ATOM   2027   NZ LYS B 273      15.336  33.813  21.684  0.00  0.00           N 0
+ATOM   2210  CD1 LEU B 298      19.278  31.227  25.033  0.00  0.00           C 0
+ATOM   2023   CB LYS B 273      15.784  29.610  24.158  0.00  0.00           C 0
+ATOM   2199   CA SER B 297      25.318  31.231  23.083  0.00  0.00           C 0
+TER
+END

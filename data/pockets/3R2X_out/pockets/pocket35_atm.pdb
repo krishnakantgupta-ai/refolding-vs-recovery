@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    35:
+HEADER 0  - Pocket Score                      : -0.0531
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.0490
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5635
+HEADER 5  - Mean B-factor of pocket residues  : 0.4751
+HEADER 6  - Hydrophobicity Score              : 42.8333
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 253.6677
+HEADER 10 - Pocket volume (convex hull)       : 10.6049
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM    998   CA THR A 133     -35.549  47.094 -22.311  0.00  0.00           C 0
+ATOM   1000    O THR A 133     -35.760  49.507 -22.246  0.50  8.57           O 0
+ATOM    922   NZ LYS A 125A    -33.081  45.043 -18.346  0.00  0.00           N 0
+ATOM   1001   CB THR A 133     -34.238  47.221 -23.095  0.00  0.00           C 0
+ATOM    999    C THR A 133     -36.314  48.423 -22.487  0.00  0.00           C 0
+ATOM    993    O THR A 132     -36.627  45.225 -20.532  0.62  4.29           O 0
+ATOM   1022  CG1 VAL A 135     -37.415  51.488 -17.895  0.00  0.00           C 0
+ATOM   1123  NH1 ARG A 149     -34.591  50.360 -10.922  0.41  7.66           N 0
+ATOM   1090   OG SER A 146     -35.802  52.762 -12.920  0.57  6.43           O 0
+ATOM   1091    N PHE A 147     -38.273  51.464 -13.394  0.69  1.09           N 0
+ATOM   1147  CD1 LEU A 152     -37.445  43.082 -17.356  0.00  0.00           C 0
+ATOM   1095   CB PHE A 147     -39.404  49.566 -14.347  0.00  0.00           C 0
+ATOM   1973  CZ3 TRP A 255     -34.561  43.738 -13.177  0.00  0.00           C 0
+ATOM   1136    O LEU A 151     -39.133  44.082 -13.468  0.59  1.07           O 0
+ATOM   1098  CD2 PHE A 147     -40.808  47.498 -14.471  0.00  0.00           C 0
+ATOM   1094    O PHE A 147     -37.898  49.737 -11.323  0.00  0.00           O 0
+ATOM   1016    O GLY A 134     -39.843  48.919 -18.000  0.59  3.21           O 0
+ATOM   1105    O TYR A 148     -38.244  46.627 -11.606  0.51  3.21           O 0
+TER
+END

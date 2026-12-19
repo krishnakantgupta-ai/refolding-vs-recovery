@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    73:
+HEADER 0  - Pocket Score                      : -0.0098
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.6716
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4576
+HEADER 5  - Mean B-factor of pocket residues  : 0.1762
+HEADER 6  - Hydrophobicity Score              : -1.2222
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.7778
+HEADER 9  - Pocket volume (Monte Carlo)       : 281.9973
+HEADER 10 - Pocket volume (convex hull)       : 18.9056
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1000
+ATOM   5384  OD1 ASP B 402      19.589  30.851 117.270  0.00  0.00           O 0
+ATOM   5392  CD1 TRP B 403      14.317  28.158 118.512  0.00  0.00           C 0
+ATOM   5374    O THR B 401      20.045  27.545 119.011  0.24  9.64           O 0
+ATOM   5394  NE1 TRP B 403      14.249  27.561 119.745  0.52  6.56           N 0
+ATOM   5630  NH1 ARG B 428      13.327  32.565 119.976  0.27  7.66           N 0
+ATOM   5631  NH2 ARG B 428      13.661  33.219 117.813  0.72  4.37           N 0
+ATOM   5874    O ALA B 462      14.425  35.319 119.508  0.23  4.29           O 0
+ATOM   5629   CZ ARG B 428      13.150  32.361 118.680  0.00  0.00           C 0
+ATOM   5386    N TRP B 403      16.885  27.591 115.999  0.43  2.19           N 0
+ATOM   5863   CB ASP B 460      14.275  33.246 113.839  0.00  0.00           C 0
+ATOM   5627   CD ARG B 428      12.221  30.990 116.854  0.00  0.00           C 0
+ATOM   5390   CB TRP B 403      14.449  27.442 116.068  0.00  0.00           C 0
+ATOM   5859    N ASP B 460      16.521  33.158 112.881  0.39  1.09           N 0
+ATOM   5389    O TRP B 403      15.802  28.181 113.382  0.65  2.14           O 0
+ATOM   5868   CA GLY B 461      16.660  36.215 115.920  0.00  0.00           C 0
+ATOM   5867    N GLY B 461      16.224  35.096 115.101  0.59  2.19           N 0
+ATOM   5870    O GLY B 461      16.117  37.709 117.693  0.00  0.00           O 0
+ATOM   5869    C GLY B 461      15.721  36.816 116.947  0.00  0.00           C 0
+ATOM   9452  CE1 HIS D 155      19.810  37.836 114.641  0.00  0.00           C 0
+ATOM   5857   CG PRO B 459      20.495  33.228 113.824  0.00  0.00           C 0
+TER
+END

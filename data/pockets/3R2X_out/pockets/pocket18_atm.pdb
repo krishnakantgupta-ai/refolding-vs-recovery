@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : 0.0327
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.1790
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7340
+HEADER 5  - Mean B-factor of pocket residues  : 0.7789
+HEADER 6  - Hydrophobicity Score              : 0.0000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 346.7392
+HEADER 10 - Pocket volume (convex hull)       : 15.3593
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0667
+ATOM   3757   CA ASP B 158     -47.118  29.173  82.546  0.00  0.00           C 0
+ATOM   3740    O THR B 156     -44.986  28.820  78.801  0.56  5.36           O 0
+ATOM   3760   CB ASP B 158     -45.938  28.567  83.320  0.00  0.00           C 0
+ATOM   3763  OD2 ASP B 158     -45.566  26.494  84.403  0.64  8.57           O 0
+ATOM   3761   CG ASP B 158     -46.353  27.443  84.243  0.00  0.00           C 0
+ATOM   3747    O TYR B 157     -48.117  29.516  79.871  0.00  0.00           O 0
+ATOM   3499   CG GLN B 125     -51.139  31.601  75.952  0.00  0.00           C 0
+ATOM   3495   CA GLN B 125     -52.926  32.340  77.657  0.00  0.00           C 0
+ATOM   3519   NZ LYS B 127     -55.600  28.552  80.719  0.00  0.00           N 0
+ATOM   3491    O SER B 124     -55.549  31.749  78.189  0.71  3.21           O 0
+ATOM   3493   OG SER B 124     -55.825  31.847  74.559  0.00  0.00           O 0
+ATOM   3497    O GLN B 125     -52.706  32.194  80.058  0.56  2.14           O 0
+ATOM   3764    N TYR B 159     -49.340  29.589  83.474  0.00  0.00           N 0
+ATOM   3782   CD PRO B 160     -50.519  27.349  85.001  0.00  0.00           C 0
+ATOM   3762  OD1 ASP B 158     -47.455  27.508  84.819  0.00  0.00           O 0
+ATOM   3768   CB TYR B 159     -51.755  29.980  83.703  0.00  0.00           C 0
+TER
+END

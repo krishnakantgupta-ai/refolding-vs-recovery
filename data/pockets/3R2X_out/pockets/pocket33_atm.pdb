@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    33:
+HEADER 0  - Pocket Score                      : -0.0432
+HEADER 1  - Drug Score                        : 0.0194
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.0485
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6973
+HEADER 5  - Mean B-factor of pocket residues  : 0.0835
+HEADER 6  - Hydrophobicity Score              : 53.5000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 186.8064
+HEADER 10 - Pocket volume (convex hull)       : 3.4873
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.7500
+ATOM   3129  OD1 ASN B  81     -59.982  41.577  14.307  0.69  6.43           O 0
+ATOM   3034   CZ PHE B  70     -60.115  42.333   9.671  0.00  0.00           C 0
+ATOM   3096  CG2 ILE B  77     -63.668  40.375   8.519  0.00  0.00           C 0
+ATOM   3127   CB ASN B  81     -61.738  42.805  13.304  0.00  0.00           C 0
+ATOM   3012   CD LYS B  68     -57.342  39.997  11.470  0.00  0.00           C 0
+ATOM   3013   CE LYS B  68     -57.171  39.025  12.582  0.00  0.00           C 0
+ATOM   3154  CG1 VAL B  84     -62.289  39.496  19.070  0.00  0.00           C 0
+ATOM   3153   CB VAL B  84     -63.329  40.355  18.313  0.00  0.00           C 0
+ATOM   3155  CG2 VAL B  84     -64.404  39.524  17.579  0.00  0.00           C 0
+ATOM   3093    O ILE B  77     -64.089  42.613  10.806  0.00  0.00           O 0
+ATOM   3123    N ASN B  81     -64.124  42.567  13.677  0.00  0.00           N 0
+ATOM   3122  CD2 LEU B  80     -66.929  38.728  12.811  0.00  0.00           C 0
+ATOM   3120   CG LEU B  80     -66.692  39.932  13.608  0.00  0.00           C 0
+ATOM   3124   CA ASN B  81     -62.814  42.495  14.312  0.00  0.00           C 0
+ATOM   3032  CE1 PHE B  70     -60.485  41.889   8.420  0.00  0.00           C 0
+TER
+END

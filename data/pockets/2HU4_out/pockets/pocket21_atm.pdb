@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    21:
+HEADER 0  - Pocket Score                      : 0.1252
+HEADER 1  - Drug Score                        : 0.0022
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.4949
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3725
+HEADER 5  - Mean B-factor of pocket residues  : 0.3566
+HEADER 6  - Hydrophobicity Score              : 35.7778
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8889
+HEADER 9  - Pocket volume (Monte Carlo)       : 94.8541
+HEADER 10 - Pocket volume (convex hull)       : 1.2245
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.4286
+ATOM  16667    N GLY F 323     -34.237 -61.584  38.510  0.68  3.28           N 0
+ATOM  16631  CG2 ILE F 317     -40.378 -60.094  36.029  0.00  0.00           C 0
+ATOM  16931  CD1 ILE F 362     -39.265 -59.625  40.479  0.00  0.00           C 0
+ATOM  16652    O VAL F 321     -35.607 -58.694  39.391  0.59  2.14           O 0
+ATOM  16930  CG2 ILE F 362     -37.813 -62.022  41.831  0.00  0.00           C 0
+ATOM  16668   CA GLY F 323     -34.466 -62.771  39.322  0.00  0.00           C 0
+ATOM  16632  CD1 ILE F 317     -40.560 -63.122  36.393  0.00  0.00           C 0
+ATOM  16854   OG SER F 353     -40.628 -64.344  39.776  0.70  1.07           O 0
+ATOM  16488   CD ARG F 300     -37.182 -66.590  37.338  0.00  0.00           C 0
+ATOM  16487   CG ARG F 300     -36.540 -65.807  36.202  0.00  0.00           C 0
+ATOM  16482    N ARG F 300     -36.277 -63.673  34.054  0.76  2.19           N 0
+ATOM  16642    O SER F 319     -36.365 -56.472  35.714  0.80  1.07           O 0
+ATOM  16478   CB ASN F 299     -35.124 -60.932  33.199  0.00  0.00           C 0
+ATOM  16657   CA PHE F 322     -33.334 -59.400  37.985  0.00  0.00           C 0
+ATOM  16628    O ILE F 317     -38.309 -59.417  33.276  0.69  1.07           O 0
+ATOM  16629   CB ILE F 317     -40.103 -61.097  34.924  0.00  0.00           C 0
+TER
+END

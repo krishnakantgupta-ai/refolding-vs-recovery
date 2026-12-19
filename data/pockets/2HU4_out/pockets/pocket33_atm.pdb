@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    33:
+HEADER 0  - Pocket Score                      : 0.0831
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.7096
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4322
+HEADER 5  - Mean B-factor of pocket residues  : 0.2567
+HEADER 6  - Hydrophobicity Score              : 28.6667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 132.2953
+HEADER 10 - Pocket volume (convex hull)       : 4.2842
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   5472  CD2 HIS B 412A     10.747  28.381  85.569  0.00  0.00           C 0
+ATOM   2987  CD2 LEU B  85       8.141  29.957  84.300  0.00  0.00           C 0
+ATOM   3746    O HIS B 184       5.058  29.821  86.015  0.69  3.21           O 0
+ATOM   3279    O CYS B 124       7.915  32.186  88.995  0.26  4.29           O 0
+ATOM   4105   CA ALA B 231       6.266  23.231  88.458  0.00  0.00           C 0
+ATOM   4500   CD PRO B 282      10.845  23.216  87.809  0.00  0.00           C 0
+ATOM   4109    N CYS B 232       5.936  24.342  86.335  0.00  0.00           N 0
+ATOM   5474  NE2 HIS B 412A     10.300  27.118  85.272  0.76  2.19           N 0
+ATOM   4101    O CYS B 230       6.116  24.931  90.602  0.62  2.14           O 0
+ATOM   4114   SG CYS B 232       3.598  26.497  86.249  0.00  0.00           S 0
+ATOM   3741   CB CYS B 183       3.640  27.197  89.855  0.00  0.00           C 0
+ATOM   4096  OE1 GLU B 229       9.974  26.536  92.202  0.55  1.07           O 0
+ATOM   5453   CB VAL B 411      12.807  26.886  89.499  0.00  0.00           C 0
+ATOM   4097  OE2 GLU B 229       8.545  28.205  92.377  0.40  2.14           O 0
+ATOM   5452    O VAL B 411      12.370  29.959  90.566  0.43  2.14           O 0
+ATOM   3743    N HIS B 184       3.714  30.028  88.559  0.53  1.09           N 0
+ATOM   3275   OG SER B 123       6.185  29.880  92.447  0.36  1.07           O 0
+TER
+END

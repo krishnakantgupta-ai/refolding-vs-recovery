@@ -1,0 +1,59 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    16:
+HEADER 0  - Pocket Score                      : 0.0234
+HEADER 1  - Drug Score                        : 0.0067
+HEADER 2  - Number of alpha spheres           :    50
+HEADER 3  - Mean alpha-sphere radius          : 3.9155
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5537
+HEADER 5  - Mean B-factor of pocket residues  : 0.3485
+HEADER 6  - Hydrophobicity Score              : 22.0714
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 3.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 477.6962
+HEADER 10 - Pocket volume (convex hull)       : 65.9475
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 15.0000
+HEADER 13 - Number of apolar alpha sphere     :    16
+HEADER 14 - Proportion of apolar alpha sphere : 0.3200
+ATOM   3603    O SER A  50     -38.780  -5.970  33.100  0.00  0.00           O 0
+ATOM   3558   SG CYS A  44     -35.546 -10.904  32.365  0.00  0.00           S 0
+ATOM   3595    O LEU A  49     -39.832  -8.845  34.501  0.00  0.00           O 0
+ATOM   3607   CA ASP A  51     -40.095  -5.858  30.861  0.00  0.00           C 0
+ATOM   3636   CA GLY A  54     -35.523  -7.028  32.254  0.00  0.00           C 0
+ATOM   3557   CB CYS A  44     -36.306 -12.518  32.721  0.00  0.00           C 0
+ATOM   3555    C CYS A  44     -37.259 -13.294  34.985  0.00  0.00           C 0
+ATOM   3564  OG1 THR A  45     -40.732 -15.318  33.823  0.56  5.36           O 0
+ATOM   3612  OD1 ASP A  51     -40.308  -7.090  28.183  0.00  0.00           O 0
+ATOM   3606    N ASP A  51     -40.771  -6.002  32.158  0.00  0.00           N 0
+ATOM   3609    O ASP A  51     -37.882  -5.124  30.428  0.51  1.07           O 0
+ATOM   3638    O GLY A  54     -33.905  -7.336  30.522  0.71  2.14           O 0
+ATOM   3644   CG ARG A  55     -35.785  -4.878  27.764  0.00  0.00           C 0
+ATOM   5306   CB SER A 283     -35.047  -8.849  24.222  0.00  0.00           C 0
+ATOM   3531    O ILE A  41     -37.132 -15.193  31.894  0.00  0.00           O 0
+ATOM   3534  CG2 ILE A  41     -38.231 -15.880  28.899  0.00  0.00           C 0
+ATOM   3646   NE ARG A  55     -37.555  -5.032  26.098  0.30  1.09           N 0
+ATOM   3649  NH2 ARG A  55     -37.674  -6.305  24.195  0.16  6.56           N 0
+ATOM   3556    O CYS A  44     -37.618 -12.417  35.758  0.00  0.00           O 0
+ATOM   3523  CD2 TYR A  40     -32.555 -11.785  29.518  0.00  0.00           C 0
+ATOM   3533  CG1 ILE A  41     -36.439 -15.065  27.337  0.00  0.00           C 0
+ATOM   3529   CA ILE A  41     -35.973 -15.209  29.792  0.00  0.00           C 0
+ATOM   5302    N SER A 283     -34.462 -11.127  24.954  0.71  1.09           N 0
+ATOM   5276    O CYS A 279     -32.464  -9.336  25.853  0.55  1.07           O 0
+ATOM   5300    C GLY A 282     -34.456 -12.449  24.986  0.00  0.00           C 0
+ATOM   5324   CB ALA A 286     -39.094 -12.486  24.417  0.00  0.00           C 0
+ATOM   5301    O GLY A 282     -35.351 -13.153  24.513  0.00  0.00           O 0
+ATOM   3637    C GLY A  54     -34.678  -6.562  31.084  0.00  0.00           C 0
+ATOM   3560   CA THR A  45     -39.145 -14.797  35.573  0.00  0.00           C 0
+ATOM   3584   CA LYS A  48     -39.685 -11.658  38.163  0.00  0.00           C 0
+ATOM   3586    O LYS A  48     -40.562  -9.431  38.221  0.45  4.29           O 0
+ATOM   3585    C LYS A  48     -39.682 -10.173  37.793  0.00  0.00           C 0
+ATOM   3525  CE2 TYR A  40     -32.608 -10.513  30.098  0.00  0.00           C 0
+ATOM   5303   CA SER A 283     -35.469 -10.322  24.279  0.00  0.00           C 0
+ATOM   3562    O THR A  45     -39.712 -14.895  37.856  0.00  0.00           O 0
+ATOM   3588   CG LYS A  48     -40.924 -13.416  39.403  0.00  0.00           C 0
+ATOM   3565  CG2 THR A  45     -40.841 -16.632  35.849  0.00  0.00           C 0
+TER
+END

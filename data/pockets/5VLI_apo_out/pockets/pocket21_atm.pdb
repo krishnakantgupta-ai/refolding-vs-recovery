@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    21:
+HEADER 0  - Pocket Score                      : -0.0215
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8956
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5637
+HEADER 5  - Mean B-factor of pocket residues  : 0.1382
+HEADER 6  - Hydrophobicity Score              : 3.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 292.6316
+HEADER 10 - Pocket volume (convex hull)       : 10.0836
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1333
+ATOM   2465   CG LYS A 314      16.418   9.294  80.624  0.00  0.00           C 0
+ATOM   2461   CA LYS A 314      16.126   9.006  78.105  0.00  0.00           C 0
+ATOM   2464   CB LYS A 314      16.162  10.022  79.247  0.00  0.00           C 0
+ATOM   2458    O ALA A 313      17.727  10.289  76.165  0.36  6.43           O 0
+ATOM   2484   NE ARG A 316      20.082   6.448  84.073  0.48  4.37           N 0
+ATOM   2467   CE LYS A 314      16.711   9.641  83.195  0.00  0.00           C 0
+ATOM   2468   NZ LYS A 314      16.954  10.721  84.172  0.35  5.47           N 0
+ATOM   2466   CD LYS A 314      16.562  10.349  81.794  0.00  0.00           C 0
+ATOM   2487  NH2 ARG A 316      22.096   5.806  83.215  0.00  0.00           N 0
+ATOM    263  CD2 LEU A  38      16.947   6.887  74.999  0.00  0.00           C 0
+ATOM    280  OD2 ASP A  40      23.528   8.496  74.880  0.00  0.00           O 0
+ATOM    277   CB ASP A  40      22.460   7.267  73.117  0.00  0.00           C 0
+ATOM    259    O LEU A  38      20.431   4.285  75.816  0.66  1.07           O 0
+ATOM    245   CG ASN A  36      20.781   3.995  79.364  0.00  0.00           C 0
+ATOM    247  ND2 ASN A  36      21.739   3.822  78.414  0.52  6.56           N 0
+ATOM    246  OD1 ASN A  36      19.674   4.481  79.116  0.63  5.36           O 0
+TER
+END

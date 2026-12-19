@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    83:
+HEADER 0  - Pocket Score                      : -0.0244
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 3.9805
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5814
+HEADER 5  - Mean B-factor of pocket residues  : 0.5466
+HEADER 6  - Hydrophobicity Score              : -16.4444
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.2222
+HEADER 9  - Pocket volume (Monte Carlo)       : 304.0732
+HEADER 10 - Pocket volume (convex hull)       : 5.4359
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.3846
+ATOM  16227  OE2 GLU F 267     -40.391 -77.371  18.571  0.34  8.57           O 0
+ATOM  16082  OE1 GLN F 249     -35.336 -72.046  19.693  0.00  0.00           O 0
+ATOM  16087    O ALA F 250     -36.017 -74.794  21.336  0.56  4.29           O 0
+ATOM  15866  NH2 ARG F 219     -37.467 -79.556  15.781  0.00  0.00           N 0
+ATOM  16093   CB SER F 251     -37.691 -78.269  20.963  0.00  0.00           C 0
+ATOM  16047   CA GLY F 244     -32.287 -79.613  22.929  0.00  0.00           C 0
+ATOM  16056   CD PRO F 245     -30.262 -77.675  21.738  0.00  0.00           C 0
+ATOM  15860   CB ARG F 219     -34.690 -82.427  20.360  0.00  0.00           C 0
+ATOM  15862   CD ARG F 219     -35.403 -81.307  18.263  0.00  0.00           C 0
+ATOM  15861   CG ARG F 219     -35.662 -81.446  19.747  0.00  0.00           C 0
+ATOM  16041    O ASP F 243     -35.033 -79.667  22.626  0.00  0.00           O 0
+ATOM  16085   CA ALA F 250     -33.953 -75.645  22.215  0.00  0.00           C 0
+ATOM  15864   CZ ARG F 219     -36.487 -80.294  16.294  0.00  0.00           C 0
+ATOM  15863   NE ARG F 219     -36.432 -80.504  17.608  0.00  0.00           N 0
+ATOM  16086    C ALA F 250     -35.443 -75.743  21.864  0.00  0.00           C 0
+ATOM  16078    O GLN F 249     -31.756 -74.776  20.747  0.00  0.00           O 0
+ATOM  15865  NH1 ARG F 219     -35.565 -80.828  15.491  0.31  9.84           N 0
+ATOM  16089    N SER F 251     -36.068 -76.878  22.142  0.00  0.00           N 0
+ATOM  15859    O ARG F 219     -32.432 -84.242  19.746  0.00  0.00           O 0
+ATOM  15879   CB ASN F 221     -30.389 -82.897  22.817  0.00  0.00           C 0
+ATOM  15882  ND2 ASN F 221     -28.673 -81.202  22.724  0.52  5.47           N 0
+TER
+END

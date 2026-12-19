@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   146:
+HEADER 0  - Pocket Score                      : -0.1253
+HEADER 1  - Drug Score                        : 0.0022
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.6835
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3823
+HEADER 5  - Mean B-factor of pocket residues  : 0.2654
+HEADER 6  - Hydrophobicity Score              : 26.0000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 196.8995
+HEADER 10 - Pocket volume (convex hull)       : 4.4666
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.7333
+ATOM  10600   OG SER D 304      41.138  60.386  89.306  0.58  6.43           O 0
+ATOM  10946   CD LYS D 355      39.102  66.973  90.962  0.00  0.00           C 0
+ATOM  11173  CZ2 TRP D 383      40.394  65.178  93.622  0.00  0.00           C 0
+ATOM  10947   CE LYS D 355      39.810  67.095  89.626  0.00  0.00           C 0
+ATOM  10466  OG1 THR D 288      36.409  62.136  89.689  0.60  6.43           O 0
+ATOM  10467  CG2 THR D 288      36.409  62.444  92.074  0.00  0.00           C 0
+ATOM  10599   CB SER D 304      39.767  60.142  89.569  0.00  0.00           C 0
+ATOM  11170  NE1 TRP D 383      42.144  66.910  93.148  0.91  4.37           N 0
+ATOM  10948   NZ LYS D 355      40.281  68.471  89.308  0.00  0.00           N 0
+ATOM  10674  NE2 GLN D 313      45.173  61.829  87.887  0.48  7.66           N 0
+ATOM  11182  CG2 THR D 384      45.044  70.140  92.782  0.00  0.00           C 0
+ATOM  11168  CD1 TRP D 383      42.287  68.238  93.466  0.00  0.00           C 0
+ATOM  10586  CZ3 TRP D 302      42.959  61.446  92.095  0.00  0.00           C 0
+ATOM  10587  CH2 TRP D 302      44.027  62.346  92.155  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    58:
+HEADER 0  - Pocket Score                      : 0.0145
+HEADER 1  - Drug Score                        : 0.0037
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.4917
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3809
+HEADER 5  - Mean B-factor of pocket residues  : 0.3647
+HEADER 6  - Hydrophobicity Score              : 65.0000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 78.2837
+HEADER 10 - Pocket volume (convex hull)       : 0.5150
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.8667
+ATOM  12764  CG2 VAL E 202     -49.940-100.082  90.895  0.00  0.00           C 0
+ATOM  23582   CB THR H 453     -50.394 -94.817  93.197  0.00  0.00           C 0
+ATOM  20839    O TRP H  97     -49.398 -93.136  90.580  0.49  2.14           O 0
+ATOM  20851   CA ALA H  98     -50.082 -94.038  88.066  0.00  0.00           C 0
+ATOM  12776  CG2 VAL E 204     -49.965 -98.599  86.465  0.00  0.00           C 0
+ATOM  20854   CB ALA H  98     -51.295 -94.910  87.668  0.00  0.00           C 0
+ATOM  23591  CG2 VAL H 454     -45.661 -97.811  93.401  0.00  0.00           C 0
+ATOM  12763  CG1 VAL E 202     -47.612 -99.555  91.484  0.00  0.00           C 0
+ATOM  23588    O VAL H 454     -45.681 -94.827  93.302  0.53  2.14           O 0
+ATOM  20861  CG2 VAL H  99     -45.970 -96.150  87.145  0.00  0.00           C 0
+ATOM  23585    N VAL H 454     -48.033 -96.033  94.189  0.00  0.00           N 0
+ATOM  20855    N VAL H  99     -48.102 -94.557  86.790  0.00  0.00           N 0
+ATOM  23584  CG2 THR H 453     -51.632 -94.567  92.337  0.00  0.00           C 0
+ATOM  23579   CA THR H 453     -50.412 -96.246  93.738  0.00  0.00           C 0
+TER
+END

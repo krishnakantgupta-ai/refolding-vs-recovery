@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : 0.0195
+HEADER 1  - Drug Score                        : 0.0019
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9098
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4408
+HEADER 5  - Mean B-factor of pocket residues  : 0.3923
+HEADER 6  - Hydrophobicity Score              : -4.1667
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 3.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 305.1318
+HEADER 10 - Pocket volume (convex hull)       : 16.3081
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.2857
+ATOM    355   CA GLY A 299     -32.246  -8.395   0.163  0.00  0.00           C 0
+ATOM    356    C GLY A 299     -31.308  -9.247   1.000  0.00  0.00           C 0
+ATOM    361    O GLU A 300     -31.441 -12.604   2.124  0.00  0.00           O 0
+ATOM    343  CE1 HIS A 297     -31.624  -8.942  -3.556  0.00  0.00           C 0
+ATOM    398  CE1 TYR A 305     -24.915 -15.126  -2.245  0.00  0.00           C 0
+ATOM    327   CG PRO A 295     -27.951  -8.237  -4.326  0.00  0.00           C 0
+ATOM    431   NZ LYS A 309     -22.983 -10.870  -4.618  0.21  8.75           N 0
+ATOM    401   OH TYR A 305     -24.957 -15.639  -4.591  0.00  0.00           O 0
+ATOM    328   CD PRO A 295     -27.149  -7.572  -3.228  0.00  0.00           C 0
+ATOM    357    O GLY A 299     -30.199  -9.532   0.521  0.56  4.29           O 0
+ATOM   1622  OG1 THR A 498     -24.601  -7.514   3.082  0.00  0.00           O 0
+ATOM   1546   NZ LYS A 488     -26.729  -8.466   4.573  0.00  0.00           N 0
+ATOM    409  OD2 ASP A 306     -25.595 -11.781   3.362  0.67  1.07           O 0
+ATOM    408  OD1 ASP A 306     -25.042 -12.703   1.419  0.71  2.14           O 0
+ATOM    304  CD1 ILE A 292     -22.130  -9.933  -0.159  0.00  0.00           C 0
+ATOM    429   CD LYS A 309     -22.001 -12.724  -3.314  0.00  0.00           C 0
+ATOM    320  OD1 ASP A 294     -24.634  -6.613   0.538  0.78  2.14           O 0
+ATOM    364   CA GLY A 301     -28.633 -13.256   1.822  0.00  0.00           C 0
+ATOM    363    N GLY A 301     -29.245 -11.957   2.164  0.00  0.00           N 0
+TER
+END

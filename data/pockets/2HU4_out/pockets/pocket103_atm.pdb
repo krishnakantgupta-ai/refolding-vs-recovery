@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   103:
+HEADER 0  - Pocket Score                      : -0.0449
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.9545
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5339
+HEADER 5  - Mean B-factor of pocket residues  : 0.6123
+HEADER 6  - Hydrophobicity Score              : -10.8000
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 3.9000
+HEADER 9  - Pocket volume (Monte Carlo)       : 303.4048
+HEADER 10 - Pocket volume (convex hull)       : 17.9561
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0435
+ATOM  12039  NH1 ARG E 107     -28.212-114.902  59.652  0.37  3.28           N 0
+ATOM  18284  CG2 THR G 148     -26.109-114.272  54.740  0.00  0.00           C 0
+ATOM  18299   CE LYS G 150     -26.811-120.213  56.307  0.00  0.00           C 0
+ATOM  18198  OE1 GLN G 136     -29.390-116.839  54.291  0.32  3.21           O 0
+ATOM  18277    O GLY G 147     -23.743-118.284  53.721  0.45  2.14           O 0
+ATOM  18300   NZ LYS G 150     -26.644-120.599  57.737  0.00  6.56           N 0
+ATOM  18298   CD LYS G 150     -26.102-121.173  55.351  0.00  0.00           C 0
+ATOM  18274    N GLY G 147     -21.512-116.175  55.430  0.62  3.28           N 0
+ATOM  18270   CB ASN G 146     -20.825-114.800  57.630  0.00  0.00           C 0
+ATOM  18253    O HIS G 144     -25.074-113.241  58.604  0.00  0.00           O 0
+ATOM  14773  OE2 GLU E 463     -19.976-114.395  63.124  0.61  9.64           O 0
+ATOM  12040  NH2 ARG E 107     -27.541-115.968  61.565  0.12  6.56           N 0
+ATOM  14759    O GLY E 461     -26.473-116.531  64.324  0.47  3.21           O 0
+ATOM  18256  ND1 HIS G 144     -24.992-112.998  63.387  0.54  2.19           N 0
+ATOM  14769   CB GLU E 463     -21.578-115.472  65.967  0.00  0.00           C 0
+ATOM  18251   CA HIS G 144     -24.015-112.083  60.400  0.00  0.00           C 0
+ATOM  18276    C GLY G 147     -23.222-117.184  53.858  0.00  0.00           C 0
+ATOM  18278    N THR G 148     -23.862-116.047  53.596  0.00  0.00           N 0
+ATOM  18244    O LYS G 143     -21.410-112.162  59.762  0.00  0.00           O 0
+ATOM  18275   CA GLY G 147     -21.785-117.083  54.326  0.00  0.00           C 0
+TER
+END

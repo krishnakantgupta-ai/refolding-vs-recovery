@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : 0.0522
+HEADER 1  - Drug Score                        : 0.0034
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.7326
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4065
+HEADER 5  - Mean B-factor of pocket residues  : 0.5237
+HEADER 6  - Hydrophobicity Score              : 15.6250
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.1250
+HEADER 9  - Pocket volume (Monte Carlo)       : 218.7759
+HEADER 10 - Pocket volume (convex hull)       : 9.1432
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.2609
+ATOM   4211   CB SER C  47     -36.543  48.574  57.473  0.00  0.00           C 0
+ATOM   2625  CG1 ILE B  18     -37.430  48.264  62.890  0.00  0.00           C 0
+ATOM   4208   CA SER C  47     -35.091  48.190  57.191  0.00  0.00           C 0
+ATOM   2627  CD1 ILE B  18     -36.232  49.186  62.804  0.00  0.00           C 0
+ATOM   4213    N ALA C  48     -34.471  45.820  57.205  0.00  0.00           N 0
+ATOM   4201    O GLU C  46     -32.564  49.134  57.707  0.23  9.64           O 0
+ATOM   4217   CB ALA C  48     -33.589  43.530  57.606  0.00  0.00           C 0
+ATOM   2623    O ILE B  18     -38.970  46.238  60.612  0.57  1.07           O 0
+ATOM   4219   CA PHE C  49     -38.020  43.757  56.724  0.00  0.00           C 0
+ATOM   4432   CG GLN C  73     -36.242  37.818  57.596  0.00  0.00           C 0
+ATOM   4468  NH2 ARG C  77     -35.116  39.539  61.367  0.56  9.84           N 0
+ATOM   4435  NE2 GLN C  73     -37.482  37.626  59.685  0.54  3.28           N 0
+ATOM   2632   CB ASP B  19     -38.204  43.445  63.280  0.00  0.00           C 0
+ATOM   4222   CB PHE C  49     -38.905  44.134  57.901  0.00  0.00           C 0
+ATOM   4218    N PHE C  49     -36.665  44.193  57.020  0.66  2.19           N 0
+ATOM   2629   CA ASP B  19     -39.148  44.029  62.202  0.00  0.00           C 0
+ATOM   2631    O ASP B  19     -40.101  41.865  61.644  0.59  3.21           O 0
+TER
+END

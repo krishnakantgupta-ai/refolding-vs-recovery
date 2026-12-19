@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    26:
+HEADER 0  - Pocket Score                      : 0.0045
+HEADER 1  - Drug Score                        : 0.0033
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.8511
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5954
+HEADER 5  - Mean B-factor of pocket residues  : 0.5644
+HEADER 6  - Hydrophobicity Score              : 9.1429
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 233.5123
+HEADER 10 - Pocket volume (convex hull)       : 2.7044
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.5556
+ATOM   3424  NH1 ARG B 116     -62.915  41.390  67.890  0.64  5.47           N 0
+ATOM   3423   CZ ARG B 116     -63.022  40.078  68.089  0.00  0.00           C 0
+ATOM   3462  OE2 GLU B 120     -61.895  37.649  71.367  0.69  6.43           O 0
+ATOM   3425  NH2 ARG B 116     -63.921  39.608  68.950  0.00  0.00           N 0
+ATOM   3460   CD GLU B 120     -60.894  37.304  70.696  0.00  0.00           C 0
+ATOM   3459   CG GLU B 120     -59.501  37.569  71.307  0.00  0.00           C 0
+ATOM   2556   CG PHE B   9     -59.707  46.081  70.165  0.00  0.00           C 0
+ATOM   3570    O GLY B 134     -59.748  48.414  74.032  0.79  4.29           O 0
+ATOM   3453   OH TYR B 119     -57.889  43.267  75.234  0.77  2.14           O 0
+ATOM   2557  CD1 PHE B   9     -58.528  45.812  70.852  0.00  0.00           C 0
+ATOM   3568   CA GLY B 134     -59.500  47.389  76.194  0.00  0.00           C 0
+ATOM   2560  CE2 PHE B   9     -59.500  43.943  69.041  0.00  0.00           C 0
+ATOM   3420   CG ARG B 116     -59.821  39.732  67.059  0.00  0.00           C 0
+ATOM   3449  CD2 TYR B 119     -57.565  40.993  72.310  0.00  0.00           C 0
+ATOM   3451  CE2 TYR B 119     -58.124  41.618  73.439  0.00  0.00           C 0
+ATOM   2558  CD2 PHE B   9     -60.196  45.128  69.279  0.00  0.00           C 0
+ATOM   3558  OE2 GLU B 132     -59.525  41.444  76.425  0.79  9.64           O 0
+ATOM   3487   NZ LYS B 123     -61.914  38.511  76.221  0.00  0.00           N 0
+TER
+END

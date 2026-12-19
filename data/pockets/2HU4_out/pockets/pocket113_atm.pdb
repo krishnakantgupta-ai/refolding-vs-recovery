@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   113:
+HEADER 0  - Pocket Score                      : -0.0586
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.6752
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5110
+HEADER 5  - Mean B-factor of pocket residues  : 0.3607
+HEADER 6  - Hydrophobicity Score              : 14.3333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 133.6441
+HEADER 10 - Pocket volume (convex hull)       : 1.7307
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   4722    O GLU B 311       6.165   9.949  83.932  0.69  2.14           O 0
+ATOM   4746   CD GLN B 313      11.933   6.522  85.562  0.00  0.00           C 0
+ATOM   4745   CG GLN B 313      10.574   6.299  86.226  0.00  0.00           C 0
+ATOM   4747  OE1 GLN B 313      12.145   6.107  84.421  0.00  0.00           O 0
+ATOM   4731    O TYR B 312       7.376   6.167  86.164  0.24  5.36           O 0
+ATOM   4730    C TYR B 312       7.405   7.290  86.663  0.00  0.00           C 0
+ATOM   4723   CB GLU B 311       4.938   8.323  81.660  0.00  0.00           C 0
+ATOM   4721    C GLU B 311       5.442   8.966  84.066  0.00  0.00           C 0
+ATOM   4525  OE1 GLU B 286      11.078  12.712  82.695  0.50  9.64           O 0
+ATOM   4674   OG SER B 304      11.479  10.709  87.856  0.31  6.43           O 0
+ATOM   4748  NE2 GLN B 313      12.855   7.178  86.272  0.57  5.47           N 0
+ATOM   4672    O SER B 304       8.286  10.618  87.488  0.73  1.07           O 0
+ATOM   4729   CA TYR B 312       6.474   8.408  86.190  0.00  0.00           C 0
+ATOM   4676   CA PHE B 305       7.508  12.319  85.529  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : 0.2543
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.8576
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5400
+HEADER 5  - Mean B-factor of pocket residues  : 0.1504
+HEADER 6  - Hydrophobicity Score              : 37.4444
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8889
+HEADER 9  - Pocket volume (Monte Carlo)       : 268.2736
+HEADER 10 - Pocket volume (convex hull)       : 12.3766
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.1818
+ATOM   3640  ND2 ASN B 635      15.953   9.857 112.494  0.72  9.84           N 0
+ATOM   3639  OD1 ASN B 635      14.301   9.170 111.074  0.59  1.07           O 0
+ATOM   2637    O GLY B 512      17.184   7.203 106.301  0.00  0.00           O 0
+ATOM   2650  NE1 TRP B 514      20.162   5.072 109.603  0.00  0.00           N 0
+ATOM   2636    C GLY B 512      17.582   8.119 105.567  0.00  0.00           C 0
+ATOM   2635   CA GLY B 512      17.047   9.527 105.709  0.00  0.00           C 0
+ATOM   2641    O GLY B 513      20.968   7.593 105.668  0.50  5.36           O 0
+ATOM   3650   SG CYS B 637      16.470   4.990 115.512  0.00  0.00           S 0
+ATOM     34   SG CYS A   9      17.951   3.452 115.579  0.00  0.00           S 0
+ATOM   2653  CZ2 TRP B 514      19.127   2.965 110.521  0.00  0.00           C 0
+ATOM   2648  CD1 TRP B 514      20.969   5.348 108.492  0.00  0.00           C 0
+ATOM     33   CB CYS A   9      17.596   2.466 114.012  0.00  0.00           C 0
+ATOM   2634    N GLY B 512      15.929   9.572 106.631  0.79  2.19           N 0
+ATOM   2817   OH TYR B 534      25.187   4.872 110.357  0.28  1.07           O 0
+ATOM   2743  ND1 HIS B 525      22.845   2.552 114.866  0.00  0.00           N 0
+ATOM   2742   CG HIS B 525      22.951   1.999 113.604  0.00  0.00           C 0
+ATOM   2741   CB HIS B 525      21.779   1.395 112.867  0.00  0.00           C 0
+ATOM   3636    O ASN B 635      14.283   6.067 112.603  0.61  1.07           O 0
+ATOM   2623  CG2 ILE B 510      14.494   5.644 108.358  0.00  0.00           C 0
+TER
+END

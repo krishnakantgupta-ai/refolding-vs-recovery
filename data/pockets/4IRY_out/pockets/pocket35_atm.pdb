@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    35:
+HEADER 0  - Pocket Score                      : -0.0347
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.8424
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6316
+HEADER 5  - Mean B-factor of pocket residues  : 0.1478
+HEADER 6  - Hydrophobicity Score              : -10.8333
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 200.9059
+HEADER 10 - Pocket volume (convex hull)       : 4.1565
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0500
+ATOM   2865    O ARG B 382      23.290  14.568  31.123  0.69  2.14           O 0
+ATOM   2851   CD GLU B 380      24.576  12.815  35.889  0.00  0.00           C 0
+ATOM   2850   CG GLU B 380      23.154  12.236  35.944  0.00  0.00           C 0
+ATOM   2871  NH1 ARG B 382      27.344  12.409  34.613  0.00  0.00           N 0
+ATOM   2873    N SER B 383      25.184  15.036  29.970  0.00  0.00           N 0
+ATOM   2875    C SER B 383      26.087  13.642  28.172  0.00  0.00           C 0
+ATOM   2876    O SER B 383      27.192  13.921  28.623  0.00  0.00           O 0
+ATOM   2853  OE2 GLU B 380      25.521  12.092  36.282  0.45  4.29           O 0
+ATOM   2612   NE ARG B 348      20.419  12.947  31.348  0.59  1.09           N 0
+ATOM   2615  NH2 ARG B 348      20.287  12.592  33.611  0.59  2.19           N 0
+ATOM   2626  CG2 THR B 350      21.947   7.735  31.205  0.00  0.00           C 0
+ATOM   2608    O ARG B 348      23.534  11.541  28.295  0.00  0.00           O 0
+ATOM   2864    C ARG B 382      24.386  15.123  31.033  0.00  0.00           C 0
+ATOM   2883   CB ARG B 384      26.845  10.676  26.251  0.00  0.00           C 0
+ATOM   2879    N ARG B 384      25.931  12.777  27.174  0.00  0.00           N 0
+ATOM   2884   CG ARG B 384      28.161   9.948  26.047  0.00  0.00           C 0
+ATOM   2880   CA ARG B 384      27.095  12.138  26.575  0.00  0.00           C 0
+TER
+END

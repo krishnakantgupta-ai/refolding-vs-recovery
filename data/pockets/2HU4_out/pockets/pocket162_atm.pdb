@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   162:
+HEADER 0  - Pocket Score                      : -0.1978
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.9233
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5123
+HEADER 5  - Mean B-factor of pocket residues  : 0.4744
+HEADER 6  - Hydrophobicity Score              : 20.6667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 211.1706
+HEADER 10 - Pocket volume (convex hull)       : 5.8618
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM  15775  OD1 ASN F 208     -52.552 -94.695  43.652  0.00  0.00           O 0
+ATOM  15777    N GLY F 209     -49.449 -94.565  40.898  0.58  6.56           N 0
+ATOM  15770   CA ASN F 208     -51.633 -93.580  41.280  0.00  0.00           C 0
+ATOM  15634   CB TRP F 189     -50.032 -89.012  43.185  0.00  0.00           C 0
+ATOM  15771    C ASN F 208     -50.715 -94.795  41.249  0.00  0.00           C 0
+ATOM  15772    O ASN F 208     -51.150 -95.917  41.518  0.62  3.21           O 0
+ATOM  15778   CA GLY F 209     -48.464 -95.636  40.873  0.00  0.00           C 0
+ATOM  15510   CD ARG F 172     -45.734 -92.828  47.598  0.00  0.00           C 0
+ATOM  15518    O PHE F 173     -43.210 -94.727  44.830  0.43  9.64           O 0
+ATOM  15534  OE2 GLU F 174     -44.891 -91.692  43.717  0.47  9.64           O 0
+ATOM  15514  NH2 ARG F 172     -47.616 -90.748  47.541  0.76  2.19           N 0
+ATOM  15636  CD1 TRP F 189     -50.606 -88.746  45.682  0.00  0.00           C 0
+ATOM  15513  NH1 ARG F 172     -48.674 -91.604  49.427  0.00  0.00           N 0
+ATOM  15511   NE ARG F 172     -46.817 -92.667  48.561  0.71  5.47           N 0
+ATOM  15512   CZ ARG F 172     -47.708 -91.677  48.508  0.00  0.00           C 0
+TER
+END

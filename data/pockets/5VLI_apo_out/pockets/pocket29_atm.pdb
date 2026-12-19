@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    29:
+HEADER 0  - Pocket Score                      : -0.0691
+HEADER 1  - Drug Score                        : 0.0040
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 4.1578
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6933
+HEADER 5  - Mean B-factor of pocket residues  : 0.2871
+HEADER 6  - Hydrophobicity Score              : 3.0000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.2222
+HEADER 9  - Pocket volume (Monte Carlo)       : 340.0757
+HEADER 10 - Pocket volume (convex hull)       : 17.7577
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.6087
+ATOM   3524  OE2 GLU B 620       4.293   0.031 111.628  0.73  9.64           O 0
+ATOM   3513  CE2 TYR B 619       7.778   1.274 113.404  0.00  0.00           C 0
+ATOM   3620  OE2 GLU B 632       6.340   2.367 116.570  0.59  5.36           O 0
+ATOM   3549   NZ LYS B 623       3.619   1.086 116.188  0.39  7.66           N 0
+ATOM   2613  CD2 PHE B 509       7.051   5.521 109.144  0.00  0.00           C 0
+ATOM   2611   CG PHE B 509       8.006   6.171 109.926  0.00  0.00           C 0
+ATOM   3630   CA GLY B 634      11.231   8.130 116.631  0.00  0.00           C 0
+ATOM   3515   OH TYR B 619       8.624   2.503 115.272  0.63  7.50           O 0
+ATOM   3629    N GLY B 634      11.035   7.175 117.693  0.42  4.37           N 0
+ATOM   2615  CE2 PHE B 509       7.077   4.149 108.964  0.00  0.00           C 0
+ATOM   2614  CE1 PHE B 509       8.978   3.991 110.463  0.00  0.00           C 0
+ATOM   2612  CD1 PHE B 509       8.947   5.392 110.623  0.00  0.00           C 0
+ATOM   3641    N GLY B 636      12.214   5.467 113.208  0.00  0.00           N 0
+ATOM   3633    N ASN B 635      11.844   7.979 114.334  0.69  2.19           N 0
+ATOM   2610   CB PHE B 509       7.932   7.666 110.150  0.00  0.00           C 0
+ATOM   3486   CE LYS B 616       3.980   1.636 108.236  0.00  0.00           C 0
+ATOM   3487   NZ LYS B 616       3.558   2.837 107.391  0.61  5.47           N 0
+ATOM   3616   CB GLU B 632       8.006   3.617 119.213  0.00  0.00           C 0
+ATOM   3618   CD GLU B 632       6.323   2.378 117.834  0.00  0.00           C 0
+ATOM   3619  OE1 GLU B 632       5.265   2.482 118.475  0.35  9.64           O 0
+ATOM   2616   CZ PHE B 509       8.064   3.375 109.638  0.00  0.00           C 0
+TER
+END

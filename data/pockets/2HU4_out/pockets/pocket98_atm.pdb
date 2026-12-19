@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    98:
+HEADER 0  - Pocket Score                      : -0.0360
+HEADER 1  - Drug Score                        : 0.0023
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.9440
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6155
+HEADER 5  - Mean B-factor of pocket residues  : 0.2223
+HEADER 6  - Hydrophobicity Score              : 8.8889
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 305.2532
+HEADER 10 - Pocket volume (convex hull)       : 13.4604
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 10.6667
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.6316
+ATOM   8799   CB SER C 457     -18.377  26.160 110.314  0.00  0.00           C 0
+ATOM   8305  OD2 ASP C 396     -23.771  21.770 107.034  0.00  0.00           O 0
+ATOM   8325   CB ALA C 399     -21.531  26.483 112.729  0.00  0.00           C 0
+ATOM   8784    O TRP C 456     -19.674  25.328 107.070  0.88  2.14           O 0
+ATOM   8783    C TRP C 456     -18.564  24.819 107.279  0.00  0.00           C 0
+ATOM   8795    N SER C 457     -17.687  25.316 108.143  0.00  0.00           N 0
+ATOM   8787  CD1 TRP C 456     -16.010  22.197 108.183  0.00  0.00           C 0
+ATOM   3858  OD1 ASN B 199     -15.876  15.380 106.460  0.00  0.00           O 0
+ATOM   3841   CB PRO B 197     -14.562  19.116 107.533  0.00  0.00           C 0
+ATOM   3842   CG PRO B 197     -15.151  19.018 106.153  0.00  0.00           C 0
+ATOM   3859  ND2 ASN B 199     -15.834  14.665 108.580  0.62  9.84           N 0
+ATOM   8322   CA ALA C 399     -22.527  27.187 111.820  0.00  0.00           C 0
+ATOM   8072   CE LYS C 366     -26.210  25.576 109.657  0.00  0.00           C 0
+ATOM   8303   CG ASP C 396     -24.092  22.944 106.755  0.00  0.00           C 0
+ATOM   8331  CG1 ILE C 400     -26.766  26.004 113.606  0.00  0.00           C 0
+ATOM   8326    N ILE C 400     -24.533  27.452 113.186  0.58  1.09           N 0
+ATOM   8302   CB ASP C 396     -23.016  23.928 106.378  0.00  0.00           C 0
+ATOM   8321    N ALA C 399     -21.799  27.899 110.771  0.00  0.00           N 0
+ATOM   8780    O GLY C 455     -18.458  21.350 104.928  0.00  0.00           O 0
+ATOM   8782   CA TRP C 456     -18.152  23.560 106.543  0.00  0.00           C 0
+TER
+END

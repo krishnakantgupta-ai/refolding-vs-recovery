@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    40:
+HEADER 0  - Pocket Score                      : -0.0441
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.7232
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4357
+HEADER 5  - Mean B-factor of pocket residues  : 0.3523
+HEADER 6  - Hydrophobicity Score              : 12.5000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 145.4194
+HEADER 10 - Pocket volume (convex hull)       : 1.9611
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.1600
+ATOM   1391  NH2 ARG B 195      -5.418  31.877  26.737  0.30  7.66           N 0
+ATOM   1427  NH2 ARG B 199      -9.113  38.319  26.045  0.00  0.00           N 0
+ATOM   1425   CZ ARG B 199     -10.028  37.552  26.621  0.00  0.00           C 0
+ATOM   1426  NH1 ARG B 199      -9.936  37.249  27.909  0.54  7.66           N 0
+ATOM   1388   NE ARG B 195      -7.568  31.040  26.696  0.77  3.28           N 0
+ATOM   1248  NH1 ARG B 174      -5.505  38.982  25.386  0.00  0.00           N 0
+ATOM   1247   CZ ARG B 174      -4.769  38.562  24.355  0.00  0.00           C 0
+ATOM   1246   NE ARG B 174      -3.619  37.901  24.560  0.74  1.09           N 0
+ATOM   1628   CE MET B 222      -5.482  35.605  20.899  0.00  0.00           C 0
+ATOM   1361   CG GLU B 192      -3.233  32.106  24.026  0.00  0.00           C 0
+ATOM   1360   CB GLU B 192      -4.119  31.935  22.796  0.00  0.00           C 0
+ATOM   1359    O GLU B 192      -7.592  31.956  22.748  0.66  2.14           O 0
+ATOM   1245   CD ARG B 174      -3.046  37.557  25.879  0.00  0.00           C 0
+ATOM   1397   CG MET B 196      -9.217  36.118  22.413  0.00  0.00           C 0
+ATOM   1392    N MET B 196     -10.651  33.318  22.894  0.00  0.00           N 0
+ATOM   1424   NE ARG B 199     -11.035  37.077  25.894  0.00  0.00           N 0
+ATOM   1385   CB ARG B 195      -9.781  31.239  25.138  0.00  0.00           C 0
+TER
+END

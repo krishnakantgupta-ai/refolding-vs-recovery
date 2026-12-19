@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   157:
+HEADER 0  - Pocket Score                      : -0.1537
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.7389
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4289
+HEADER 5  - Mean B-factor of pocket residues  : 0.4339
+HEADER 6  - Hydrophobicity Score              : 54.6000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 154.9767
+HEADER 10 - Pocket volume (convex hull)       : 2.2766
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0625
+ATOM  12812  OD1 ASN E 208     -57.208 -97.740  72.269  0.62  1.07           O 0
+ATOM  12811   CG ASN E 208     -58.307 -98.138  72.660  0.00  0.00           C 0
+ATOM  21079    O LEU H 127     -56.819 -92.544  70.781  0.56  9.64           O 0
+ATOM  12813  ND2 ASN E 208     -59.404 -98.076  71.906  0.58  9.84           N 0
+ATOM  12809    O ASN E 208     -56.508 -96.940  74.529  0.47  6.43           O 0
+ATOM  21069    O HIS H 126     -60.855 -90.259  71.113  0.45  2.14           O 0
+ATOM  21083  CD2 LEU H 127     -60.841 -91.957  68.305  0.00  0.00           C 0
+ATOM  23272    O LEU H 412D    -61.174 -92.283  75.456  0.00  0.00           O 0
+ATOM  12825  CD1 ILE E 210     -59.753 -94.994  77.655  0.00  0.00           C 0
+ATOM  21077   CA LEU H 127     -58.431 -90.936  70.018  0.00  0.00           C 0
+ATOM  12810   CB ASN E 208     -58.465 -98.726  74.061  0.00  0.00           C 0
+ATOM  23275  CD1 LEU H 412D    -58.566 -90.863  73.831  0.00  0.00           C 0
+ATOM  12824  CG2 ILE E 210     -57.102 -93.948  77.251  0.00  0.00           C 0
+TER
+END

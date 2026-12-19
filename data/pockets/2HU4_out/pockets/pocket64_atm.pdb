@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    64:
+HEADER 0  - Pocket Score                      : 0.0023
+HEADER 1  - Drug Score                        : 0.0011
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.7974
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4190
+HEADER 5  - Mean B-factor of pocket residues  : 0.5166
+HEADER 6  - Hydrophobicity Score              : 25.2222
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 242.1764
+HEADER 10 - Pocket volume (convex hull)       : 10.9976
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.4286
+ATOM  20807   CB CYS H  92     -61.576 -87.548  87.660  0.00  0.00           C 0
+ATOM  23325   NE ARG H 419     -57.965 -91.047  84.339  0.79  1.09           N 0
+ATOM  20822  CG2 ILE H  94     -57.658 -88.325  90.260  0.00  0.00           C 0
+ATOM  23549    N VAL H 449     -56.290 -91.234  88.567  0.56  1.09           N 0
+ATOM  20812    O PRO H  93     -60.536 -88.984  91.317  0.58  1.07           O 0
+ATOM  23323   CG ARG H 419     -57.373 -88.725  83.904  0.00  0.00           C 0
+ATOM  23563  ND2 ASN H 450     -61.679 -92.515  91.024  0.00  0.00           N 0
+ATOM  20808   SG CYS H  92     -62.158 -87.708  85.959  0.00  0.00           S 0
+ATOM  23295  CD2 LEU H 415     -61.816 -91.537  83.544  0.00  0.00           C 0
+ATOM  23328  NH2 ARG H 419     -58.687 -93.126  85.033  0.46  5.47           N 0
+ATOM  23550   CA VAL H 449     -56.550 -92.492  89.275  0.00  0.00           C 0
+ATOM  23556    N ASN H 450     -58.014 -93.364  91.012  0.50  2.19           N 0
+ATOM  23309   SG CYS H 417     -64.194 -87.814  86.113  0.00  0.00           S 0
+ATOM  20815   CD PRO H  93     -63.457 -87.174  90.811  0.00  0.00           C 0
+ATOM  23293   CG LEU H 415     -63.285 -91.959  83.404  0.00  0.00           C 0
+ATOM  23302  OD1 ASP H 416     -67.558 -89.359  85.667  0.00  0.00           O 0
+ATOM  20814   CG PRO H  93     -63.502 -88.049  92.030  0.00  0.00           C 0
+TER
+END

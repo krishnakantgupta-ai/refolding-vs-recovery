@@ -1,0 +1,47 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    88:
+HEADER 0  - Pocket Score                      : -0.0286
+HEADER 1  - Drug Score                        : 0.0114
+HEADER 2  - Number of alpha spheres           :    37
+HEADER 3  - Mean alpha-sphere radius          : 3.7984
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5390
+HEADER 5  - Mean B-factor of pocket residues  : 0.2180
+HEADER 6  - Hydrophobicity Score              : 51.1429
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 275.1534
+HEADER 10 - Pocket volume (convex hull)       : 13.0266
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 17.0000
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.4865
+ATOM     86    O ASN A  95     -26.893  75.894  94.356  0.36  5.36           O 0
+ATOM     78    O ILE A  94     -25.173  77.126  90.499  0.38  2.14           O 0
+ATOM     84   CA ASN A  95     -26.661  75.382  92.034  0.00  0.00           C 0
+ATOM     89  OD1 ASN A  95     -28.697  76.115  89.985  0.60  5.36           O 0
+ATOM   2069  CE2 TYR A 356     -19.769  79.765  87.820  0.00  0.00           C 0
+ATOM   2067  CD2 TYR A 356     -20.183  81.081  87.660  0.00  0.00           C 0
+ATOM     75    N ILE A  94     -23.410  76.306  88.467  0.00  0.00           N 0
+ATOM     72   CB PRO A  93     -23.747  77.016  85.124  0.00  0.00           C 0
+ATOM     69   CA PRO A  93     -22.665  76.848  86.192  0.00  0.00           C 0
+ATOM   2239  CD2 TRP A 378     -24.768  83.055  93.802  0.00  0.00           C 0
+ATOM   2106  CZ2 TRP A 361     -24.260  78.446  95.019  0.00  0.00           C 0
+ATOM   2237   CG TRP A 378     -25.725  82.649  94.793  0.00  0.00           C 0
+ATOM     80  CG1 ILE A  94     -22.121  76.607  91.064  0.00  0.00           C 0
+ATOM   2070   CZ TYR A 356     -19.350  79.327  89.068  0.00  0.00           C 0
+ATOM   2065   CG TYR A 356     -20.183  81.976  88.738  0.00  0.00           C 0
+ATOM   2241  CE2 TRP A 378     -25.493  83.601  92.718  0.00  0.00           C 0
+ATOM   2243  CZ2 TRP A 378     -24.869  84.097  91.572  0.00  0.00           C 0
+ATOM   2240  NE1 TRP A 378     -26.823  83.532  93.035  0.00  0.00           N 0
+ATOM   2238  CD1 TRP A 378     -26.956  82.961  94.281  0.00  0.00           C 0
+ATOM   2353  CG2 VAL A 392     -29.299  80.253  96.605  0.00  0.00           C 0
+ATOM   2245  CH2 TRP A 378     -23.499  84.039  91.522  0.00  0.00           C 0
+ATOM   2064   CB TYR A 356     -20.675  83.400  88.564  0.00  0.00           C 0
+ATOM   2066  CD1 TYR A 356     -19.750  81.513  89.978  0.00  0.00           C 0
+ATOM   2068  CE1 TYR A 356     -19.335  80.198  90.149  0.00  0.00           C 0
+ATOM   2103  NE1 TRP A 361     -22.626  79.402  93.368  0.73  3.28           N 0
+TER
+END

@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    20:
+HEADER 0  - Pocket Score                      : -0.0208
+HEADER 1  - Drug Score                        : 0.0014
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.6444
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4156
+HEADER 5  - Mean B-factor of pocket residues  : 0.2080
+HEADER 6  - Hydrophobicity Score              : 40.5714
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 122.2418
+HEADER 10 - Pocket volume (convex hull)       : 1.5302
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.6000
+ATOM   1726    O LEU A 511     -30.228 -21.947  29.081  0.50  5.36           O 0
+ATOM   2219   CD LYS A 572     -30.238 -18.476  28.277  0.00  0.00           C 0
+ATOM   1438   SG CYS A 474     -32.178 -20.560  22.537  0.00  0.00           S 0
+ATOM   2221   NZ LYS A 572     -31.918 -19.565  29.696  0.00  0.00           N 0
+ATOM   1729  CD1 LEU A 511     -26.379 -20.278  26.170  0.00  0.00           C 0
+ATOM   1431   CB SER A 473     -26.924 -20.985  22.360  0.00  0.00           C 0
+ATOM   1412  CD1 LEU A 470     -29.670 -17.099  23.766  0.00  0.00           C 0
+ATOM   1430    O SER A 473     -28.502 -23.754  22.259  0.49  2.14           O 0
+ATOM   1456   CE MET A 477     -31.731 -26.542  23.898  0.00  0.00           C 0
+ATOM   1723    N LEU A 511     -27.866 -23.978  27.915  0.36  1.09           N 0
+ATOM   1727   CB LEU A 511     -27.802 -21.533  27.802  0.00  0.00           C 0
+ATOM   1710    O SER A 509     -27.010 -24.996  24.758  0.66  1.07           O 0
+ATOM   1434   CA CYS A 474     -31.031 -22.822  21.362  0.00  0.00           C 0
+ATOM   1429    C SER A 473     -28.565 -22.713  21.588  0.00  0.00           C 0
+TER
+END

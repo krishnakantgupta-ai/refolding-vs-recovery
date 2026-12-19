@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    22:
+HEADER 0  - Pocket Score                      : 0.1179
+HEADER 1  - Drug Score                        : 0.0052
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.5513
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4052
+HEADER 5  - Mean B-factor of pocket residues  : 0.2112
+HEADER 6  - Hydrophobicity Score              : 35.7778
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8889
+HEADER 9  - Pocket volume (Monte Carlo)       : 103.3276
+HEADER 10 - Pocket volume (convex hull)       : 1.5322
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.6190
+ATOM   4790    O SER B 319      21.528   8.080 102.269  0.80  2.14           O 0
+ATOM   4815    N GLY B 323      18.399  12.644 104.931  0.76  2.19           N 0
+ATOM   4779  CG2 ILE B 317      19.197  10.656  98.295  0.00  0.00           C 0
+ATOM   4626   CB ASN B 299      16.359   8.182 103.200  0.00  0.00           C 0
+ATOM   4805   CA PHE B 322      20.055  11.013 105.644  0.00  0.00           C 0
+ATOM   5078  CG2 ILE B 362      20.483  16.352 102.162  0.00  0.00           C 0
+ATOM   5079  CD1 ILE B 362      22.070  14.170 100.534  0.00  0.00           C 0
+ATOM   4816   CA GLY B 323      17.831  13.976 104.818  0.00  0.00           C 0
+ATOM   4776    O ILE B 317      18.102   7.591  99.833  0.00  0.00           O 0
+ATOM   4800    O VAL B 321      21.645  12.378 103.710  0.40  2.14           O 0
+ATOM   4777   CB ILE B 317      17.737  10.251  98.407  0.00  0.00           C 0
+ATOM   4630    N ARG B 300      14.653  10.609 102.160  0.76  1.09           N 0
+ATOM   5002   OG SER B 353      17.523  16.432  98.878  0.73  1.07           O 0
+ATOM   4780  CD1 ILE B 317      16.848  12.657  98.208  0.00  0.00           C 0
+ATOM   5077  CG1 ILE B 362      21.385  15.387 100.004  0.00  0.00           C 0
+ATOM   4635   CG ARG B 300      14.002  13.473 102.363  0.00  0.00           C 0
+ATOM   4636   CD ARG B 300      14.237  14.929 102.030  0.00  0.00           C 0
+TER
+END

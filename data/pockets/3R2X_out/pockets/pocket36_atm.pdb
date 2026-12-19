@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    36:
+HEADER 0  - Pocket Score                      : -0.0624
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.9032
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5206
+HEADER 5  - Mean B-factor of pocket residues  : 0.8293
+HEADER 6  - Hydrophobicity Score              : 3.5000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 202.1126
+HEADER 10 - Pocket volume (convex hull)       : 7.7886
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1304
+ATOM   3705   CB SER B 151     -42.747  32.077  78.560  0.00  0.00           C 0
+ATOM   3740    O THR B 156     -44.986  28.820  78.801  0.56  5.36           O 0
+ATOM   3760   CB ASP B 158     -45.938  28.567  83.320  0.00  0.00           C 0
+ATOM   3756    N ASP B 158     -46.596  30.048  81.471  0.62  1.09           N 0
+ATOM   3706   OG SER B 151     -43.850  32.708  79.182  0.72  2.14           O 0
+ATOM   3800  CE1 TYR B 162     -44.965  33.059  85.637  0.00  0.00           C 0
+ATOM   3791   NZ LYS B 161     -40.944  30.411  86.643  0.50  9.84           N 0
+ATOM   3803   OH TYR B 162     -42.670  33.651  85.835  0.64  8.57           O 0
+ATOM   3677   CB ALA B 147     -37.293  35.047  82.041  0.00  0.00           C 0
+ATOM   3664  OD2 ASP B 145     -38.856  37.111  84.445  0.42  9.64           O 0
+ATOM   3789   CD LYS B 161     -43.337  29.799  87.048  0.00  0.00           C 0
+ATOM   3679   CA CYS B 148     -41.630  35.557  81.490  0.00  0.00           C 0
+ATOM   3683   SG CYS B 148     -44.099  36.222  82.692  0.00  0.00           S 0
+ATOM   3678    N CYS B 148     -40.196  35.794  81.524  0.73  1.09           N 0
+ATOM   3676    O ALA B 147     -39.636  34.509  79.755  0.00  0.00           O 0
+ATOM   3675    C ALA B 147     -39.336  35.309  80.641  0.00  0.00           C 0
+TER
+END

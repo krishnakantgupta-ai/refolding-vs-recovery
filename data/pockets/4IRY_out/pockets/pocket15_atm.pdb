@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    15:
+HEADER 0  - Pocket Score                      : 0.0248
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.0874
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7474
+HEADER 5  - Mean B-factor of pocket residues  : 0.0751
+HEADER 6  - Hydrophobicity Score              : 28.3000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 2.9000
+HEADER 9  - Pocket volume (Monte Carlo)       : 371.5589
+HEADER 10 - Pocket volume (convex hull)       : 25.1894
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1000
+ATOM   2000    O VAL B 270      10.999  25.607  17.825  0.43  4.29           O 0
+ATOM   1996   OG SER B 269       9.908  27.537  12.714  0.67  7.50           O 0
+ATOM   2004    N ALA B 271      10.526  27.774  18.177  0.63  1.09           N 0
+ATOM   2005   CA ALA B 271      11.819  28.053  18.772  0.00  0.00           C 0
+ATOM   2008   CB ALA B 271      11.942  29.546  19.059  0.00  0.00           C 0
+ATOM   1999    C VAL B 270      10.216  26.557  17.754  0.00  0.00           C 0
+ATOM   1289   CB ALA B 181       5.596  35.314  19.376  0.00  0.00           C 0
+ATOM   1646    O ILE B 225       2.935  32.427  14.678  0.48  1.07           O 0
+ATOM   1671    O GLY B 228       6.102  31.060  12.188  0.44  6.43           O 0
+ATOM   1288    O ALA B 181       6.369  32.184  18.833  0.54  2.14           O 0
+ATOM   1680   NZ LYS B 229       5.967  30.261  17.715  0.51  2.19           N 0
+ATOM   1291   CA ALA B 182       9.032  32.235  19.515  0.00  0.00           C 0
+ATOM   1290    N ALA B 182       7.995  33.123  20.037  0.00  0.00           N 0
+ATOM   1649  CG2 ILE B 225       2.821  33.858  17.576  0.00  0.00           C 0
+ATOM   1644   CA ILE B 225       2.139  34.613  15.308  0.00  0.00           C 0
+ATOM   1669   CA GLY B 228       4.265  32.200  11.197  0.00  0.00           C 0
+ATOM   1638    O ASN B 224       1.861  34.624  12.553  0.45  2.14           O 0
+ATOM   1274    O ALA B 178       8.832  35.684  20.589  0.70  4.29           O 0
+ATOM   1294   CB ALA B 182      10.415  32.875  19.698  0.00  0.00           C 0
+ATOM   1287    C ALA B 181       6.705  33.044  19.634  0.00  0.00           C 0
+ATOM   1648  CG1 ILE B 225       2.372  36.282  17.166  0.00  0.00           C 0
+ATOM   1994    O SER B 269       7.940  27.685  14.957  0.47  5.36           O 0
+ATOM   1293    O ALA B 182       9.225  29.846  19.485  0.50  1.07           O 0
+TER
+END

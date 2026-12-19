@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   124:
+HEADER 0  - Pocket Score                      : -0.0746
+HEADER 1  - Drug Score                        : 0.0016
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.7228
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3921
+HEADER 5  - Mean B-factor of pocket residues  : 0.2835
+HEADER 6  - Hydrophobicity Score              : 26.0000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 192.5368
+HEADER 10 - Pocket volume (convex hull)       : 3.3688
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.6875
+ATOM   5020   CD LYS B 355      18.124  12.684  89.728  0.00  0.00           C 0
+ATOM   4673   CB SER B 304      11.155  12.049  88.156  0.00  0.00           C 0
+ATOM   5021   CE LYS B 355      18.321  12.106  88.330  0.00  0.00           C 0
+ATOM   4674   OG SER B 304      11.479  10.709  87.856  0.31  6.43           O 0
+ATOM   4660  CZ3 TRP B 302      12.650   8.794  90.582  0.00  0.00           C 0
+ATOM   4748  NE2 GLN B 313      12.855   7.178  86.272  0.57  5.47           N 0
+ATOM   4661  CH2 TRP B 302      13.522   7.691  90.686  0.00  0.00           C 0
+ATOM   4540  OG1 THR B 288      13.310  15.412  88.454  0.57  8.57           O 0
+ATOM   5244  NE1 TRP B 383      17.772   9.450  91.732  0.61  4.37           N 0
+ATOM   5022   NZ LYS B 355      19.657  11.479  88.129  0.33  8.75           N 0
+ATOM   5242  CD1 TRP B 383      19.110   9.290  92.004  0.00  0.00           C 0
+ATOM   5256  CG2 THR B 384      21.502   6.515  91.105  0.00  0.00           C 0
+ATOM   5247  CZ2 TRP B 383      16.069  11.213  92.294  0.00  0.00           C 0
+ATOM   4541  CG2 THR B 288      13.539  15.221  90.854  0.00  0.00           C 0
+TER
+END

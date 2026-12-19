@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   110:
+HEADER 0  - Pocket Score                      : -0.0524
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.2318
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7204
+HEADER 5  - Mean B-factor of pocket residues  : 0.3061
+HEADER 6  - Hydrophobicity Score              : -39.0000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 291.9457
+HEADER 10 - Pocket volume (convex hull)       : 13.6941
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM  20951    O LYS H 111     -27.700 -95.449  67.228  0.00  0.00           O 0
+ATOM  12078  OD1 ASP E 113     -29.746 -98.374  66.030  0.00  0.00           O 0
+ATOM  12079  OD2 ASP E 113     -31.143 -97.176  64.834  0.00  0.00           O 0
+ATOM  20967  OD1 ASP H 113     -29.218 -92.689  63.950  0.75  3.21           O 0
+ATOM  18004  OD1 ASP G 113     -28.648-100.209  60.108  0.75  5.36           O 0
+ATOM  20968  OD2 ASP H 113     -30.528 -93.478  62.365  0.57  1.07           O 0
+ATOM  12062    O LYS E 111     -27.287-101.522  63.793  0.56  5.36           O 0
+ATOM  17988    O LYS G 111     -26.195 -98.239  57.453  0.67  5.36           O 0
+ATOM  12066   CE LYS E 111     -25.147-101.501  59.076  0.00  0.00           C 0
+ATOM  15025    O LYS F 111     -26.644 -91.748  60.819  0.00  0.00           O 0
+ATOM  15041  OD1 ASP F 113     -28.395 -95.067  58.080  0.00  0.00           O 0
+ATOM  18005  OD2 ASP G 113     -30.463 -99.598  61.186  0.57  2.14           O 0
+ATOM  15042  OD2 ASP F 113     -30.140 -96.055  58.964  0.42  4.29           O 0
+ATOM  20955   CE LYS H 111     -26.912-100.325  67.277  0.00  0.00           C 0
+ATOM  20953   CG LYS H 111     -26.839 -98.086  68.413  0.00  0.00           C 0
+ATOM  17990   CG LYS G 111     -24.979 -95.407  56.593  0.00  0.00           C 0
+ATOM  17992   CE LYS G 111     -25.423 -93.284  57.745  0.00  0.00           C 0
+ATOM  12064   CG LYS E 111     -25.569-102.559  61.300  0.00  0.00           C 0
+ATOM  15029   CE LYS F 111     -26.695 -91.751  66.130  0.00  0.00           C 0
+ATOM  15027   CG LYS F 111     -26.173 -90.705  63.912  0.00  0.00           C 0
+TER
+END

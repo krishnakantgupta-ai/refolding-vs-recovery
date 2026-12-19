@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    52:
+HEADER 0  - Pocket Score                      : -0.0848
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 4.0185
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5627
+HEADER 5  - Mean B-factor of pocket residues  : 0.9377
+HEADER 6  - Hydrophobicity Score              : 0.4000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 243.9371
+HEADER 10 - Pocket volume (convex hull)       : 7.4741
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 13.0000
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.7368
+ATOM   1531  ND2 ASN B 211     -14.240  46.346  26.215  0.00  0.00           N 0
+ATOM   1476   CA PHE B 206     -16.433  41.434  22.562  0.00  0.00           C 0
+ATOM   1455  OD2 ASP B 203     -18.331  41.114  24.860  0.65  3.21           O 0
+ATOM   1473  OD1 ASN B 205     -18.082  45.650  25.349  0.42  8.57           O 0
+ATOM   1454  OD1 ASP B 203     -19.834  41.150  26.444  0.00  0.00           O 0
+ATOM   1483  CE1 PHE B 206     -12.651  39.432  23.653  0.00  0.00           C 0
+ATOM   1528   CB ASN B 211     -12.968  45.688  24.267  0.00  0.00           C 0
+ATOM   1485   CZ PHE B 206     -12.781  38.714  24.823  0.00  0.00           C 0
+ATOM   1564  CG2 THR B 215      -9.969  42.786  23.281  0.00  0.00           C 0
+ATOM   1484  CE2 PHE B 206     -14.035  38.387  25.290  0.00  0.00           C 0
+ATOM   1482  CD2 PHE B 206     -15.156  38.779  24.584  0.00  0.00           C 0
+ATOM   1481  CD1 PHE B 206     -13.773  39.821  22.955  0.00  0.00           C 0
+ATOM   1453   CG ASP B 203     -19.032  40.536  25.713  0.00  0.00           C 0
+ATOM   1452   CB ASP B 203     -18.909  39.021  25.859  0.00  0.00           C 0
+ATOM   1529   CG ASN B 211     -13.078  46.437  25.580  0.00  0.00           C 0
+ATOM   1480   CG PHE B 206     -15.036  39.500  23.412  0.00  0.00           C 0
+TER
+END

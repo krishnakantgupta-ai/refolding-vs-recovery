@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    38:
+HEADER 0  - Pocket Score                      : -0.0934
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.8296
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6040
+HEADER 5  - Mean B-factor of pocket residues  : 0.5856
+HEADER 6  - Hydrophobicity Score              : -18.8333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 234.3938
+HEADER 10 - Pocket volume (convex hull)       : 11.8778
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0556
+ATOM   4409   CB PRO C  70     -37.347  32.238  57.247  0.00  0.00           C 0
+ATOM   4433   CD GLN C  73     -37.358  37.198  58.436  0.00  0.00           C 0
+ATOM   4435  NE2 GLN C  73     -37.482  37.626  59.685  0.54  3.28           N 0
+ATOM   4467  NH1 ARG C  77     -33.843  37.652  60.980  0.00  0.00           N 0
+ATOM   4434  OE1 GLN C  73     -38.065  36.303  57.969  0.75  3.21           O 0
+ATOM   2787   CD GLN B  38     -39.976  37.373  63.620  0.00  0.00           C 0
+ATOM   2786   CG GLN B  38     -40.269  36.057  64.329  0.00  0.00           C 0
+ATOM   2789  NE2 GLN B  38     -39.415  38.329  64.348  0.15  9.84           N 0
+ATOM   4468  NH2 ARG C  77     -35.116  39.539  61.367  0.56  9.84           N 0
+ATOM   2785   CB GLN B  38     -41.211  35.220  63.519  0.00  0.00           C 0
+ATOM   4410   CG PRO C  70     -38.801  32.044  57.328  0.00  0.00           C 0
+ATOM   2819  OE1 GLN B  42     -41.260  33.887  58.171  0.77  6.43           O 0
+ATOM   2788  OE1 GLN B  38     -40.295  37.537  62.440  0.82  2.14           O 0
+ATOM   4408    O PRO C  70     -34.862  33.809  55.903  0.00  0.00           O 0
+ATOM   4443   CE LYS C  74     -31.787  31.422  57.835  0.00  0.00           C 0
+ATOM   4441   CG LYS C  74     -31.622  33.763  56.908  0.00  0.00           C 0
+TER
+END

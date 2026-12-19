@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   106:
+HEADER 0  - Pocket Score                      : -0.0489
+HEADER 1  - Drug Score                        : 0.0026
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.9007
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6255
+HEADER 5  - Mean B-factor of pocket residues  : 0.3320
+HEADER 6  - Hydrophobicity Score              : 58.8889
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 236.1655
+HEADER 10 - Pocket volume (convex hull)       : 6.9866
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM   5239    O TRP B 383      20.027   7.738  94.344  0.64  1.07           O 0
+ATOM   5244  NE1 TRP B 383      17.772   9.450  91.732  0.61  4.37           N 0
+ATOM   5242  CD1 TRP B 383      19.110   9.290  92.004  0.00  0.00           C 0
+ATOM   5256  CG2 THR B 384      21.502   6.515  91.105  0.00  0.00           C 0
+ATOM   4659  CZ2 TRP B 302      14.211   7.430  91.845  0.00  0.00           C 0
+ATOM   4752    O ILE B 314      11.430   4.921  92.172  0.30  8.57           O 0
+ATOM   4758   CA GLY B 315      12.252   5.780  94.661  0.00  0.00           C 0
+ATOM   4901   CB CYS B 336      17.668   2.390  96.621  0.00  0.00           C 0
+ATOM   4900    O CYS B 336      14.981   3.098  97.554  0.50  6.43           O 0
+ATOM   4423   OH TYR B 273      10.273   3.002  95.080  0.75  6.43           O 0
+ATOM   4761    N TYR B 316      13.761   6.297  96.468  0.42  1.09           N 0
+ATOM   4764    O TYR B 316      16.407   6.584  96.749  0.38  2.14           O 0
+ATOM   4656  NE1 TRP B 302      14.568   8.288  94.175  0.00  0.00           N 0
+ATOM   5254   CB THR B 384      22.531   5.921  92.047  0.00  0.00           C 0
+ATOM   4902   SG CYS B 336      19.261   2.841  95.890  0.00  0.00           S 0
+ATOM   5251   CA THR B 384      22.135   6.171  93.499  0.00  0.00           C 0
+ATOM   5253    O THR B 384      22.789   4.045  94.338  0.46  9.64           O 0
+ATOM   4786   SG CYS B 318      19.494   4.873  96.007  0.00  0.00           S 0
+TER
+END

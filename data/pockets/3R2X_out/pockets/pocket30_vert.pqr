@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    30:
+HEADER 0  - Pocket Score                      : -0.0312
+HEADER 1  - Drug Score                        : 0.0020
+HEADER 2  - Number of V. Vertices             :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.8083
+HEADER 4  - Mean alpha-sphere SA              : 0.4743
+HEADER 5  - Mean B-factor                     : 0.7604
+HEADER 6  - Hydrophobicity Score              : 4.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Volume Score                      : 3.8571
+HEADER 9  - Real volume (approximation)       : 214.9692
+HEADER 10 - Charge Score                      :     1
+HEADER 11 - Local hydrophobic density Score   : 5.0000
+HEADER 12 - Number of apolar alpha sphere     :     6
+HEADER 13 - Proportion of apolar alpha sphere : 0.2609
+ATOM      1    O STP    30     -41.698  49.607 -29.419    0.00     4.16
+ATOM      2    C STP    30     -41.734  48.994 -29.020    0.00     4.09
+ATOM      3    O STP    30     -42.414  48.370 -27.796    0.00     3.83
+ATOM      4    C STP    30     -42.270  49.692 -24.894    0.00     3.45
+ATOM      5    O STP    30     -42.342  49.344 -27.238    0.00     4.14
+ATOM      6    C STP    30     -42.216  49.480 -26.810    0.00     4.00
+ATOM      7    O STP    30     -42.486  49.177 -27.198    0.00     4.03
+ATOM      8    C STP    30     -42.412  49.234 -25.834    0.00     3.50
+ATOM      9    C STP    30     -42.257  49.410 -25.683    0.00     3.58
+ATOM     10    O STP    30     -41.409  48.871 -29.410    0.00     4.07
+ATOM     11    C STP    30     -41.497  48.876 -29.289    0.00     4.07
+ATOM     12    O STP    30     -38.650  47.037 -30.253    0.00     3.50
+ATOM     13    O STP    30     -41.898  48.785 -28.399    0.00     4.05
+ATOM     14    O STP    30     -42.016  48.707 -27.986    0.00     4.08
+ATOM     15    O STP    30     -42.154  48.551 -27.945    0.00     3.98
+ATOM     16    O STP    30     -42.366  48.016 -27.791    0.00     3.60
+ATOM     17    O STP    30     -41.084  48.585 -30.124    0.00     3.93
+ATOM     18    O STP    30     -39.482  47.511 -30.698    0.00     3.56
+ATOM     19    O STP    30     -41.291  48.248 -30.184    0.00     3.64
+ATOM     20    O STP    30     -38.783  47.974 -32.070    0.00     3.65
+ATOM     21    O STP    30     -42.712  48.178 -27.719    0.00     3.64
+ATOM     22    O STP    30     -43.239  48.613 -27.058    0.00     3.54
+ATOM     23    O STP    30     -43.241  48.613 -27.058    0.00     3.54
+TER
+END

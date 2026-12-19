@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    37:
+HEADER 0  - Pocket Score                      : 0.0733
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.5056
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3403
+HEADER 5  - Mean B-factor of pocket residues  : 0.0654
+HEADER 6  - Hydrophobicity Score              : 21.2727
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.4545
+HEADER 9  - Pocket volume (Monte Carlo)       : 84.5542
+HEADER 10 - Pocket volume (convex hull)       : 0.5024
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   9527    N ALA D 166       9.705  57.603 105.559  0.48  3.28           N 0
+ATOM    598   CE MET A 159       6.136  61.769 103.587  0.00  0.00           C 0
+ATOM    245   CZ PHE A 115       4.649  61.038 107.365  0.00  0.00           C 0
+ATOM   9517    O GLY D 164      10.190  61.148 103.858  0.00  0.00           O 0
+ATOM   9085  CD1 ILE D 108       8.052  60.366 109.755  0.00  0.00           C 0
+ATOM   9040    O ASP D 103      10.919  60.862 108.092  0.64  2.14           O 0
+ATOM    597   SD MET A 159       5.577  63.201 104.483  0.00  0.00           S 0
+ATOM   9031    O LYS D 102      11.726  64.170 105.294  0.68  2.14           O 0
+ATOM    581  OG1 THR A 157       7.309  66.338 105.875  0.54  1.07           O 0
+ATOM   9051  OD1 ASN D 104      10.510  65.181 109.018  0.71  2.14           O 0
+ATOM    244  CE2 PHE A 115       4.804  61.634 108.617  0.00  0.00           C 0
+ATOM    411  OG1 THR A 135       5.457  66.461 108.073  0.00  0.00           O 0
+ATOM    423   CA GLY A 137       7.374  65.389 111.322  0.00  0.00           C 0
+TER
+END

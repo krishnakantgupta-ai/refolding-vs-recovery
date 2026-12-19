@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    28:
+HEADER 0  - Pocket Score                      : -0.0125
+HEADER 1  - Drug Score                        : 0.0200
+HEADER 2  - Number of alpha spheres           :    35
+HEADER 3  - Mean alpha-sphere radius          : 4.1230
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5585
+HEADER 5  - Mean B-factor of pocket residues  : 0.5631
+HEADER 6  - Hydrophobicity Score              : -11.3333
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.1111
+HEADER 9  - Pocket volume (Monte Carlo)       : 342.3297
+HEADER 10 - Pocket volume (convex hull)       : 21.0795
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.2571
+ATOM   3471   NZ LYS B 121     -48.928  31.522  69.245  0.81  8.75           N 0
+ATOM   2796   CD LYS B  39     -46.682  30.248  65.263  0.00  0.00           C 0
+ATOM   3728    O ASN B 154     -44.230  29.816  71.839  0.52  8.57           O 0
+ATOM   2798   NZ LYS B  39     -47.694  28.070  65.990  0.57  5.47           N 0
+ATOM   3717    O ARG B 153     -45.190  34.111  70.953  0.66  5.36           O 0
+ATOM   2780  OD2 ASP B  37     -45.696  35.734  67.837  0.50  4.29           O 0
+ATOM   2781    N GLN B  38     -42.996  36.533  64.606  0.66  1.09           N 0
+ATOM   2771    O ALA B  36     -41.963  39.210  66.708  0.31  6.43           O 0
+ATOM   2774   CA ASP B  37     -44.324  38.013  66.015  0.00  0.00           C 0
+ATOM   3725    N ASN B 154     -43.621  33.362  72.407  0.00  0.00           N 0
+ATOM   3726   CA ASN B 154     -43.384  32.087  71.720  0.00  0.00           C 0
+ATOM   3729   CB ASN B 154     -41.911  31.648  71.809  0.00  0.00           C 0
+ATOM   3716    C ARG B 153     -44.492  34.271  71.962  0.00  0.00           C 0
+ATOM   2767   CB ALA B  35     -40.795  41.731  70.511  0.00  0.00           C 0
+ATOM   3720   CD ARG B 153     -42.273  38.734  72.460  0.00  0.00           C 0
+ATOM   3723  NH1 ARG B 153     -39.504  38.561  72.929  0.47  7.66           N 0
+ATOM   2786   CG GLN B  38     -40.269  36.057  64.329  0.00  0.00           C 0
+ATOM   3718   CB ARG B 153     -43.298  36.430  72.372  0.00  0.00           C 0
+ATOM   3699  OE1 GLU B 150     -39.235  34.003  72.769  0.00  0.00           O 0
+ATOM   2794   CB LYS B  39     -45.548  32.325  64.455  0.00  0.00           C 0
+ATOM   3727    C ASN B 154     -44.376  30.994  72.179  0.00  0.00           C 0
+ATOM   2790    N LYS B  39     -44.182  34.228  63.692  0.73  1.09           N 0
+ATOM   2785   CB GLN B  38     -41.211  35.220  63.519  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    21:
+HEADER 0  - Pocket Score                      : -0.0064
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 3.5005
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3283
+HEADER 5  - Mean B-factor of pocket residues  : 0.0538
+HEADER 6  - Hydrophobicity Score              : 24.6667
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 123.6588
+HEADER 10 - Pocket volume (convex hull)       : 3.1851
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0385
+ATOM   6520    O GLY A 490      -7.043  10.792  28.928  0.52  2.14           O 0
+ATOM   1055  OE1 GLN B 149      -1.679  13.622  31.608  0.49  2.14           O 0
+ATOM   6524    O ASP A 491      -6.286   8.386  31.040  0.58  8.57           O 0
+ATOM   6519    C GLY A 490      -6.325  10.180  28.140  0.00  0.00           C 0
+ATOM   1056  NE2 GLN B 149      -3.612  14.380  32.074  0.44  5.47           N 0
+ATOM   6518   CA GLY A 490      -5.375  10.912  27.214  0.00  0.00           C 0
+ATOM   3310    O ASP B 491      -0.920  10.217  32.637  0.38  5.36           O 0
+ATOM   6498    O PHE A 488      -5.269   6.925  25.694  0.44  2.14           O 0
+ATOM   3304   CA GLY B 490       0.220   7.413  29.277  0.00  0.00           C 0
+ATOM   6517    N GLY A 490      -4.776  10.008  26.245  0.67  3.28           N 0
+ATOM   6521    N ASP A 491      -6.312   8.856  28.037  0.00  0.00           N 0
+ATOM   3307    N ASP B 491       0.291   9.679  30.108  0.37  2.19           N 0
+ATOM   3311   CB ASP B 491       0.282  12.169  30.410  0.00  0.00           C 0
+ATOM   3300  CE1 PHE B 489      -1.290   5.497  24.701  0.00  0.00           C 0
+ATOM   4383  CG2 THR A 151      -2.420   3.170  29.719  0.00  0.00           C 0
+ATOM   4365  NE2 GLN A 149      -4.258   5.473  31.169  0.35  5.47           N 0
+ATOM   6525   CB ASP A 491      -6.575   6.552  28.796  0.00  0.00           C 0
+ATOM   3303    N GLY B 490       0.395   8.023  27.967  0.45  3.28           N 0
+TER
+END

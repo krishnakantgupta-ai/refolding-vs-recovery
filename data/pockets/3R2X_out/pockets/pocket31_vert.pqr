@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    31:
+HEADER 0  - Pocket Score                      : -0.0322
+HEADER 1  - Drug Score                        : 0.0362
+HEADER 2  - Number of V. Vertices             :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.9332
+HEADER 4  - Mean alpha-sphere SA              : 0.4684
+HEADER 5  - Mean B-factor                     : 0.3874
+HEADER 6  - Hydrophobicity Score              : 36.1111
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Volume Score                      : 4.0000
+HEADER 9  - Real volume (approximation)       : 299.4712
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 13.0000
+HEADER 12 - Number of apolar alpha sphere     :    14
+HEADER 13 - Proportion of apolar alpha sphere : 0.5833
+ATOM      1    C STP    31     -35.256  51.623   4.283    0.00     3.51
+ATOM      2    C STP    31     -35.452  53.684   6.011    0.00     4.15
+ATOM      3    C STP    31     -34.779  56.366   0.831    0.00     4.34
+ATOM      4    C STP    31     -36.036  55.934   3.535    0.00     4.34
+ATOM      5    C STP    31     -35.852  55.829   1.131    0.00     3.80
+ATOM      6    C STP    31     -35.554  55.687   1.454    0.00     4.13
+ATOM      7    O STP    31     -35.753  57.106  -0.606    0.00     3.56
+ATOM      8    O STP    31     -36.469  54.280   2.743    0.00     4.07
+ATOM      9    O STP    31     -36.358  54.359   3.646    0.00     4.00
+ATOM     10    O STP    31     -36.469  53.779   2.030    0.00     4.13
+ATOM     11    O STP    31     -37.020  53.573   1.746    0.00     3.81
+ATOM     12    C STP    31     -36.601  52.565   1.698    0.00     3.87
+ATOM     13    C STP    31     -36.509  52.650   1.693    0.00     3.95
+ATOM     14    O STP    31     -36.489  52.857   1.696    0.00     4.00
+ATOM     15    O STP    31     -35.949  53.193   4.885    0.00     3.89
+ATOM     16    O STP    31     -35.857  52.052   3.906    0.00     3.73
+ATOM     17    C STP    31     -36.014  52.022   3.341    0.00     3.65
+ATOM     18    C STP    31     -35.887  52.064   3.712    0.00     3.71
+ATOM     19    C STP    31     -36.346  53.176   2.042    0.00     4.00
+ATOM     20    O STP    31     -36.412  53.183   1.841    0.00     4.06
+ATOM     21    O STP    31     -36.413  53.429   1.928    0.00     4.09
+ATOM     22    C STP    31     -36.615  52.398   1.467    0.00     3.72
+ATOM     23    C STP    31     -36.482  52.607   1.591    0.00     3.92
+ATOM     24    C STP    31     -36.465  52.723   1.572    0.00     3.94
+TER
+END

@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket   158:
+HEADER 0  - Pocket Score                      : -0.1561
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of V. Vertices             :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9695
+HEADER 4  - Mean alpha-sphere SA              : 0.5398
+HEADER 5  - Mean B-factor                     : 0.6536
+HEADER 6  - Hydrophobicity Score              : -10.8889
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Volume Score                      : 3.8889
+HEADER 9  - Real volume (approximation)       : 235.9455
+HEADER 10 - Charge Score                      :     3
+HEADER 11 - Local hydrophobic density Score   : 2.0000
+HEADER 12 - Number of apolar alpha sphere     :     3
+HEADER 13 - Proportion of apolar alpha sphere : 0.1429
+ATOM      1    O STP   158     -26.935 -76.802  67.513    0.00     3.64
+ATOM      2    C STP   158     -26.158 -76.661  67.931    0.00     3.78
+ATOM      3    O STP   158     -25.929 -76.566  67.841    0.00     3.84
+ATOM      4    O STP   158     -25.967 -76.935  68.122    0.00     3.60
+ATOM      5    O STP   158     -24.311 -75.957  66.404    0.00     4.54
+ATOM      6    C STP   158     -24.246 -74.046  68.422    0.00     3.93
+ATOM      7    O STP   158     -25.299 -75.571  68.218    0.00     3.53
+ATOM      8    O STP   158     -24.588 -74.667  68.288    0.00     3.74
+ATOM      9    C STP   158     -24.118 -73.981  68.321    0.00     4.04
+ATOM     10    O STP   158     -24.208 -74.285  68.162    0.00     4.01
+ATOM     11    O STP   158     -24.205 -75.787  66.349    0.00     4.63
+ATOM     12    O STP   158     -25.989 -76.307  66.679    0.00     3.87
+ATOM     13    O STP   158     -25.182 -76.133  67.072    0.00     4.16
+ATOM     14    O STP   158     -24.460 -75.927  66.477    0.00     4.52
+ATOM     15    O STP   158     -23.388 -76.886  65.367    0.00     4.36
+ATOM     16    O STP   158     -23.448 -77.288  65.069    0.00     4.12
+ATOM     17    O STP   158     -23.239 -77.457  65.434    0.00     4.03
+ATOM     18    O STP   158     -22.949 -77.935  65.551    0.00     3.69
+ATOM     19    O STP   158     -23.470 -77.579  64.537    0.00     3.88
+ATOM     20    O STP   158     -23.304 -77.066  63.641    0.00     3.85
+ATOM     21    O STP   158     -23.033 -77.206  63.052    0.00     3.60
+TER
+END

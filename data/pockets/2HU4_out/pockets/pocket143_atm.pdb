@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   143:
+HEADER 0  - Pocket Score                      : -0.1136
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8205
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4590
+HEADER 5  - Mean B-factor of pocket residues  : 0.4181
+HEADER 6  - Hydrophobicity Score              : 7.2857
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 2.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 185.3465
+HEADER 10 - Pocket volume (convex hull)       : 1.7013
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.6250
+ATOM   4120  CG1 VAL B 233       7.759  21.560  80.366  0.00  0.00           C 0
+ATOM   4515   CA GLY B 285      11.036  19.246  80.255  0.00  0.00           C 0
+ATOM   4702  NE2 GLN B 308       7.152  18.775  78.452  0.00  0.00           N 0
+ATOM   3001   CB ASN B  88      12.737  22.436  76.868  0.00  0.00           C 0
+ATOM   4126   CB ASN B 234       5.849  23.082  77.349  0.00  0.00           C 0
+ATOM   4129  ND2 ASN B 234       4.703  21.943  75.526  0.00  0.00           N 0
+ATOM   4127   CG ASN B 234       5.215  23.100  75.963  0.00  0.00           C 0
+ATOM   2997    N ASN B  88      12.270  23.403  79.089  0.00  0.00           N 0
+ATOM   2993    N GLY B  87      10.242  24.908  79.923  0.66  1.09           N 0
+ATOM   3003  OD1 ASN B  88      12.863  23.976  75.021  0.65  7.50           O 0
+ATOM   4128  OD1 ASN B 234       5.197  24.124  75.289  0.26  5.36           O 0
+ATOM   3002   CG ASN B  88      13.009  23.803  76.238  0.00  0.00           C 0
+ATOM   2992   CB ALA B  86      10.380  26.989  77.298  0.00  0.00           C 0
+ATOM   2989   CA ALA B  86       9.547  26.770  78.545  0.00  0.00           C 0
+TER
+END

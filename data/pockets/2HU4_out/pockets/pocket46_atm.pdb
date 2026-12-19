@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    46:
+HEADER 0  - Pocket Score                      : 0.0485
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.5730
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3788
+HEADER 5  - Mean B-factor of pocket residues  : 0.4203
+HEADER 6  - Hydrophobicity Score              : 28.6667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 120.4530
+HEADER 10 - Pocket volume (convex hull)       : 4.8186
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM  23252  NE2 HIS H 412A    -59.900 -81.406  77.027  0.72  2.19           N 0
+ATOM  23250  CD2 HIS H 412A    -59.758 -82.763  76.900  0.00  0.00           C 0
+ATOM  21524    O HIS H 184     -58.375 -80.373  71.489  0.67  3.21           O 0
+ATOM  21057    O CYS H 124     -55.792 -84.207  72.902  0.71  5.36           O 0
+ATOM  20765  CD2 LEU H  85     -60.752 -82.196  73.334  0.00  0.00           C 0
+ATOM  21875  OE2 GLU H 229     -53.316 -81.302  76.390  0.43  5.36           O 0
+ATOM  21521    N HIS H 184     -55.798 -80.401  70.690  0.00  0.00           N 0
+ATOM  21519   CB CYS H 183     -54.622 -78.029  72.458  0.00  0.00           C 0
+ATOM  23230    O VAL H 411     -55.553 -85.338  78.161  0.70  2.14           O 0
+ATOM  21879    O CYS H 230     -54.490 -77.362  76.002  0.69  3.21           O 0
+ATOM  21887    N CYS H 232     -58.862 -76.551  75.294  0.64  3.28           N 0
+ATOM  22278   CD PRO H 282     -58.196 -78.410  80.198  0.00  0.00           C 0
+ATOM  21874  OE1 GLU H 229     -53.486 -80.783  78.526  0.00  0.00           O 0
+ATOM  21883   CA ALA H 231     -56.819 -76.034  76.494  0.00  0.00           C 0
+ATOM  23231   CB VAL H 411     -56.662 -82.777  79.882  0.00  0.00           C 0
+ATOM  21053   OG SER H 123     -52.618 -81.799  73.574  0.00  0.00           O 0
+TER
+END

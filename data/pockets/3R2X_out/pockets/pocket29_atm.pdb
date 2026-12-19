@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    29:
+HEADER 0  - Pocket Score                      : -0.0166
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9195
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5693
+HEADER 5  - Mean B-factor of pocket residues  : 0.3893
+HEADER 6  - Hydrophobicity Score              : -11.1667
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 222.6393
+HEADER 10 - Pocket volume (convex hull)       : 1.4808
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2222
+ATOM    703   CG ASP A 101     -57.566  47.632  -8.256  0.00  0.00           C 0
+ATOM   1757   CD ARG A 229     -55.446  52.489 -13.520  0.00  0.00           C 0
+ATOM    695   CA GLY A 100     -53.644  49.932 -10.640  0.00  0.00           C 0
+ATOM    704  OD1 ASP A 101     -58.609  47.221  -8.829  0.00  9.64           O 0
+ATOM    698    N ASP A 101     -54.616  48.142  -9.302  0.00  0.00           N 0
+ATOM   1758   NE ARG A 229     -56.428  53.526 -13.189  0.80  9.84           N 0
+ATOM   1756   CG ARG A 229     -55.912  51.593 -14.664  0.00  0.00           C 0
+ATOM    705  OD2 ASP A 101     -57.503  48.745  -7.687  0.75  9.64           O 0
+ATOM    694    N GLY A 100     -52.863  51.143 -10.428  0.51  3.28           N 0
+ATOM    697    O GLY A 100     -53.647  49.918  -8.278  0.34  8.57           O 0
+ATOM    691   CB PRO A  99     -52.225  54.249 -11.604  0.00  0.00           C 0
+ATOM   1713  CG2 VAL A 223     -54.876  57.897 -11.346  0.00  0.00           C 0
+ATOM   1776  OD1 ASN A 231     -55.342  46.092 -11.848  0.88  8.57           O 0
+ATOM   1755   CB ARG A 229     -54.973  50.404 -14.930  0.00  0.00           C 0
+ATOM    696    C GLY A 100     -53.972  49.315  -9.298  0.00  0.00           C 0
+TER
+END

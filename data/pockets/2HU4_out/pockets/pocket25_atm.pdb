@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    25:
+HEADER 0  - Pocket Score                      : 0.1047
+HEADER 1  - Drug Score                        : 0.0080
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.5573
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4458
+HEADER 5  - Mean B-factor of pocket residues  : 0.2068
+HEADER 6  - Hydrophobicity Score              : 35.7778
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8889
+HEADER 9  - Pocket volume (Monte Carlo)       : 94.2097
+HEADER 10 - Pocket volume (convex hull)       : 1.1087
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.6000
+ATOM  19615    O VAL G 321     -34.077-117.840  23.111  0.64  2.14           O 0
+ATOM  19605    O SER G 319     -35.359-121.403  20.650  0.90  2.14           O 0
+ATOM  19441   CB ASN G 299     -34.701-123.889  25.248  0.00  0.00           C 0
+ATOM  19591    O ILE G 317     -37.960-123.390  22.980  0.83  1.07           O 0
+ATOM  19620   CA PHE G 322     -32.239-119.729  24.022  0.00  0.00           C 0
+ATOM  19630    N GLY G 323     -33.245-119.088  26.125  0.62  3.28           N 0
+ATOM  19594  CG2 ILE G 317     -39.422-120.455  23.603  0.00  0.00           C 0
+ATOM  19894  CD1 ILE G 362     -37.097-116.134  23.333  0.00  0.00           C 0
+ATOM  19595  CD1 ILE G 317     -40.378-119.846  26.404  0.00  0.00           C 0
+ATOM  19631   CA GLY G 323     -33.495-118.225  27.268  0.00  0.00           C 0
+ATOM  19893  CG2 ILE G 362     -36.125-115.095  26.083  0.00  0.00           C 0
+ATOM  19817   OG SER G 353     -39.648-116.543  27.797  0.73  2.14           O 0
+ATOM  19450   CG ARG G 300     -36.483-120.761  30.022  0.00  0.00           C 0
+ATOM  19451   CD ARG G 300     -36.905-119.420  30.585  0.00  0.00           C 0
+ATOM  19892  CG1 ILE G 362     -37.924-115.362  24.365  0.00  0.00           C 0
+ATOM  19445    N ARG G 300     -36.207-122.785  27.872  0.65  2.19           N 0
+ATOM  19592   CB ILE G 317     -39.636-121.549  24.632  0.00  0.00           C 0
+ATOM  19449   CB ARG G 300     -37.630-121.566  29.446  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    24:
+HEADER 0  - Pocket Score                      : -0.0116
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9216
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7101
+HEADER 5  - Mean B-factor of pocket residues  : 0.4199
+HEADER 6  - Hydrophobicity Score              : -14.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 205.9083
+HEADER 10 - Pocket volume (convex hull)       : 3.2122
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.6250
+ATOM    434    O ARG B  75       1.207  41.990  31.730  0.56  4.29           O 0
+ATOM    437   CD ARG B  75       4.379  45.206  32.549  0.00  0.00           C 0
+ATOM    435   CB ARG B  75       2.037  44.457  33.136  0.00  0.00           C 0
+ATOM    436   CG ARG B  75       3.477  44.037  32.905  0.00  0.00           C 0
+ATOM   1259  NH1 ARG B 175      -1.002  43.125  26.888  0.00  0.00           N 0
+ATOM   1258   CZ ARG B 175      -1.465  42.513  27.968  0.00  0.00           C 0
+ATOM   1257   NE ARG B 175      -0.704  41.633  28.610  0.62  3.28           N 0
+ATOM   1256   CD ARG B 175       0.652  41.272  28.206  0.00  0.00           C 0
+ATOM    455   CG LYS B  77       6.094  41.089  29.215  0.00  0.00           C 0
+ATOM   1261    N SER B 176       5.006  39.553  26.534  0.60  4.37           N 0
+ATOM   1254   CB ARG B 175       2.707  39.908  28.672  0.00  0.00           C 0
+ATOM    454   CB LYS B  77       5.044  41.267  30.315  0.00  0.00           C 0
+ATOM    456   CD LYS B  77       7.144  42.205  29.241  0.00  0.00           C 0
+ATOM    438   NE ARG B  75       5.718  44.725  32.168  0.00  0.00           N 0
+ATOM   1260  NH2 ARG B 175      -2.686  42.778  28.408  0.00  0.00           N 0
+ATOM    432   CA ARG B  75       1.147  43.353  33.724  0.00  0.00           C 0
+TER
+END

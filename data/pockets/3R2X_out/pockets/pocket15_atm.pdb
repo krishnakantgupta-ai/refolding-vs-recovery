@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    15:
+HEADER 0  - Pocket Score                      : 0.0386
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 4.0290
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5168
+HEADER 5  - Mean B-factor of pocket residues  : 0.6461
+HEADER 6  - Hydrophobicity Score              : 8.0000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 241.0300
+HEADER 10 - Pocket volume (convex hull)       : 9.4559
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.0952
+ATOM    954  CZ3 TRP A 127     -40.870  34.486 -20.378  0.00  0.00           C 0
+ATOM    939    O SER A 126     -37.066  33.174 -21.657  0.47  5.36           O 0
+ATOM   1251    O SER A 165     -42.478  29.278 -21.994  0.00  0.00           O 0
+ATOM    952  CE3 TRP A 127     -39.910  35.130 -21.137  0.00  0.00           C 0
+ATOM    970  ND2 ASN A 129     -38.764  32.783 -28.791  0.00  0.00           N 0
+ATOM    962   CD PRO A 128     -35.771  33.564 -24.715  0.00  0.00           C 0
+ATOM    979  CE1 HIS A 130     -42.063  36.024 -26.247  0.00  0.00           C 0
+ATOM   1241   CA LEU A 164     -44.617  32.871 -24.684  0.00  0.00           C 0
+ATOM   1234    O LYS A 163     -44.861  32.268 -27.386  0.00  0.00           O 0
+ATOM   1260   CD LYS A 166     -39.417  30.802 -19.537  0.00  0.00           C 0
+ATOM   1262   NZ LYS A 166     -36.986  30.339 -19.937  0.44  7.66           N 0
+ATOM   1248    N SER A 165     -44.361  30.936 -23.254  0.00  0.00           N 0
+ATOM   1244   CB LEU A 164     -43.924  34.007 -23.940  0.00  0.00           C 0
+ATOM    977  ND1 HIS A 130     -40.942  36.631 -25.898  0.69  1.09           N 0
+ATOM    943   CA TRP A 127     -36.816  35.613 -22.974  0.00  0.00           C 0
+ATOM    963    N ASN A 129     -37.047  35.709 -27.337  0.00  0.00           N 0
+TER
+END

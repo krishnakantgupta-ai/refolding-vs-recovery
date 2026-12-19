@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    44:
+HEADER 0  - Pocket Score                      : 0.0576
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.6518
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4345
+HEADER 5  - Mean B-factor of pocket residues  : 0.4212
+HEADER 6  - Hydrophobicity Score              : 22.4545
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.1818
+HEADER 9  - Pocket volume (Monte Carlo)       : 119.4104
+HEADER 10 - Pocket volume (convex hull)       : 2.7680
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM  12632    N HIS E 184     -56.584-109.260  73.901  0.00  0.00           N 0
+ATOM  12168    O CYS E 124     -55.781-111.303  70.286  0.56  4.29           O 0
+ATOM  12164   OG SER E 123     -52.814-111.805  73.356  0.40  1.07           O 0
+ATOM  12630   CB CYS E 183     -55.441-110.869  76.420  0.00  0.00           C 0
+ATOM  12986  OE2 GLU E 229     -52.928-114.345  73.366  0.42  2.14           O 0
+ATOM  14363  NE2 HIS E 412A    -59.737-116.160  72.387  0.82  4.37           N 0
+ATOM  12985  OE1 GLU E 229     -53.435-116.387  74.023  0.43  4.29           O 0
+ATOM  12990    O CYS E 230     -55.111-114.053  77.345  0.72  3.21           O 0
+ATOM  13389   CD PRO E 282     -57.814-118.981  75.752  0.00  0.00           C 0
+ATOM  12994   CA ALA E 231     -57.430-115.119  78.322  0.00  0.00           C 0
+ATOM  12998    N CYS E 232     -59.436-114.197  77.320  0.57  3.28           N 0
+ATOM  12984   CD GLU E 229     -52.938-115.257  74.231  0.00  0.00           C 0
+ATOM  14361  CD2 HIS E 412A    -59.381-115.844  71.099  0.00  0.00           C 0
+ATOM  14341    O VAL E 411     -54.354-116.775  69.607  0.63  1.07           O 0
+ATOM  14342   CB VAL E 411     -55.818-118.639  71.878  0.00  0.00           C 0
+ATOM  12635    O HIS E 184     -59.040-110.522  73.417  0.00  0.00           O 0
+TER
+END

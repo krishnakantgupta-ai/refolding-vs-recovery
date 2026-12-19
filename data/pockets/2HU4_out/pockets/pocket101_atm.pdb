@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   101:
+HEADER 0  - Pocket Score                      : -0.0395
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8714
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6187
+HEADER 5  - Mean B-factor of pocket residues  : 0.2229
+HEADER 6  - Hydrophobicity Score              : 12.5000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 174.3482
+HEADER 10 - Pocket volume (convex hull)       : 3.5935
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0588
+ATOM   4390  OD1 ASP B 269       0.705   0.147  92.916  0.47  6.43           O 0
+ATOM   4379    O LEU B 268      -0.051   5.110  93.686  0.47  6.43           O 0
+ATOM   4392    N ALA B 270       2.412   3.236  94.516  0.61  1.09           N 0
+ATOM   4385   CA ASP B 269       1.114   2.819  92.510  0.00  0.00           C 0
+ATOM   4230  OE1 GLN B 249       0.239   3.285 100.520  0.47  3.21           O 0
+ATOM   4375  OE2 GLU B 267      -4.249   5.603  95.190  0.29  7.50           O 0
+ATOM   4235    O ALA B 250      -1.205   5.954  99.831  0.38  6.43           O 0
+ATOM   4249  CD1 TYR B 252       1.683   7.387  97.633  0.00  0.00           C 0
+ATOM   4229   CD GLN B 249       0.934   2.405 101.030  0.00  0.00           C 0
+ATOM   4398   CA PRO B 271       3.021   0.480  97.919  0.00  0.00           C 0
+ATOM   4401   CB PRO B 271       2.678  -0.940  97.462  0.00  0.00           C 0
+ATOM   4397    N PRO B 271       3.152   1.218  96.655  0.00  0.00           N 0
+ATOM   4403   CD PRO B 271       2.913   0.344  95.493  0.00  0.00           C 0
+ATOM   4251  CE1 TYR B 252       1.963   6.753  98.847  0.00  0.00           C 0
+ATOM   4395    O ALA B 270       3.618   3.109  97.775  0.00  0.00           O 0
+ATOM   4394    C ALA B 270       3.454   2.520  96.703  0.00  0.00           C 0
+TER
+END

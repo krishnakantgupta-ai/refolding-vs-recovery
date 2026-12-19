@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    19:
+HEADER 0  - Pocket Score                      : 0.1543
+HEADER 1  - Drug Score                        : 0.0017
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.5000
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3529
+HEADER 5  - Mean B-factor of pocket residues  : 0.2552
+HEADER 6  - Hydrophobicity Score              : 17.0909
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.6364
+HEADER 9  - Pocket volume (Monte Carlo)       : 105.1310
+HEADER 10 - Pocket volume (convex hull)       : 1.5995
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3158
+ATOM  20985  CE2 PHE H 115     -34.851 -84.907  64.044  0.00  0.00           C 0
+ATOM  15011  CD1 ILE F 108     -33.477 -84.326  60.817  0.00  0.00           C 0
+ATOM  21338   SD MET H 159     -39.028 -83.088  63.560  0.00  0.00           S 0
+ATOM  14977  OD1 ASN F 104     -34.301 -78.975  61.127  0.51  1.07           O 0
+ATOM  20986   CZ PHE H 115     -36.053 -85.450  63.605  0.00  0.00           C 0
+ATOM  21322  OG1 THR H 157     -37.982 -79.579  63.994  0.50  2.14           O 0
+ATOM  21152  OG1 THR H 135     -36.266 -80.199  65.807  0.00  0.00           O 0
+ATOM  21398   CA PRO H 169     -36.868 -88.898  62.366  0.00  0.00           C 0
+ATOM  15453    N ALA F 166     -37.132 -85.544  57.214  0.68  1.09           N 0
+ATOM  21339   CE MET H 159     -39.941 -84.298  62.570  0.00  0.00           C 0
+ATOM  21400    O PRO H 169     -38.183 -89.580  60.489  0.85  2.14           O 0
+ATOM  14966    O ASP F 103     -34.819 -82.094  58.446  0.52  2.14           O 0
+ATOM  14957    O LYS F 102     -37.732 -78.937  59.007  0.00  0.00           O 0
+ATOM  15443    O GLY F 164     -39.009 -82.262  58.283  0.51  2.14           O 0
+ATOM  21401   CB PRO H 169     -35.535 -88.547  61.700  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    23:
+HEADER 0  - Pocket Score                      : 0.1119
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8014
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4789
+HEADER 5  - Mean B-factor of pocket residues  : 0.1999
+HEADER 6  - Hydrophobicity Score              : 6.3333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 164.8738
+HEADER 10 - Pocket volume (convex hull)       : 1.8359
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2500
+ATOM  18853  CD1 ILE G 222     -31.986-129.729  48.201  0.00  0.00           C 0
+ATOM  19025   OG SER G 246     -30.438-129.782  41.757  0.64  9.64           O 0
+ATOM  19020    N SER G 246     -32.326-131.966  41.408  0.37  1.09           N 0
+ATOM  19024   CB SER G 246     -31.768-129.585  41.306  0.00  0.00           C 0
+ATOM  18844  OD1 ASN G 221     -33.236-133.697  47.221  0.00  0.00           O 0
+ATOM  19012    O GLY G 244     -35.144-132.771  43.735  0.39  1.07           O 0
+ATOM  18870   CZ ARG G 224     -35.761-129.399  43.652  0.00  0.00           C 0
+ATOM  18872  NH2 ARG G 224     -36.200-129.932  44.789  0.00  0.00           N 0
+ATOM  18871  NH1 ARG G 224     -35.419-130.200  42.653  0.00  0.00           N 0
+ATOM  18868   CD ARG G 224     -35.998-127.090  44.531  0.00  0.00           C 0
+ATOM  18852  CG2 ILE G 222     -34.618-128.257  48.291  0.00  0.00           C 0
+ATOM  18319  NH2 ARG G 152     -30.781-125.974  48.930  0.73  1.09           N 0
+ATOM  18869   NE ARG G 224     -35.653-128.078  43.511  0.00  0.00           N 0
+TER
+END

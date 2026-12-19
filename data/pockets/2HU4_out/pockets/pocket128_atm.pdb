@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   128:
+HEADER 0  - Pocket Score                      : -0.0855
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.7751
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5157
+HEADER 5  - Mean B-factor of pocket residues  : 0.4330
+HEADER 6  - Hydrophobicity Score              : 14.3333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 243.3579
+HEADER 10 - Pocket volume (convex hull)       : 3.1467
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM  22524   CD GLN H 313     -61.895 -64.692  89.603  0.00  0.00           C 0
+ATOM  22450    O SER H 304     -59.042 -66.157  84.936  0.78  1.07           O 0
+ATOM  22303  OE1 GLU H 286     -64.070 -69.324  84.933  0.78  6.43           O 0
+ATOM  22523   CG GLN H 313     -61.019 -63.886  88.685  0.00  0.00           C 0
+ATOM  22304  OE2 GLU H 286     -66.138 -70.047  85.262  0.00  0.00           O 0
+ATOM  22525  OE1 GLN H 313     -63.088 -64.406  89.735  0.00  0.00           O 0
+ATOM  22526  NE2 GLN H 313     -61.315 -65.712  90.250  0.46  9.84           N 0
+ATOM  22452   OG SER H 304     -59.203 -67.885  87.628  0.68  4.29           O 0
+ATOM  22499    C GLU H 311     -61.982 -63.245  82.607  0.00  0.00           C 0
+ATOM  22509    O TYR H 312     -60.354 -61.927  86.066  0.26  5.36           O 0
+ATOM  22506    N TYR H 312     -61.052 -62.606  83.301  0.68  4.37           N 0
+ATOM  22501   CB GLU H 311     -64.293 -62.393  82.023  0.00  0.00           C 0
+ATOM  22500    O GLU H 311     -62.187 -64.449  82.729  0.77  3.21           O 0
+ATOM  22508    C TYR H 312     -59.895 -62.966  85.590  0.00  0.00           C 0
+ATOM  22454   CA PHE H 305     -60.696 -67.017  82.898  0.00  0.00           C 0
+TER
+END

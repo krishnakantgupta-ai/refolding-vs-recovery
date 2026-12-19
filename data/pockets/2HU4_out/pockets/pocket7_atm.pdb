@@ -1,0 +1,60 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : 0.4674
+HEADER 1  - Drug Score                        : 0.0659
+HEADER 2  - Number of alpha spheres           :    59
+HEADER 3  - Mean alpha-sphere radius          : 3.9358
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5512
+HEADER 5  - Mean B-factor of pocket residues  : 0.2123
+HEADER 6  - Hydrophobicity Score              : -0.0625
+HEADER 7  - Polarity Score                    :    15
+HEADER 8  - Amino Acid based volume Score     : 4.8125
+HEADER 9  - Pocket volume (Monte Carlo)       : 449.5519
+HEADER 10 - Pocket volume (convex hull)       : 75.3598
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 16.0000
+HEADER 13 - Number of apolar alpha sphere     :    17
+HEADER 14 - Proportion of apolar alpha sphere : 0.2881
+ATOM   4054   NE ARG B 224      -1.257  14.310 104.463  0.00  0.00           N 0
+ATOM   4209   CB SER B 246       0.123  11.981 108.329  0.00  0.00           C 0
+ATOM   4038  CD1 ILE B 222      -5.577  15.008 108.731  0.00  0.00           C 0
+ATOM   4055   CZ ARG B 224      -2.141  13.329 104.621  0.00  0.00           C 0
+ATOM   4057  NH2 ARG B 224      -3.431  13.601 104.732  0.87  2.19           N 0
+ATOM   3711  CE3 TRP B 178      -5.461  21.629 105.424  0.00  0.00           C 0
+ATOM   3499   CG ARG B 152      -5.387  21.352 108.975  0.00  0.00           C 0
+ATOM   3500   CD ARG B 152      -5.914  19.990 108.491  0.00  0.00           C 0
+ATOM   3704    O TRP B 178      -2.846  23.764 105.802  0.00  0.00           O 0
+ATOM   3538  NH2 ARG B 156      -1.675  26.358 108.807  0.00  0.00           N 0
+ATOM   3492  OD1 ASP B 151      -0.072  21.831 111.663  0.75  4.29           O 0
+ATOM   3489    O ASP B 151      -3.432  24.513 110.144  0.00  0.00           O 0
+ATOM   4454  OE2 GLU B 276       2.835  12.935 105.545  0.00  0.00           O 0
+ATOM   4570  NH1 ARG B 292       6.001  16.118 109.549  0.55  2.19           N 0
+ATOM   4587  ND2 ASN B 294       3.836  12.346 109.807  0.49  4.37           N 0
+ATOM   4053   CD ARG B 224      -1.596  15.733 104.365  0.00  0.00           C 0
+ATOM   4453  OE1 GLU B 276       0.727  13.049 104.988  0.00  0.00           O 0
+ATOM   3490   CB ASP B 151      -2.417  21.843 111.980  0.00  0.00           C 0
+ATOM   3243  OE2 GLU B 119       2.732  24.736 108.745  0.59  1.07           O 0
+ATOM   4082  OE2 GLU B 227       0.547  22.440 104.051  0.58  1.07           O 0
+ATOM   4463  OE2 GLU B 277       3.895  19.522 105.673  0.00  0.00           O 0
+ATOM   4461   CD GLU B 277       4.656  18.847 104.956  0.00  0.00           C 0
+ATOM   4452   CD GLU B 276       1.933  13.280 104.765  0.00  0.00           C 0
+ATOM   4571  NH2 ARG B 292       6.313  17.674 107.901  0.00  0.00           N 0
+ATOM   4569   CZ ARG B 292       6.399  16.420 108.319  0.00  0.00           C 0
+ATOM   3719   CB SER B 179      -2.772  22.171 102.978  0.00  0.00           C 0
+ATOM   4051   CB ARG B 224      -2.421  17.608 102.831  0.00  0.00           C 0
+ATOM   3720   OG SER B 179      -1.752  21.424 102.330  0.53  1.07           O 0
+ATOM   3713  CZ3 TRP B 178      -5.754  20.348 104.950  0.00  0.00           C 0
+ATOM   4460   CG GLU B 277       4.185  18.429 103.578  0.00  0.00           C 0
+ATOM   4061    O THR B 225       1.368  19.639 100.671  0.55  1.07           O 0
+ATOM   5421   OH TYR B 406       4.911  20.384 107.598  0.00  0.00           O 0
+ATOM   3240   CG GLU B 119       2.816  24.897 106.350  0.00  0.00           C 0
+ATOM   3241   CD GLU B 119       2.284  25.308 107.725  0.00  0.00           C 0
+ATOM   4451   CG GLU B 276       2.306  14.013 103.505  0.00  0.00           C 0
+ATOM   3504  NH2 ARG B 152      -4.181  18.797 110.419  0.52  2.19           N 0
+ATOM   4037  CG2 ILE B 222      -5.382  16.753 106.304  0.00  0.00           C 0
+ATOM   4210   OG SER B 246      -0.338  11.898 109.671  0.38  5.36           O 0
+TER
+END

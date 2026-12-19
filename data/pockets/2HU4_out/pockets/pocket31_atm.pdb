@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    31:
+HEADER 0  - Pocket Score                      : 0.0884
+HEADER 1  - Drug Score                        : 0.0027
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.8307
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5230
+HEADER 5  - Mean B-factor of pocket residues  : 0.1910
+HEADER 6  - Hydrophobicity Score              : -4.5000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.8750
+HEADER 9  - Pocket volume (Monte Carlo)       : 328.1294
+HEADER 10 - Pocket volume (convex hull)       : 12.0139
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 6.7500
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3478
+ATOM   7166   CG PRO C 245     -42.788  55.287 106.133  0.00  0.00           C 0
+ATOM   7165   CB PRO C 245     -42.142  54.058 106.655  0.00  0.00           C 0
+ATOM   6993  ND2 ASN C 221     -39.804  57.475 106.622  0.55  6.56           N 0
+ATOM   7181  ND2 ASN C 247     -42.196  52.454 111.808  0.00  0.00           N 0
+ATOM   7168    N SER C 246     -39.304  52.295 106.863  0.48  2.19           N 0
+ATOM   7160    O GLY C 244     -38.634  55.315 104.700  0.00  0.00           O 0
+ATOM   7001  CD1 ILE C 222     -34.242  56.688 108.451  0.00  0.00           C 0
+ATOM   7172   CB SER C 246     -37.399  50.945 107.591  0.00  0.00           C 0
+ATOM   7017   NE ARG C 224     -34.810  52.440 103.908  0.00  0.00           N 0
+ATOM   7016   CD ARG C 224     -33.406  52.798 103.723  0.00  0.00           C 0
+ATOM   7000  CG2 ILE C 222     -32.590  56.393 105.854  0.00  0.00           C 0
+ATOM   6992  OD1 ASN C 221     -37.849  58.370 107.274  0.22  7.50           O 0
+ATOM   6467  NH2 ARG C 152     -30.476  55.204 110.045  0.68  5.47           N 0
+ATOM   7019  NH1 ARG C 224     -37.065  52.884 104.042  0.00  0.00           N 0
+ATOM   7018   CZ ARG C 224     -35.822  53.300 103.860  0.00  0.00           C 0
+ATOM   7162   CA PRO C 245     -40.708  54.136 106.126  0.00  0.00           C 0
+ATOM   7178   CB ASN C 247     -42.470  51.603 109.594  0.00  0.00           C 0
+ATOM   7173   OG SER C 246     -37.605  51.218 108.968  0.45  5.36           O 0
+TER
+END

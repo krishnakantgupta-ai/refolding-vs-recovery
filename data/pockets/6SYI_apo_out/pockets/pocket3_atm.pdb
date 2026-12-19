@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : 0.1562
+HEADER 1  - Drug Score                        : 0.0055
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.7306
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4690
+HEADER 5  - Mean B-factor of pocket residues  : 0.1759
+HEADER 6  - Hydrophobicity Score              : 30.6667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 175.2837
+HEADER 10 - Pocket volume (convex hull)       : 2.7866
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.4400
+ATOM    430   CE LYS A 309     -22.019 -11.994  -4.642  0.00  0.00           C 0
+ATOM    454   NZ LYS A 312     -17.966 -18.737  -4.534  0.00  0.00           N 0
+ATOM    429   CD LYS A 309     -22.001 -12.724  -3.314  0.00  0.00           C 0
+ATOM    401   OH TYR A 305     -24.957 -15.639  -4.591  0.00  0.00           O 0
+ATOM    428   CG LYS A 309     -20.621 -12.751  -2.699  0.00  0.00           C 0
+ATOM    452   CD LYS A 312     -16.618 -16.790  -3.860  0.00  0.00           C 0
+ATOM    767  OE1 GLU A 349     -19.838 -21.584  -2.444  0.59  2.14           O 0
+ATOM    421  CG2 ILE A 308     -18.170 -18.662  -0.705  0.00  0.00           C 0
+ATOM    399  CE2 TYR A 305     -24.964 -17.396  -3.013  0.00  0.00           C 0
+ATOM    397  CD2 TYR A 305     -24.950 -17.835  -1.698  0.00  0.00           C 0
+ATOM    400   CZ TYR A 305     -24.943 -16.040  -3.287  0.00  0.00           C 0
+ATOM    427   CB LYS A 309     -20.505 -13.699  -1.517  0.00  0.00           C 0
+ATOM    424   CA LYS A 309     -19.081 -14.170  -1.250  0.00  0.00           C 0
+ATOM    423    N LYS A 309     -19.133 -15.225  -0.216  0.00  0.00           N 0
+ATOM    393    O TYR A 305     -21.857 -15.997   0.625  0.00  0.00           O 0
+ATOM    804  CD1 ILE A 354     -22.812 -21.915  -0.417  0.00  0.00           C 0
+ATOM    419   CB ILE A 308     -18.802 -18.317   0.624  0.00  0.00           C 0
+TER
+END

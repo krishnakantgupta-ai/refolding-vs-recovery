@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    57:
+HEADER 0  - Pocket Score                      : -0.0976
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 4.0378
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4696
+HEADER 5  - Mean B-factor of pocket residues  : 0.1580
+HEADER 6  - Hydrophobicity Score              : 47.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.9000
+HEADER 9  - Pocket volume (Monte Carlo)       : 259.3501
+HEADER 10 - Pocket volume (convex hull)       : 8.6026
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.3750
+ATOM    907    O ALA B 131      16.431  37.197  29.182  0.70  1.07           O 0
+ATOM    926  OG1 THR B 134      14.303  37.834  28.022  0.74  5.36           O 0
+ATOM    908   CB ALA B 131      18.168  39.416  27.422  0.00  0.00           C 0
+ATOM   2027   NZ LYS B 273      15.336  33.813  21.684  0.00  0.00           N 0
+ATOM   2025   CD LYS B 273      15.444  31.765  22.961  0.00  0.00           C 0
+ATOM    934  ND1 HIS B 135      18.400  32.510  28.810  0.58  3.28           N 0
+ATOM   2210  CD1 LEU B 298      19.278  31.227  25.033  0.00  0.00           C 0
+ATOM     86   SD MET B  32      20.111  36.480  28.376  0.00  0.00           S 0
+ATOM     66  CG2 VAL B  29      23.432  36.092  23.557  0.00  0.00           C 0
+ATOM    929   CA HIS B 135      15.705  33.918  29.985  0.00  0.00           C 0
+ATOM    928    N HIS B 135      14.950  35.172  29.933  0.00  0.00           N 0
+ATOM    961  CD1 ILE B 138      12.236  32.598  26.060  0.00  0.00           C 0
+ATOM   1280   CB ALA B 179      10.122  36.074  24.592  0.00  0.00           C 0
+ATOM    925   CB THR B 134      13.043  37.204  28.245  0.00  0.00           C 0
+ATOM   2039   SG CYS B 275      16.065  29.935  28.306  0.00  0.00           S 0
+ATOM    923    C THR B 134      13.647  35.207  29.661  0.00  0.00           C 0
+ATOM     65  CG1 VAL B  29      23.901  34.416  25.365  0.00  0.00           C 0
+ATOM     87   CE MET B  32      21.002  35.015  28.690  0.00  0.00           C 0
+ATOM   2209   CG LEU B 298      20.755  30.967  24.780  0.00  0.00           C 0
+TER
+END

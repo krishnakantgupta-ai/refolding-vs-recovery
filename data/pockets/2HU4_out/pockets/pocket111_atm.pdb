@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   111:
+HEADER 0  - Pocket Score                      : -0.0541
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9108
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5970
+HEADER 5  - Mean B-factor of pocket residues  : 0.4412
+HEADER 6  - Hydrophobicity Score              : -6.8333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 226.7285
+HEADER 10 - Pocket volume (convex hull)       : 6.3260
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0667
+ATOM  12385    C ARG E 152     -35.484-104.036  87.603  0.00  0.00           C 0
+ATOM  12386    O ARG E 152     -34.386-103.951  88.168  0.00  0.00           O 0
+ATOM  23607  CZ2 TRP H 456     -38.078 -99.655  91.114  0.00  0.00           C 0
+ATOM  12387   CB ARG E 152     -36.998-105.650  88.809  0.00  0.00           C 0
+ATOM  12369    O LYS E 150     -32.894-108.007  87.871  0.04  6.43           O 0
+ATOM  12392  NH1 ARG E 152     -36.187-108.591  92.423  0.00  0.00           N 0
+ATOM  12390   NE ARG E 152     -37.709-107.344  91.220  0.00  0.00           N 0
+ATOM  12739  OD1 ASP E 198     -38.689-105.596  93.224  0.63  4.29           O 0
+ATOM  12740  OD2 ASP E 198     -36.989-106.221  94.476  0.00  0.00           O 0
+ATOM  12733    N ASP E 198     -40.027-103.613  95.033  0.63  2.19           N 0
+ATOM  12738   CG ASP E 198     -38.190-105.880  94.338  0.00  0.00           C 0
+ATOM  23604  NE1 TRP H 456     -38.515 -98.421  93.254  0.66  4.37           N 0
+ATOM  12725    O GLY E 196     -40.838-101.738  91.489  0.00  0.00           O 0
+ATOM  12727   CA PRO E 197     -40.450-101.354  94.261  0.00  0.00           C 0
+ATOM  12730   CB PRO E 197     -40.459-100.528  95.541  0.00  0.00           C 0
+TER
+END

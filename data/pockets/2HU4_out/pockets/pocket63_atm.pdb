@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    63:
+HEADER 0  - Pocket Score                      : 0.0026
+HEADER 1  - Drug Score                        : 0.0016
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8107
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5454
+HEADER 5  - Mean B-factor of pocket residues  : 0.5931
+HEADER 6  - Hydrophobicity Score              : 7.2857
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 2.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 180.7259
+HEADER 10 - Pocket volume (convex hull)       : 3.7628
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.7647
+ATOM  11890   CB ASN E  88     -68.796-120.870  73.692  0.00  0.00           C 0
+ATOM  11881   CB ALA E  86     -68.043-116.092  71.233  0.00  0.00           C 0
+ATOM  11891   CG ASN E  88     -69.121-120.348  72.299  0.00  0.00           C 0
+ATOM  11892  OD1 ASN E  88     -70.296-120.163  71.960  0.00  0.00           O 0
+ATOM  13017  OD1 ASN E 234     -70.602-113.648  76.528  0.00  9.64           O 0
+ATOM  13591  NE2 GLN E 308     -67.580-118.247  80.315  0.67  8.75           N 0
+ATOM  13015   CB ASN E 234     -68.576-114.595  77.427  0.00  0.00           C 0
+ATOM  13016   CG ASN E 234     -70.014-114.101  77.524  0.00  0.00           C 0
+ATOM  13009  CG1 VAL E 233     -65.609-117.075  77.996  0.00  0.00           C 0
+ATOM  13018  ND2 ASN E 234     -70.605-114.210  78.736  0.00  8.75           N 0
+ATOM  11886    N ASN E  88     -66.570-119.873  73.595  0.00  0.00           N 0
+ATOM  11878   CA ALA E  86     -66.918-115.585  72.127  0.00  0.00           C 0
+ATOM  13404   CA GLY E 285     -65.911-121.221  77.977  0.00  0.00           C 0
+ATOM  11887   CA ASN E  88     -67.294-121.093  73.915  0.00  0.00           C 0
+ATOM  11882    N GLY E  87     -65.793-117.164  73.609  0.68  1.09           N 0
+TER
+END

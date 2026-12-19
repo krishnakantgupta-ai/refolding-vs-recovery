@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    30:
+HEADER 0  - Pocket Score                      : -0.0773
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.0002
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5182
+HEADER 5  - Mean B-factor of pocket residues  : 0.7827
+HEADER 6  - Hydrophobicity Score              : -6.7778
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 4.4444
+HEADER 9  - Pocket volume (Monte Carlo)       : 225.9944
+HEADER 10 - Pocket volume (convex hull)       : 7.2532
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   1007    O HIS A 130      26.440 -10.985  14.847  0.56  6.43           O 0
+ATOM   1020  OD1 ASN A 131      29.167  -8.136  12.913  0.67  8.57           O 0
+ATOM    962  OE2 GLU A 124      32.470 -13.715  18.840  0.00  0.00           O 0
+ATOM   1225   NZ LYS A 157      28.889 -13.475  11.086  0.58  7.66           N 0
+ATOM   1224   CE LYS A 157      28.779 -12.018  10.767  0.00  0.00           C 0
+ATOM   1027  OG1 THR A 132      29.283 -10.026  18.878  0.27  5.36           O 0
+ATOM    953   NZ LYS A 123      31.600  -9.714  20.606  0.81  4.37           N 0
+ATOM   1036  ND2 ASN A 133      30.815  -6.945  15.799  0.43  9.84           N 0
+ATOM   1022    N THR A 132      27.756  -8.428  17.178  0.00  0.00           N 0
+ATOM    957    O GLU A 124      29.393 -16.779  18.255  0.81  7.50           O 0
+ATOM    948    O LYS A 123      28.510 -13.891  20.576  0.42  4.29           O 0
+ATOM    978    O TRP A 127      24.938 -13.842  15.806  0.47  1.07           O 0
+ATOM   1028  CG2 THR A 132      26.971 -10.673  18.757  0.00  0.00           C 0
+ATOM    992    O PRO A 128      26.390 -15.202  12.856  0.62  4.29           O 0
+ATOM    990   CA PRO A 128      25.451 -16.320  14.738  0.00  0.00           C 0
+TER
+END

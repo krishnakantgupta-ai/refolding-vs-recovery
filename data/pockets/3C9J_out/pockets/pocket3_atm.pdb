@@ -1,0 +1,64 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : -0.1548
+HEADER 1  - Drug Score                        : 0.5345
+HEADER 2  - Number of alpha spheres           :    70
+HEADER 3  - Mean alpha-sphere radius          : 3.9622
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4980
+HEADER 5  - Mean B-factor of pocket residues  : 0.2492
+HEADER 6  - Hydrophobicity Score              : 72.1250
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 680.0845
+HEADER 10 - Pocket volume (convex hull)       : 142.2542
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 43.4043
+HEADER 13 - Number of apolar alpha sphere     :    47
+HEADER 14 - Proportion of apolar alpha sphere : 0.6714
+ATOM    149  CZ3 TRP A  20      -6.744   6.755   9.309  0.00  0.00           C 0
+ATOM    150  CH2 TRP A  20      -7.384   7.008  10.529  0.00  0.00           C 0
+ATOM    693  CE1 HIS D  16     -12.306  10.717   6.671  0.00  0.00           C 0
+ATOM    717  CD1 LEU D  19     -13.215   4.753   9.557  0.00  0.00           C 0
+ATOM    691  ND1 HIS D  16     -12.835   9.918   5.747  0.73  1.09           N 0
+ATOM    147  CE3 TRP A  20      -6.052   7.760   8.635  0.00  0.00           C 0
+ATOM    681   CB LEU D  15     -14.482   4.045   3.256  0.00  0.00           C 0
+ATOM    684  CD2 LEU D  15     -13.372   2.106   3.868  0.00  0.00           C 0
+ATOM    657   CA ILE D  12     -12.371   6.471   0.670  0.00  0.00           C 0
+ATOM    660   CB ILE D  12     -10.885   6.927   0.593  0.00  0.00           C 0
+ATOM    659    O ILE D  12     -13.260   8.041   2.208  0.48  2.14           O 0
+ATOM    118   CG LEU A  17      -6.460   7.637   3.274  0.00  0.00           C 0
+ATOM    109  ND1 HIS A  16      -8.439  15.479   3.322  0.00  0.00           N 0
+ATOM    661  CG1 ILE D  12     -10.734   8.368   0.960  0.00  0.00           C 0
+ATOM     86   CB ALA A  13      -9.623  12.962  -1.890  0.00  0.00           C 0
+ATOM    665   CA ALA D  13     -15.181   8.954   0.570  0.00  0.00           C 0
+ATOM    640    O ALA D   9     -12.362   9.124  -2.552  0.00  0.00           O 0
+ATOM    668   CB ALA D  13     -15.652   9.720  -0.668  0.00  0.00           C 0
+ATOM    119  CD1 LEU A  17      -7.414   6.873   2.603  0.00  0.00           C 0
+ATOM    680    O LEU D  15     -15.529   5.118   5.896  0.59  1.07           O 0
+ATOM    663  CD1 ILE D  12      -9.338   8.738   0.882  0.00  0.00           C 0
+ATOM    144  CD2 TRP A  20      -5.999   9.037   9.212  0.00  0.00           C 0
+ATOM    679    C LEU D  15     -15.654   5.606   4.789  0.00  0.00           C 0
+ATOM    685    N HIS D  16     -15.666   6.914   4.558  0.00  0.00           N 0
+ATOM    690   CG HIS D  16     -14.237  10.025   5.834  0.00  0.00           C 0
+ATOM    689   CB HIS D  16     -15.129   9.226   4.963  0.00  0.00           C 0
+ATOM    686   CA HIS D  16     -15.516   7.915   5.594  0.00  0.00           C 0
+ATOM     85    O ALA A  13      -7.401  11.729   0.026  0.63  1.07           O 0
+ATOM     83   CA ALA A  13      -8.292  13.412  -1.363  0.00  0.00           C 0
+ATOM    114   CA LEU A  17      -5.694  10.034   3.356  0.00  0.00           C 0
+ATOM    142   CG TRP A  20      -5.397  10.282   8.824  0.00  0.00           C 0
+ATOM    141   CB TRP A  20      -4.616  10.560   7.559  0.00  0.00           C 0
+ATOM    112  NE2 HIS A  16      -7.928  15.098   5.373  0.64  4.37           N 0
+ATOM    111  CE1 HIS A  16      -8.726  15.792   4.579  0.00  0.00           C 0
+ATOM    143  CD1 TRP A  20      -5.696  11.181   9.820  0.00  0.00           C 0
+ATOM    117   CB LEU A  17      -6.254   8.927   2.502  0.00  0.00           C 0
+ATOM    110  CD2 HIS A  16      -7.086  14.321   4.592  0.00  0.00           C 0
+ATOM    148  CZ2 TRP A  20      -7.347   8.248  11.120  0.00  0.00           C 0
+ATOM    694  NE2 HIS D  16     -13.320  11.331   7.364  0.00  0.00           N 0
+ATOM    145  NE1 TRP A  20      -6.440  10.564  10.810  0.00  0.00           N 0
+ATOM    108   CG HIS A  16      -7.408  14.557   3.294  0.00  0.00           C 0
+ATOM    107   CB HIS A  16      -6.841  14.023   2.022  0.00  0.00           C 0
+TER
+END

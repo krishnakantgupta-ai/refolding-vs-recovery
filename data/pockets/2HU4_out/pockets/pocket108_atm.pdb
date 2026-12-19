@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   108:
+HEADER 0  - Pocket Score                      : -0.0506
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9377
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6272
+HEADER 5  - Mean B-factor of pocket residues  : 0.2872
+HEADER 6  - Hydrophobicity Score              : 12.5000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 223.0816
+HEADER 10 - Pocket volume (convex hull)       : 6.1343
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1333
+ATOM  10155   CD GLN D 249      48.777  50.030 102.815  0.00  0.00           C 0
+ATOM  10156  OE1 GLN D 249      48.068  49.178 102.277  0.50  7.50           O 0
+ATOM  10324   CA PRO D 271      50.952  52.313  99.784  0.00  0.00           C 0
+ATOM  10327   CB PRO D 271      52.379  51.949  99.355  0.00  0.00           C 0
+ATOM  10323    N PRO D 271      50.243  52.441  98.513  0.68  1.09           N 0
+ATOM  10316  OD1 ASP D 269      51.511  49.843  94.938  0.00  0.00           O 0
+ATOM  10329   CD PRO D 271      51.153  52.226  97.376  0.00  0.00           C 0
+ATOM  10154   CG GLN D 249      49.687  49.686 103.990  0.00  0.00           C 0
+ATOM  10305    O LEU D 268      46.506  48.885  95.437  0.74  4.29           O 0
+ATOM  10301  OE2 GLU D 267      45.938  44.811  97.119  0.66  7.50           O 0
+ATOM  10161    O ALA D 250      45.589  47.976 101.637  0.52  4.29           O 0
+ATOM  10177  CE1 TYR D 252      44.685  50.909 100.362  0.00  0.00           C 0
+ATOM  10318    N ALA D 270      48.265  51.579  96.358  0.00  0.00           N 0
+ATOM  10311   CA ASP D 269      48.787  50.209  94.459  0.00  0.00           C 0
+ATOM  10320    C ALA D 270      48.919  52.641  98.523  0.00  0.00           C 0
+ATOM  10321    O ALA D 270      48.270  52.709  99.576  0.00  0.00           O 0
+TER
+END

@@ -1,0 +1,69 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket   134:
+HEADER 0  - Pocket Score                      : -0.0999
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    68
+HEADER 3  - Mean alpha-sphere radius          : 3.9193
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5191
+HEADER 5  - Mean B-factor of pocket residues  : 0.4000
+HEADER 6  - Hydrophobicity Score              : 25.7895
+HEADER 7  - Polarity Score                    :    11
+HEADER 8  - Amino Acid based volume Score     : 4.4211
+HEADER 9  - Pocket volume (Monte Carlo)       : 808.4628
+HEADER 10 - Pocket volume (convex hull)       : 229.5733
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.5556
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.1324
+ATOM  18583    O THR G 187     -58.443-109.282  50.576  0.65  9.64           O 0
+ATOM  18739  ND2 ASN G 208     -57.310-110.827  55.910  0.65  8.75           N 0
+ATOM  18591   CB SER G 188     -56.907-112.016  51.993  0.00  0.00           C 0
+ATOM  18588   CA SER G 188     -56.494-111.228  50.749  0.00  0.00           C 0
+ATOM  18478    N PHE G 173     -43.459-109.076  58.059  0.56  1.09           N 0
+ATOM  18481    O PHE G 173     -45.414-111.092  57.771  0.00  0.00           O 0
+ATOM  12473    O VAL E 163     -44.510-110.493  62.645  0.56  2.14           O 0
+ATOM  12467   CB PRO E 162     -46.565-106.668  63.152  0.00  0.00           C 0
+ATOM  18472   CG ARG G 172     -46.236-107.588  56.770  0.00  0.00           C 0
+ATOM  12489  OE2 GLU E 165     -43.853-105.583  60.704  0.00  0.00           O 0
+ATOM  12468   CG PRO E 162     -45.677-105.449  62.980  0.00  0.00           C 0
+ATOM  12202  OE1 GLU E 128     -51.399-105.818  63.756  0.00  0.00           O 0
+ATOM  12207    O CYS E 129     -49.544-109.437  65.274  0.61  3.21           O 0
+ATOM  12199   CB GLU E 128     -53.282-107.910  63.539  0.00  0.00           C 0
+ATOM  18485  CD2 PHE G 173     -43.642-113.347  59.852  0.00  0.00           C 0
+ATOM  18492    O GLU G 174     -45.733-115.109  57.071  0.52  3.21           O 0
+ATOM  18719   NZ LYS G 206     -46.712-116.801  58.991  0.64  3.28           N 0
+ATOM  18735    O ASN G 208     -54.026-112.860  57.794  0.44  4.29           O 0
+ATOM  18750  CG2 ILE G 210     -54.550-115.609  60.630  0.00  0.00           C 0
+ATOM  12190    O LEU E 127     -55.812-109.158  61.721  0.64  9.64           O 0
+ATOM  14386  CD1 LEU E 412D    -57.157-112.637  62.970  0.00  0.00           C 0
+ATOM  18474   NE ARG G 172     -48.015-106.646  55.317  0.00  0.00           N 0
+ATOM  18473   CD ARG G 172     -47.350-107.872  55.755  0.00  0.00           C 0
+ATOM  18471   CB ARG G 172     -45.087-106.820  56.130  0.00  0.00           C 0
+ATOM  18738  OD1 ASN G 208     -55.184-110.566  56.581  0.52  2.14           O 0
+ATOM  18737   CG ASN G 208     -56.085-111.281  56.131  0.00  0.00           C 0
+ATOM  18593    N TRP G 189     -54.103-111.618  50.817  0.55  2.19           N 0
+ATOM  12476  CG2 VAL E 163     -46.987-112.028  63.656  0.00  0.00           C 0
+ATOM  18477  NH2 ARG G 172     -48.773-107.561  53.326  0.00  0.00           N 0
+ATOM  12204    N CYS E 129     -52.122-110.273  64.864  0.62  3.28           N 0
+ATOM  11984   OH TYR E 100     -50.467-115.156  62.619  0.62  3.21           O 0
+ATOM  12209   SG CYS E 129     -52.130-113.568  65.546  0.00  0.00           S 0
+ATOM  18733   CA ASN G 208     -54.368-113.005  55.423  0.00  0.00           C 0
+ATOM  18597   CB TRP G 189     -51.655-111.438  50.995  0.00  0.00           C 0
+ATOM  18475   CZ ARG G 172     -48.685-106.525  54.170  0.00  0.00           C 0
+ATOM  18476  NH1 ARG G 172     -49.260-105.360  53.861  0.00  0.00           N 0
+ATOM  18599  CD1 TRP G 189     -51.659-108.916  50.771  0.00  0.00           C 0
+ATOM  18566  CE1 HIS G 184     -55.130-108.422  48.670  0.00  0.00           C 0
+ATOM  18740    N GLY G 209     -52.355-113.727  56.577  0.39  4.37           N 0
+ATOM  18497  OE2 GLU G 174     -46.952-111.868  54.304  0.40  8.57           O 0
+ATOM  18734    C ASN G 208     -53.561-113.187  56.708  0.00  0.00           C 0
+ATOM  12208   CB CYS E 129     -50.863-112.260  65.621  0.00  0.00           C 0
+ATOM  12196   CA GLU E 128     -54.005-109.240  63.769  0.00  0.00           C 0
+ATOM  18741   CA GLY G 209     -51.494-113.915  57.731  0.00  0.00           C 0
+ATOM  11983   CZ TYR E 100     -49.499-116.118  62.802  0.00  0.00           C 0
+ATOM  18743    O GLY G 209     -50.967-115.442  59.485  0.80  3.21           O 0
+ATOM  18742    C GLY G 209     -51.758-115.140  58.580  0.00  0.00           C 0
+TER
+END

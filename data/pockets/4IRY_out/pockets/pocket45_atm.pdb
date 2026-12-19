@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    45:
+HEADER 0  - Pocket Score                      : -0.0616
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.9682
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4748
+HEADER 5  - Mean B-factor of pocket residues  : 0.3418
+HEADER 6  - Hydrophobicity Score              : -32.0000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 302.9928
+HEADER 10 - Pocket volume (convex hull)       : 10.2692
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0588
+ATOM    559   CD LYS B  90       3.413  49.571  47.909  0.00  0.00           C 0
+ATOM    561   NZ LYS B  90       2.624  51.367  49.513  0.00  0.00           N 0
+ATOM    751  OD2 ASP B 112      10.088  47.711  51.108  0.59  9.64           O 0
+ATOM    769  OE2 GLU B 114      10.151  51.680  46.917  0.00  0.00           O 0
+ATOM    556    O LYS B  90       6.318  46.020  47.405  0.58  3.21           O 0
+ATOM    557   CB LYS B  90       4.274  47.692  46.497  0.00  0.00           C 0
+ATOM    766   CG GLU B 114      11.149  49.726  46.000  0.00  0.00           C 0
+ATOM    797  NH2 ARG B 117       8.861  47.803  42.289  0.74  6.56           N 0
+ATOM    756   CB LYS B 113       8.649  45.159  44.389  0.00  0.00           C 0
+ATOM    750  OD1 ASP B 112       8.557  46.646  49.942  0.85  4.29           O 0
+ATOM    560   CE LYS B  90       2.393  49.983  48.982  0.00  0.00           C 0
+ATOM    568   CD LYS B  91       6.928  43.677  51.753  0.00  0.00           C 0
+ATOM    545  OD2 ASP B  88       2.021  44.338  50.654  0.00  0.00           O 0
+ATOM    566   CB LYS B  91       5.766  43.557  49.411  0.00  0.00           C 0
+ATOM    558   CG LYS B  90       3.363  48.064  47.635  0.00  0.00           C 0
+TER
+END

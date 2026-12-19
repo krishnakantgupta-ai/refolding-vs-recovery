@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : 0.0632
+HEADER 1  - Drug Score                        : 0.0183
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.9710
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6111
+HEADER 5  - Mean B-factor of pocket residues  : 0.4001
+HEADER 6  - Hydrophobicity Score              : 32.5714
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 6.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 385.2995
+HEADER 10 - Pocket volume (convex hull)       : 30.8047
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 11.8462
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.5909
+ATOM   1123  NH1 ARG A 149     -34.591  50.360 -10.922  0.41  7.66           N 0
+ATOM   1120   CD ARG A 149     -35.366  48.496  -9.043  0.00  0.00           C 0
+ATOM   1115   CA ARG A 149     -36.645  45.925  -9.492  0.00  0.00           C 0
+ATOM   1973  CZ3 TRP A 255     -34.561  43.738 -13.177  0.00  0.00           C 0
+ATOM   1118   CB ARG A 149     -35.696  46.188  -8.303  0.00  0.00           C 0
+ATOM   1974  CH2 TRP A 255     -33.240  43.358 -13.340  0.00  0.00           C 0
+ATOM   1983  CE1 TYR A 256     -33.499  40.714  -9.785  0.00  0.00           C 0
+ATOM   1986   OH TYR A 256     -31.136  40.279  -9.930  0.00  0.00           O 0
+ATOM   1117    O ARG A 149     -36.158  43.638  -9.925  0.63  2.14           O 0
+ATOM    533  CD2 LEU A  80     -33.810  45.946  -4.705  0.00  0.00           C 0
+ATOM   1985   CZ TYR A 256     -32.376  39.990  -9.399  0.00  0.00           C 0
+ATOM    867   NZ LYS A 120     -34.148  42.484  -4.309  0.76  4.37           N 0
+ATOM   1984  CE2 TYR A 256     -32.498  38.976  -8.457  0.00  0.00           C 0
+ATOM    532  CD1 LEU A  80     -31.728  47.415  -4.813  0.00  0.00           C 0
+ATOM   1122   CZ ARG A 149     -34.318  50.604  -9.649  0.00  0.00           C 0
+ATOM   1124  NH2 ARG A 149     -33.690  51.713  -9.312  0.00  0.00           N 0
+ATOM   1121   NE ARG A 149     -34.680  49.730  -8.724  0.74  1.09           N 0
+ATOM   1119   CG ARG A 149     -35.588  47.626  -7.847  0.00  0.00           C 0
+ATOM    509  OD2 ASP A  77     -32.447  51.808  -6.218  0.00  0.00           O 0
+ATOM    530   CB LEU A  80     -32.200  46.047  -2.766  0.00  0.00           C 0
+ATOM   1105    O TYR A 148     -38.244  46.627 -11.606  0.51  3.21           O 0
+TER
+END
