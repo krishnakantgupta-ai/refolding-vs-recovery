@@ -5,3 +5,4 @@ __pycache__/
 *.egg-info/
 boltz_results_*/
 *.npz
+data/refolding/boltz-*.log
